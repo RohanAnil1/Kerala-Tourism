@@ -4,6 +4,7 @@ Candidate search never changes the public index. Import requires a file selectio
 subject-specific alt text and a matching note in the selected review JSON file.
 """
 import argparse
+from datetime import date
 import hashlib
 import html
 import json
@@ -11,6 +12,7 @@ from pathlib import Path
 import re
 import sys
 import time
+import urllib.error
 import urllib.parse
 import urllib.request
 
@@ -18,8 +20,8 @@ sys.stdout.reconfigure(encoding="utf-8")
 ROOT = Path(__file__).resolve().parent.parent
 CACHE = ROOT / ".qa/destination-photo-cache"
 CACHE.mkdir(parents=True, exist_ok=True)
-UA = "KeralaFieldGuide/1.1 (https://github.com/RohanAnil1/Kerala-Tourism; photographic attribution audit)"
-CHECKED = "2026-10-29"
+UA = "KeralaFieldGuide/1.2 (photographic attribution audit)"
+CHECKED = date.today().isoformat()
 
 def clean(value):
     return re.sub(r"\s+", " ", html.unescape(re.sub("<[^>]+>", "", value or ""))).strip()
@@ -41,6 +43,13 @@ def request(url, binary=False):
                 raise ValueError(value["error"])
             target.write_text(json.dumps(value, ensure_ascii=False), encoding="utf-8")
             return value
+        except urllib.error.HTTPError as error:
+            if attempt == 2:
+                raise
+            if error.code in (429, 503):
+                # Commons says how long to pause; never retry sooner than that.
+                wait = error.headers.get("Retry-After", "")
+                time.sleep(int(wait) + 1 if wait.isdigit() else 60)
         except Exception:
             if attempt == 2:
                 raise
@@ -89,6 +98,34 @@ def fetch_all():
         except Exception as error:
             print("Unavailable", slug, str(error), flush=True)
 
+def fetch_food_library():
+    """Collect reusable food photographs by category and by dish name. Resumable; selects nothing."""
+    sources = json.loads((ROOT / "scripts/food-photo-sources.json").read_text(encoding="utf-8"))
+    out = ROOT / ".qa/food-photo-library.json"
+    library = json.loads(out.read_text(encoding="utf-8")) if out.exists() else {}
+    jobs = [("category", name) for name in sources["categories"]] + [("search", name) for name in sources["searches"]]
+    for number, (kind, name) in enumerate(jobs, 1):
+        key = f"{kind}:{name}"
+        if key in library:
+            continue
+        common = {"prop": "imageinfo", "iiprop": "url|extmetadata|mime|size", "iiurlwidth": 1280}
+        params = ({"generator": "categorymembers", "gcmtitle": "Category:" + name, "gcmtype": "file", "gcmlimit": 50} if kind == "category"
+                  else {"generator": "search", "gsrsearch": name, "gsrnamespace": 6, "gsrlimit": 8})
+        rows, following = [], {}
+        try:
+            while True:
+                data = api({**params, **common, **following})
+                rows += file_rows(data)
+                following = data.get("continue", {})
+                # A search stays at its first, most relevant page. imageinfo may still continue.
+                if not following or len(rows) >= 200 or (kind == "search" and "gsroffset" in following):
+                    break
+            library[key] = {"name": name, "candidates": rows}
+            out.write_text(json.dumps(library, ensure_ascii=False, indent=1), encoding="utf-8")
+            print(f"{number}/{len(jobs)} {key}: {len(rows)}", flush=True)
+        except Exception as error:
+            print("Unavailable", key, str(error), flush=True)
+
 def import_reviewed(collection="destinations"):
     selection_name = {"dishes": "food-photos", "destinations": "destination-photos", "subjects": "editorial-photos"}[collection]
     selected = json.loads((ROOT / f"scripts/{selection_name}.json").read_text(encoding="utf-8"))
@@ -100,9 +137,21 @@ def import_reviewed(collection="destinations"):
     all_candidates = json.loads(candidates_path.read_text(encoding="utf-8")) if candidates_path.exists() else {}
     captions_path = ROOT / "src/data/photo-captions.json"
     captions = json.loads(captions_path.read_text(encoding="utf-8")) if captions_path.exists() else {}
+    library_path = ROOT / ".qa/food-photo-library.json"
+    if collection == "dishes" and library_path.exists():
+        all_candidates.update(json.loads(library_path.read_text(encoding="utf-8")))
     for slug, selection in selected.items():
         assert selection["alt"] and selection["match"], slug
         assert selection.get("reviewed") is True, f"Visual review required: {slug}"
+        # Leave an unchanged, already imported selection exactly as it was reviewed.
+        subject_key = slug if collection == "subjects" else collection + "/" + slug
+        unchanged = next((image for image in manifest["images"] for subject in image["subjects"]
+                          if subject["key"] == subject_key and subject["match"] == selection["match"] and subject["alt"] == selection["alt"]
+                          and urllib.parse.unquote(image["source"].split("File:")[-1]).replace("_", " ") == selection["file"].replace("_", " ")), None) if not selection.get("external") else None
+        if unchanged and index.get(subject_key) == [unchanged["src"]] and (ROOT / "public" / unchanged["src"].lstrip("/")).exists():
+            captions[unchanged["src"]] = {"alt": selection["alt"], "focalPosition": selection.get("focalPosition", "50% 50%"),
+                                          **{name: selection[name] for name in ("note", "requiredCredit") if selection.get(name)}}
+            continue
         row = selection.get("external") or next((row for entry in all_candidates.values() for row in entry["candidates"] if row["file"] == selection["file"]), None)
         if selection.get("external"):
             assert all(row.get(key) for key in ("source", "original", "download", "credit", "license", "licenseUrl", "mime")), slug
@@ -116,7 +165,8 @@ def import_reviewed(collection="destinations"):
         # Commons adds tracking parameters, which are not part of that file's identity.
         identity = row["original"] if selection.get("external") else row["original"].split("?")[0]
         asset = hashlib.sha256(identity.encode()).hexdigest()[:14]
-        ext = {"image/jpeg": "jpg", "image/png": "png", "image/webp": "webp"}[row["mime"]]
+        # Photographs uploaded as PNG are stored as JPEG, at about a tenth of the size.
+        ext = {"image/jpeg": "jpg", "image/png": "jpg", "image/webp": "webp"}[row["mime"]]
         src = f"/media/{asset}.{ext}"
         existing = next((image for image in manifest["images"] if image["original"] == identity or (not selection.get("external") and image["original"].split("?")[0] == identity)), None)
         if existing:
@@ -131,6 +181,15 @@ def import_reviewed(collection="destinations"):
                     data = document.extract_image(page.get_images()[row["pdfImage"]][0])["image"]
             if not (data.startswith(b"\xff\xd8") or data.startswith(b"\x89PNG") or data[:4] == b"RIFF"):
                 raise ValueError("Expected a real raster image: " + slug)
+            if data.startswith(b"\x89PNG") and target.suffix == ".jpg":
+                from io import BytesIO
+                from PIL import Image
+                picture = Image.open(BytesIO(data)).convert("RGBA")
+                flat = Image.new("RGB", picture.size, "white")
+                flat.paste(picture, mask=picture.getchannel("A"))
+                saved = BytesIO()
+                flat.save(saved, "JPEG", quality=88, optimize=True, progressive=True)
+                data = saved.getvalue()
             target.write_bytes(data)
         key = slug if collection == "subjects" else collection + "/" + slug
         # A changed selection must not leave the old photograph credited to this place.
@@ -223,5 +282,7 @@ if __name__ == "__main__":
         import_reviewed(args.collection)
     elif args.review_sheets:
         review_sheets(args.cached_only)
+    elif args.collection == "dishes":
+        fetch_food_library()
     else:
         fetch_all()

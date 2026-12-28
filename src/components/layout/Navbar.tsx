@@ -7,12 +7,16 @@ import { useTheme } from "next-themes";
 import {
   Menu,
   ChevronDown,
+  Heart,
+  Search,
   ArrowUpRight,
   SlidersHorizontal,
 } from "lucide-react";
 import { useLanguage } from "@/contexts/LanguageContext";
+import { useSavedPlaces } from "@/lib/saved-places";
 import type { Language } from "@/types";
 import Modal from "@/components/editorial/Modal";
+import SiteSearch from "@/components/editorial/SiteSearch";
 import { Emblem } from "@/components/editorial/Primitives";
 
 const groups = [
@@ -20,6 +24,7 @@ const groups = [
     title: "Explore",
     links: [
       ["/destinations", "Destinations"],
+      ["/map", "Map of places"],
       ["/experiences", "Experiences"],
     ],
   },
@@ -46,9 +51,11 @@ export default function Navbar() {
   const [scrolled, setScrolled] = useState(false);
   const [menu, setMenu] = useState(false);
   const [utility, setUtility] = useState(false);
+  const [search, setSearch] = useState(false);
   const [activeGroup, setActiveGroup] = useState<string | null>(null);
   const { language, setLanguage, t } = useLanguage();
   const { resolvedTheme, setTheme } = useTheme();
+  const savedCount = useSavedPlaces().length;
   const navRef = useRef<HTMLElement>(null);
   const hasHero =
     /^\/(destinations|experiences|gods-own-flavours)\/.+/.test(pathname) ||
@@ -70,6 +77,20 @@ export default function Navbar() {
     };
     document.addEventListener("mousedown", close);
     return () => document.removeEventListener("mousedown", close);
+  }, []);
+  useEffect(() => {
+    const open = (event: KeyboardEvent) => {
+      const target = event.target as HTMLElement;
+      const typing = target.isContentEditable || /^(INPUT|TEXTAREA|SELECT)$/.test(target.tagName);
+      const slash = event.key === "/" && !typing && !event.ctrlKey && !event.metaKey && !event.altKey;
+      const command = event.key.toLowerCase() === "k" && (event.ctrlKey || event.metaKey) && !event.shiftKey && !event.altKey;
+      // Leave the keys alone while another dialog is open.
+      if ((!slash && !command) || document.querySelector("dialog[open]")) return;
+      event.preventDefault();
+      setSearch(true);
+    };
+    document.addEventListener("keydown", open);
+    return () => document.removeEventListener("keydown", open);
   }, []);
   const label = (href: string, fallback: string) => {
     const keys: Record<string, string> = {
@@ -154,6 +175,22 @@ export default function Navbar() {
               <ArrowUpRight size={16} />
             </Link>
             <button
+              className="icon-button nav-search"
+              aria-label="Search the guide"
+              aria-keyshortcuts="/ Control+K Meta+K"
+              onClick={() => setSearch(true)}
+            >
+              <Search size={18} aria-hidden="true" />
+            </button>
+            <Link
+              className="icon-button nav-saved"
+              href="/saved"
+              aria-label={`Saved places (${savedCount})`}
+            >
+              <Heart size={18} aria-hidden="true" />
+              {savedCount > 0 && <span aria-hidden="true">{savedCount}</span>}
+            </Link>
+            <button
               className="icon-button utility-trigger"
               aria-label="Language and appearance"
               onClick={() => setUtility(true)}
@@ -170,6 +207,7 @@ export default function Navbar() {
           </div>
         </div>
       </nav>
+      <SiteSearch open={search} onClose={() => setSearch(false)} />
       <Modal
         open={menu}
         onClose={() => setMenu(false)}
@@ -191,6 +229,10 @@ export default function Navbar() {
             </section>
           ))}
         </div>
+        <Link className="text-link" href="/saved" onClick={() => setMenu(false)}>
+          Saved places{savedCount > 0 ? ` (${savedCount})` : ""}
+          <Heart size={18} aria-hidden="true" />
+        </Link>
         <button
           className="text-link"
           onClick={() => {

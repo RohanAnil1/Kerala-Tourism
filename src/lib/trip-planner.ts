@@ -254,3 +254,92 @@ export function tripCalendar(plan: TripPlan): string {
       .join("\r\n") + "\r\n"
   );
 }
+
+export const DRAFT_KEY = "kerala-draft-v1";
+export type AddResult =
+  | { ok: true; plan: TripPlan; day: number; message: string }
+  | { ok: false; error: string };
+
+/** Adds one place without rebuilding the trip, so existing activities, notes and costs are untouched. */
+export function addPlaceToTrip(
+  current: TripPlan | null,
+  place: { name: string; base: string },
+): AddResult {
+  const base = baseById(place.base);
+  const name = place.name.trim().slice(0, 200);
+  if (!base || !name)
+    return { ok: false, error: "This place can’t be added to a trip yet." };
+  const activity = `Visit ${name}`;
+  const done = (plan: TripPlan, day: number, message: string): AddResult => {
+    const checked = parseTrip(plan);
+    return checked
+      ? { ok: true, plan: checked, day, message }
+      : { ok: false, error: "This place could not be added. Your trip has not changed." };
+  };
+  if (!current) {
+    const plan = buildTrip({
+      name: "My Kerala journey", days: 1, startDate: "", travellers: 2,
+      pace: "balanced", transport: "car", stops: [base.id],
+    });
+    plan.dayPlans[0].activities = [activity];
+    return done(plan, 1, `Your trip has started, with a first day based in ${base.name}.`);
+  }
+  const already = current.dayPlans.findIndex((day) => day.activities.includes(activity));
+  if (already >= 0)
+    return done(current, already + 1, `${name} is already on day ${already + 1}.`);
+  const here = current.dayPlans
+    .map((day, index) => ({ day, index }))
+    .filter(({ day }) => day.base === base.id);
+  const room = here
+    .filter(({ day }) => day.activities.length < 10)
+    .sort((a, b) => a.day.activities.length - b.day.activities.length || a.index - b.index)[0];
+  if (room)
+    return done(
+      {
+        ...current,
+        dayPlans: current.dayPlans.map((day, index) =>
+          index === room.index ? { ...day, activities: [...day.activities, activity] } : day,
+        ),
+      },
+      room.index + 1,
+      `Added to day ${room.index + 1}, based in ${base.name}.`,
+    );
+  if (current.days >= 21)
+    return {
+      ok: false,
+      error: here.length
+        ? `Your ${base.name} days are full and the trip is already 21 days long. Remove an activity to make room.`
+        : `Your trip is already 21 days long and has no day in ${base.name}. Shorten it in the planner to make room.`,
+    };
+  // Stay in a base that is full rather than returning to it at the end of the route.
+  const at = here.length ? here[here.length - 1].index + 1 : current.dayPlans.length;
+  const dayPlans = [...current.dayPlans];
+  dayPlans.splice(at, 0, { base: base.id, activities: [activity], notes: "" });
+  return done(
+    {
+      ...current,
+      days: current.days + 1,
+      stops: current.stops.includes(base.id) ? current.stops : [...current.stops, base.id],
+      dayPlans,
+    },
+    at + 1,
+    `Added as a new day ${at + 1}, based in ${base.name}.`,
+  );
+}
+
+/** Browser only: updates the draft the trip planner opens. */
+export function addPlaceToDraft(place: { name: string; base: string }): AddResult {
+  try {
+    let draft: TripPlan | null = null;
+    try {
+      draft = parseTrip(JSON.parse(localStorage.getItem(DRAFT_KEY) || "null"));
+    } catch (error) {
+      if (!(error instanceof SyntaxError)) throw error;
+    }
+    const result = addPlaceToTrip(draft, place);
+    if (result.ok) localStorage.setItem(DRAFT_KEY, JSON.stringify(result.plan));
+    return result;
+  } catch {
+    return { ok: false, error: "Your browser is blocking storage, so the trip can’t be updated." };
+  }
+}

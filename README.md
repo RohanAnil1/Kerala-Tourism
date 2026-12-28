@@ -25,6 +25,13 @@ An independent travel and design portfolio concept; not affiliated with Kerala T
 - **14 districts** of Kerala with detailed pages
 - Actual Kerala boundary from geoBoundaries/DataMeet with fourteen geographically projected district pins
 - Filterable by category — beaches, hill stations, backwaters, wildlife, heritage
+- **Kerala map** at `/map` with every confirmed pin, landscape and district filters, and a matching list; places without a confirmed pin are left out and counted
+- The three nearest confirmed places on each destination page, with straight-line distances
+
+### 🔎 Search, Save & Plan
+- Whole-site search from the menu, `/` or `Ctrl+K`, covering places, dishes, experiences, festivals, stays and stories, including Malayalam dish names
+- Save places on this device without an account, and see them together at `/saved`
+- Add a confirmed place to the current trip from its page; existing days, notes and budgets are kept
 
 ### 🎭 Experiences
 - Curated Kerala experiences — backwaters, Ayurveda, wildlife, culture
@@ -32,10 +39,10 @@ An independent travel and design portfolio concept; not affiliated with Kerala T
 - Featured experiences on the home page
 
 ### 🍛 God's Own Flavours
-- **60 authentic Kerala dishes** (30 vegetarian + 30 non-vegetarian)
+- **156 Kerala dishes** (100 vegetarian + 56 non-vegetarian), each with a reviewed photograph of that dish
 - Filterable by diet type, meal course, spice level, and region
 - Search functionality with real-time filtering
-- Individual dish pages with ingredients, recipe steps, and image galleries
+- Individual dish pages with ingredients, a preparation outline, kitchen notes, references and photographs
 - Real, attributed photographs for every public listing; unresolved subjects use explicitly labelled area/venue context, with the pictured place named
 
 ### 📝 Blog
@@ -76,7 +83,7 @@ An independent travel and design portfolio concept; not affiliated with Kerala T
 | Styling       | [Tailwind CSS 3.4](https://tailwindcss.com/) |
 | Animations    | [Framer Motion 11](https://www.framer.com/motion/) |
 | Icons         | [Lucide React](https://lucide.dev/)          |
-| Maps          | Geographic SVG district map + deferred OpenStreetMap embeds |
+| Maps          | Geographic SVG district map, [Leaflet](https://leafletjs.com/) with OpenStreetMap tiles on `/map` only, and deferred OpenStreetMap embeds |
 | PDF Export    | Browser print / save as PDF |
 | Theming       | [next-themes](https://github.com/pacocoursey/next-themes) |
 | Utilities     | [clsx](https://github.com/lukeed/clsx) + [tailwind-merge](https://github.com/dcastil/tailwind-merge) |
@@ -94,17 +101,20 @@ kerala-tourism/
 │   │   ├── page.tsx         # Home — video hero, experiences, destinations
 │   │   ├── destinations/    # Destinations listing & [slug] detail
 │   │   ├── experiences/     # Experiences listing & [slug] detail
-│   │   ├── gods-own-flavours/ # 60 Kerala dishes & [slug] detail
+│   │   ├── gods-own-flavours/ # 156 Kerala dishes & [slug] detail
 │   │   ├── blog/            # Blog listing & [slug] detail
 │   │   ├── trip-planner/    # Itinerary planner with PDF export
 │   │   ├── accommodation/   # Accommodation listings
-│   │   ├── admin/           # Admin panel
+│   │   ├── map/             # Map of confirmed places
+│   │   ├── saved/           # Places saved on this device
+│   │   ├── search-index.json/ # Static whole-site search index
+│   │   ├── sitemap.ts       # Sitemap (robots.ts alongside)
 │   │   ├── foods/           # Legacy foods page
 │   │   ├── error.tsx        # Error boundary
 │   │   ├── loading.tsx      # Loading skeleton
 │   │   └── not-found.tsx    # 404 page
 │   ├── components/
-│   │   ├── KeralaMap.tsx    # Interactive Leaflet map
+│   │   ├── editorial/       # Site sections, search, map, saving & planning
 │   │   ├── ThemeProvider.tsx # Dark/light theme provider
 │   │   └── layout/
 │   │       ├── Navbar.tsx   # Responsive navigation bar
@@ -114,13 +124,17 @@ kerala-tourism/
 │   ├── data/                # Static data files
 │   │   ├── destinations.ts  # 14 districts & destinations
 │   │   ├── experiences.ts   # Kerala experiences
-│   │   ├── gods-own-flavours.ts # 60 dishes (veg + non-veg)
+│   │   ├── gods-own-flavours.ts # All 156 dishes (first 60 + more-dishes.ts)
+│   │   ├── more-dishes.ts   # Dishes added in December 2026
 │   │   ├── blog.ts          # Blog posts
 │   │   ├── itineraries.ts   # Trip itineraries
 │   │   ├── accommodations.ts # Hotels & resorts
 │   │   ├── foods.ts         # Legacy foods data
 │   │   └── translations.ts  # EN/ML translations
 │   ├── lib/
+│   │   ├── catalog.ts       # Shared list of public pages for sitemap and search
+│   │   ├── saved-places.ts  # Saved places in the browser
+│   │   ├── seo.ts           # Page titles, previews and structured data
 │   │   └── utils.ts         # Utility functions (cn, etc.)
 │   └── types/
 │       └── index.ts         # TypeScript type definitions
@@ -174,9 +188,10 @@ npm start
 | `npm start`     | Start production server      |
 | `npm run lint`  | Run ESLint                   |
 | `npm run test:editorial` | Check routes, journey links, and geographic pin positions |
-| `npm run test:planner` | Check planner validation, dates, budgets, sharing, calendar formatting, and media references |
+| `npm run test:planner` | Check planner validation, dates, budgets, sharing, calendar formatting, adding a place to a trip, and media references |
+| `npm run test:seo -- --http` | Verify the sitemap, robots rules, unique page titles, preview images and every search result address |
 | `npm run test:guides -- --http` | Verify 15 festival and 5 stay guides, seasonal filters, local card links, source references and unknown-slug 404 responses |
-| `npm run test:catalog-details -- --http` | Verify all 281 destination, 60 food and 14 experience detail pages, collection links, section anchors, references and unverified-location handling |
+| `npm run test:catalog-details -- --http` | Verify all 281 destination, 156 food and 14 experience detail pages, collection links, section anchors, references and unverified-location handling |
 | `npm run audit:images` | Report image coverage and unresolved subjects |
 | `npm run test:images` | Verify destination photo provenance and mobile/desktop optimized delivery against the running server |
 | `npm run test:food-images` | Verify food photo provenance and mobile/desktop optimized delivery against the running server |
@@ -193,11 +208,11 @@ Content is paraphrased from temple, organiser, tourism and property-operator ref
 
 ### Destination, food and experience details
 
-All 355 destination, food and experience cards open local guides with a unique page title, section navigation, practical information, galleries, references and related local pages. All known detail URLs are generated in the production build; unknown slugs return HTTP 404. Discovery expansion is URL-backed (`page=2`, etc.), so opening a later card and using Back restores the expanded collection. Changing a filter or search resets that expansion.
+All 451 destination, food and experience cards open local guides with a unique page title, section navigation, practical information, galleries, references and related local pages. All known detail URLs are generated in the production build; unknown slugs return HTTP 404. Discovery expansion is URL-backed (`page=2`, etc.), so opening a later card and using Back restores the expanded collection. Changing a filter or search resets that expansion.
 
-The 14 experience guides have original, source-reviewed introductions, suggested stages and provider questions, replacing unsupported promises about package inclusions, wildlife sightings and treatments. The 60 food guides include individual kitchen notes, ingredients, preparation and serving context, dietary checks, related dishes and labelled references to exact or related preparations. Named restaurant availability is not inferred from the archive. Destination references distinguish place background, photographic identity and current visitor information; they do not independently verify every historical archive claim. The nine unresolved place identities retain their warnings, labelled area-context photos and withheld map pins.
+The 14 experience guides have original, source-reviewed introductions, suggested stages and provider questions, replacing unsupported promises about package inclusions, wildlife sightings and treatments. The 156 food guides include individual kitchen notes, ingredients, preparation and serving context, dietary checks, related dishes and labelled references to exact or related preparations. Named restaurant availability is not inferred from the archive. Destination references distinguish place background, photographic identity and current visitor information; they do not independently verify every historical archive claim. The nine unresolved place identities retain their warnings, labelled area-context photos and withheld map pins.
 
-The 29 October verification covers all 355 guides at phone and desktop widths, plus representative 768/1280 px layouts: 728 browser checks. Collection/detail/Back, mobile filtering and galleries pass. All 348 displayed photographs pass delivery at 640 and 1920 px (696 requests), and the full 488-page/shortcut HTTP sweep has no failures. One optional external OpenStreetMap identity reference was rate-limited during the source-link audit; the site’s local content and image delivery do not depend on it.
+The 29 October verification covered the 355 guides published at that time at phone and desktop widths, plus representative 768/1280 px layouts: 728 browser checks. Collection/detail/Back, mobile filtering and galleries pass. All 348 displayed photographs pass delivery at 640 and 1920 px (696 requests), and the full 488-page/shortcut HTTP sweep has no failures. One optional external OpenStreetMap identity reference was rate-limited during the source-link audit; the site’s local content and image delivery do not depend on it.
 
 ---
 
@@ -215,7 +230,7 @@ Push to the `main` branch to trigger automatic deployment.
 - **Films**: official Kerala Tourism [Athirappilly](https://www.keralatourism.org/video-gallery/athirappilly-thrissur/1559/) and [Human by Nature](https://www.keralatourism.org/video-gallery/human-nature/981/) films, embedded from the publisher's YouTube channel.
 - **Boundary**: geoBoundaries/DataMeet, CC BY 2.5 India; source and downloadable geometry linked on `/credits#kerala-map`.
 - Every public listing has a real photo. Exact subject photographs and explicitly labelled context are kept separate; a district or venue photo never verifies a missing attraction photo, a property's rooms, an activity or a map pin.
-- The complete coverage check passes for 465 listings: 440 use subject photographs and 25 use labelled area/venue/activity context. All 60 dishes have reviewed photographs. Nine unverified place identities remain labelled, without guessed pins or directions; four confirmed destinations still need exact reusable photographs and display named district context. See [PHOTO_REVIEW.md](PHOTO_REVIEW.md) for sources, limits and mobile/desktop verification.
+- The complete coverage check passes for 561 listings: 536 use subject photographs and 25 use labelled area/venue/activity context. All 156 dishes have reviewed photographs. Nine unverified place identities remain labelled, without guessed pins or directions; four confirmed destinations still need exact reusable photographs and display named district context. See [PHOTO_REVIEW.md](PHOTO_REVIEW.md) for sources, limits and mobile/desktop verification.
 
 ---
 

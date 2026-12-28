@@ -6,8 +6,10 @@ const { destinations, districts } = load('src/data/destinations.ts');
 const { experiences } = load('src/data/experiences.ts');
 const { allDishes } = load('src/data/gods-own-flavours.ts');
 const { getDestinationReferences, getDishGuide } = load('src/data/catalog-guides.ts');
+const { courseLabels, dishRegions } = load('src/lib/dish-browsing.ts');
 const { festivalEvents } = load('src/data/festivals.ts');
 const { photoContext } = load('src/data/photo-context.ts');
+const DISH_FLOOR = 156;
 const placeSlugs = new Set(destinations.map(place => place.slug));
 const eventSlugs = new Set(festivalEvents.map(event => event.slug));
 const jobs = [
@@ -15,7 +17,8 @@ const jobs = [
   ...allDishes.map(dish => ({ path: `/gods-own-flavours/${dish.slug}`, title: dish.name, subject: `dishes/${dish.slug}`, unverified: false })),
   ...experiences.map(item => ({ path: `/experiences/${item.slug}`, title: item.title, subject: `experiences/${item.slug}`, unverified: false })),
 ].map(job => ({ ...job, context: !!photoContext(job.subject) }));
-assert.deepEqual([destinations.length, allDishes.length, experiences.length], [281, 60, 14]);
+assert.deepEqual([destinations.length, experiences.length], [281, 14]);
+assert.ok(allDishes.length >= DISH_FLOOR, `The dish library should not shrink: ${allDishes.length}`);
 assert.equal(new Set(jobs.map(job => job.path)).size, jobs.length);
 for (const place of destinations) {
   assert.ok(place.longDescription && place.highlights.length && place.travelTips.length, place.slug);
@@ -25,8 +28,24 @@ for (const place of destinations) {
     assert.ok(photoContext(`destinations/${place.slug}`), `Labelled context: ${place.slug}`);
   }
 }
+const sameName = text => text.normalize('NFC').toLowerCase().replace(/[^\p{L}\p{M}\p{N}]+/gu, '');
+for (const field of ['id', 'slug', 'name', 'malayalamName']) {
+  const values = allDishes.map(dish => sameName(dish[field]));
+  const repeated = allDishes.filter((dish, index) => values.indexOf(values[index]) !== index).map(dish => dish.slug);
+  assert.deepEqual(repeated, [], `Every dish needs its own ${field}`);
+}
+const dishPhotos = allDishes.map(dish => dish.image);
+assert.equal(new Set(dishPhotos).size, dishPhotos.length, 'No photograph may stand for two dishes');
+// Whole words only: “eggplant” is not egg. Vegetarian here means no meat, fish, shellfish or egg.
+const notVegetarian = /\b(?:eggs?|chicken|beef|mutton|lamb|goat|pork|duck|meat|fish|prawns?|shrimps?|crab|clams?|mussels?|squid|oysters?|sardines?|anchov(?:y|ies)|tuna|mackerel|kingfish)\b/i;
+for (const dish of allDishes.filter(item => item.category === 'veg')) {
+  assert.ok(!notVegetarian.test(dish.ingredients.join(' | ')), `Vegetarian dish lists meat, fish or egg: ${dish.slug}`);
+}
 for (const dish of allDishes) {
   const guide = getDishGuide(dish);
+  assert.ok(/[\u0d00-\u0d7f]/.test(dish.malayalamName), `Malayalam name: ${dish.slug}`);
+  assert.ok(dishRegions(dish).length && courseLabels[dish.dishType], `Browsable region and course: ${dish.slug}`);
+  assert.ok(guide.sources.every(source => source.label && /^https:\/\//.test(source.url)), `Reference links: ${dish.slug}`);
   assert.ok(guide.kitchenNote?.length > 100 && guide.sources.length, `Culinary notes and references: ${dish.slug}`);
   assert.ok(dish.ingredients.length && dish.cookingMethod && dish.servingStyle, `Recipe outline: ${dish.slug}`);
 }
@@ -41,14 +60,14 @@ for (const item of experiences) {
 }
 fs.mkdirSync(path.resolve(__dirname, '../.qa'), { recursive: true });
 fs.writeFileSync(path.resolve(__dirname, '../.qa/catalog-detail-jobs.json'), JSON.stringify(jobs, null, 2));
-console.log('Catalog detail checks passed: 281 destinations, 60 dishes, 14 experiences; local route data, sources and unverified-location handling.');
+console.log(`Catalog detail checks passed: ${destinations.length} destinations, ${allDishes.length} dishes, ${experiences.length} experiences; local route data, sources and unverified-location handling.`);
 
 if (process.argv.includes('--http')) (async () => {
   const origin = process.env.SITE_CHECK_ORIGIN || 'http://localhost:3000';
   const failures = [];
   const collections = [
     ...districts.map(district => ({ route: `/destinations?district=${district.slug}&page=2`, paths: destinations.filter(place => place.districtSlug === district.slug).map(place => `/destinations/${place.slug}`) })),
-    { route: '/gods-own-flavours?page=4', paths: allDishes.map(dish => `/gods-own-flavours/${dish.slug}`) },
+    { route: `/gods-own-flavours?page=${Math.ceil(allDishes.length / 18)}`, paths: allDishes.map(dish => `/gods-own-flavours/${dish.slug}`) },
     { route: '/experiences', paths: experiences.map(item => `/experiences/${item.slug}`) },
   ];
   for (const collection of collections) {

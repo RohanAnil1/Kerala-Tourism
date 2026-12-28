@@ -1,5 +1,19 @@
 # Kerala, at its own pace
 
+## A connected guide — December 2026
+
+The collections used to stand apart: a place could not be kept or added to a trip, search covered one collection at a time, and there was no shared map. This release joins them without changing existing addresses or the visual style.
+
+- **Food:** 156 dishes instead of 60, a Region filter, clearer course names and related dishes that vary from page to page. Existing filter links still work.
+- **Save and plan:** places can be kept on the device without an account at `/saved`. A confirmed place can be added to the current trip from its page. It joins an existing day at the nearest planning base or adds a new day at the end; notes, budgets and earlier edits are kept, and the 21-day and 10-activity limits are explained when reached.
+- **Search:** one search across places, dishes, experiences, festivals, stays and stories, opened from the menu, `/` or `Ctrl+K`. The index loads only when search is first opened.
+- **Map:** `/map` shows the 269 destinations with confirmed coordinates. Places without a confirmed pin are left out and counted. Destination pages list the three nearest confirmed places in a straight line.
+- **This month:** the home page lists festivals usually held in the current month, in Kerala time, and opens the current season.
+- **Search engines and sharing:** a sitemap, robots rules, and a distinct title, description and preview image on every page. The nine unverified places and `/saved` are kept out of search results.
+- **Removed:** the unlinked `/admin` page, the unused Leaflet component, `jspdf`, `html2canvas` and an unused 8.3 MB icon.
+
+`npm run test:seo` checks the sitemap, titles, previews and every search result address. `test:planner` now covers adding a place to a trip, and `test:catalog-details` checks for duplicate dishes, shared photographs and vegetarian entries that list meat, fish or egg.
+
 ## Complete local catalogue guides — 29 October 2026
 
 The 281 destination, 60 dish and 14 experience detail pages now share the guide system with explicit section links, metadata, local related-card navigation, photographic attribution and references. Known routes are generated at build time; unknown slugs return real HTTP 404 responses. Food and experience collection cards render in the initial server response, and all collection cards retain their existing local URLs.

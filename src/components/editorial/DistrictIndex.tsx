@@ -23,7 +23,7 @@ export default function DistrictIndex({
         <div className="district-index-heading">
           <div>
             <h2 id="district-index-title">Where shall we begin?</h2>
-            <p>Choose a district to explore its destinations.</p>
+            <p>Choose a district to explore its destinations, or <Link href="/map" className="inline-link">see every place on the map</Link>.</p>
           </div>
           <ol className="district-browser-steps" aria-label="Your discovery path">
             <li aria-current="step"><span>01</span> Choose a district</li>

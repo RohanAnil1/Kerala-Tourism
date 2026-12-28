@@ -1,4 +1,6 @@
 import type { Metadata } from 'next';
+import JsonLd from '@/components/JsonLd';
+import { breadcrumbs, pageMetadata } from '@/lib/seo';
 import { notFound } from 'next/navigation';
 import { experiences, getExperienceBySlug } from '@/data/experiences';
 import DetailHero from '@/components/editorial/DetailHero';
@@ -13,7 +15,7 @@ export const dynamicParams = false;
 export function generateMetadata({ params }: { params: { slug: string } }): Metadata {
   const item = getExperienceBySlug(params.slug);
   if (!item) notFound();
-  return { title: `${item.title} | Kerala Field Guide`, description: item.description };
+  return pageMetadata({ title: item.title, description: item.description, path: `/experiences/${item.slug}`, image: item.images[0] });
 }
 
 export default function ExperienceDetailPage({ params }: { params: { slug: string } }) {
@@ -21,6 +23,7 @@ export default function ExperienceDetailPage({ params }: { params: { slug: strin
   if (!experience) notFound();
   const guide = experience.guide;
   return <>
+    <JsonLd data={breadcrumbs([{ name: 'Experiences', path: '/experiences' }, { name: experience.title, path: `/experiences/${experience.slug}` }])} />
     <DetailHero title={experience.title} label={`${experience.category} / ${experience.location}`} description={guide.summary} image={experience.images[0]} photoSubject={`experiences/${experience.slug}`} backHref={`/experiences?category=${experience.category}`} backLabel="Explore experiences" />
     <nav className="detail-tabs wrap" aria-label="On this page"><a href="#experience">The experience</a><a href="#shape-your-day">Shape your day</a><a href="#practical">Good to know</a><a href="#gallery">Photographs</a><a href="#sources">Sources</a></nav>
     <div className="detail-layout wrap"><div>

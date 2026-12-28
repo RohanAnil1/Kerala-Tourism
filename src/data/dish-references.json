@@ -398,5 +398,829 @@
       "label": "Kerala Tourism · cuisine background and recipe collection",
       "url": "https://www.keralatourism.org/kerala-food/"
     }
+  ],
+  "neyyappam": [
+    {
+      "label": "Culinary background · Neyyappam · Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Neyyappam"
+    },
+    {
+      "label": "Onmanorama · Neyyappam recipe",
+      "url": "https://www.onmanorama.com/food/recipe/2018/06/30/neyyappam-recipe-sweet-snack-kerala-food-rice-jaggery-dessert.html"
+    }
+  ],
+  "kuzhalappam": [
+    {
+      "label": "Malayalam background · കുഴലപ്പം · Wikipedia",
+      "url": "https://ml.wikipedia.org/wiki/%E0%B4%95%E0%B5%81%E0%B4%B4%E0%B4%B2%E0%B4%AA%E0%B5%8D%E0%B4%AA%E0%B4%82"
+    },
+    {
+      "label": "DT Next · Kuzhalappam, a traditional snack of Kerala",
+      "url": "https://www.dtnext.in/amp/story/news/chennai/kuzhalappam-a-crunchy-traditional-snack-of-kerala"
+    }
+  ],
+  "achappam": [
+    {
+      "label": "Culinary background · Achappam · Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Achappam"
+    },
+    {
+      "label": "Malayalam background · അച്ചപ്പം · Wikipedia",
+      "url": "https://ml.wikipedia.org/wiki/%E0%B4%85%E0%B4%9A%E0%B5%8D%E0%B4%9A%E0%B4%AA%E0%B5%8D%E0%B4%AA%E0%B4%82"
+    }
+  ],
+  "ariyunda": [
+    {
+      "label": "Malayalam background · അരിയുണ്ട · Wikipedia",
+      "url": "https://ml.wikipedia.org/wiki/%E0%B4%85%E0%B4%B0%E0%B4%BF%E0%B4%AF%E0%B5%81%E0%B4%A3%E0%B5%8D%E0%B4%9F"
+    }
+  ],
+  "ellunda": [
+    {
+      "label": "Malayalam background · എള്ളുണ്ട · Wikipedia",
+      "url": "https://ml.wikipedia.org/wiki/%E0%B4%8E%E0%B4%B3%E0%B5%8D%E0%B4%B3%E0%B5%81%E0%B4%A3%E0%B5%8D%E0%B4%9F"
+    },
+    {
+      "label": "Culinary background · Tilgul, a related sesame sweet · Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Tilgul"
+    }
+  ],
+  "avalose-unda": [
+    {
+      "label": "Malayalam background · അവലോസ് പൊടി · Wikipedia",
+      "url": "https://ml.wikipedia.org/wiki/%E0%B4%85%E0%B4%B5%E0%B4%B2%E0%B5%8B%E0%B4%B8%E0%B5%8D_%E0%B4%AA%E0%B5%8A%E0%B4%9F%E0%B4%BF"
+    },
+    {
+      "label": "Gulf News · Avalose unda from scratch",
+      "url": "https://gulfnews.com/food/guide-cooking/traditional-kerala-recipe-to-make-avalose-unda-or-roasted-sweet-rice-balls-from-scratch-1.1632333471675"
+    }
+  ],
+  "kumbilappam": [
+    {
+      "label": "Malayalam background · കുമ്പിളപ്പം · Wikipedia",
+      "url": "https://ml.wikipedia.org/wiki/%E0%B4%95%E0%B5%81%E0%B4%AE%E0%B5%8D%E0%B4%AA%E0%B4%BF%E0%B4%B3%E0%B4%AA%E0%B5%8D%E0%B4%AA%E0%B4%82"
+    }
+  ],
+  "ela-ada": [
+    {
+      "label": "Malayalam background · അട · Wikipedia",
+      "url": "https://ml.wikipedia.org/wiki/%E0%B4%85%E0%B4%9F"
+    }
+  ],
+  "pakkavada": [
+    {
+      "label": "Pachakam · Pakkavada, also called pokkuvada",
+      "url": "https://pachakam.com/recipes/pakkavada-pokkuvada"
+    },
+    {
+      "label": "Dassana Amit · Ribbon pakoda, the related south Indian snack",
+      "url": "https://www.vegrecipesofindia.com/ribbon-pakoda-recipe/"
+    }
+  ],
+  "sharkara-varatti": [
+    {
+      "label": "Malayalam background · ശർക്കരപുരട്ടി · Wikipedia",
+      "url": "https://ml.wikipedia.org/wiki/%E0%B4%B6%E0%B5%BC%E0%B4%95%E0%B5%8D%E0%B4%95%E0%B4%B0%E0%B4%AA%E0%B5%81%E0%B4%B0%E0%B4%9F%E0%B5%8D%E0%B4%9F%E0%B4%BF"
+    }
+  ],
+  "chakka-chips": [
+    {
+      "label": "Culinary background · Jackfruit · Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Jackfruit"
+    },
+    {
+      "label": "Malayalam background · ചക്ക · Wikipedia",
+      "url": "https://ml.wikipedia.org/wiki/%E0%B4%9A%E0%B4%95%E0%B5%8D%E0%B4%95"
+    }
+  ],
+  "kappa-chips": [
+    {
+      "label": "Malayalam background · കപ്പ വറുത്തത് · Wikipedia",
+      "url": "https://ml.wikipedia.org/wiki/%E0%B4%95%E0%B4%AA%E0%B5%8D%E0%B4%AA_%E0%B4%B5%E0%B4%B1%E0%B5%81%E0%B4%A4%E0%B5%8D%E0%B4%A4%E0%B4%A4%E0%B5%8D"
+    },
+    {
+      "label": "Culinary background · Tapioca chips · Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Tapioca_chips"
+    }
+  ],
+  "parippu-vada": [
+    {
+      "label": "Malayalam background · പരിപ്പുവട · Wikipedia",
+      "url": "https://ml.wikipedia.org/wiki/%E0%B4%AA%E0%B4%B0%E0%B4%BF%E0%B4%AA%E0%B5%8D%E0%B4%AA%E0%B5%81%E0%B4%B5%E0%B4%9F"
+    },
+    {
+      "label": "Gulf News · Kerala's parippu vada",
+      "url": "https://gulfnews.com/food/guide-cooking/weekend-food-guide-keralas-parippu-vada-is-a-crispy-delight-best-eaten-with-tea-or-a-banana-1.1625150729966"
+    }
+  ],
+  "ulli-vada": [
+    {
+      "label": "Culinary background · Vada (food) · Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Vada_(food)"
+    }
+  ],
+  "mulaku-bajji": [
+    {
+      "label": "Culinary background · Mirchi bada, the wider chilli-fritter family · Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Mirchi_bada"
+    }
+  ],
+  "kaya-bajji": [
+    {
+      "label": "Culinary background · Bhaji, the wider batter-fried family · Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Bhaji"
+    }
+  ],
+  "kozhikodan-halwa": [
+    {
+      "label": "Malayalam background · കോഴിക്കോടൻ ഹൽവ · Wikipedia",
+      "url": "https://ml.wikipedia.org/wiki/%E0%B4%95%E0%B5%8B%E0%B4%B4%E0%B4%BF%E0%B4%95%E0%B5%8D%E0%B4%95%E0%B5%8B%E0%B4%9F%E0%B5%BB_%E0%B4%B9%E0%B5%BD%E0%B4%B5"
+    }
+  ],
+  "kalathappam": [
+    {
+      "label": "Culinary background · Kalathappam · Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Kalathappam"
+    },
+    {
+      "label": "Malayalam background · കലത്തപ്പം · Wikipedia",
+      "url": "https://ml.wikipedia.org/wiki/%E0%B4%95%E0%B4%B2%E0%B4%A4%E0%B5%8D%E0%B4%A4%E0%B4%AA%E0%B5%8D%E0%B4%AA%E0%B4%82"
+    }
+  ],
+  "madakku-seva": [
+    {
+      "label": "Slurrp · Madakku",
+      "url": "https://www.slurrp.com/recipes/madakku-1612537082"
+    },
+    {
+      "label": "Gulf News · Madakku san",
+      "url": "https://gulfnews.com/food/guide-cooking/video-guide-to-make-crispy-inas-or-madakku-san-1.1671694203314"
+    }
+  ],
+  "unnakkaya": [
+    {
+      "label": "Kerala Tourism · Unnakaya",
+      "url": "https://www.keralatourism.org/kerala-food/unnakaya-banana-filling/129/"
+    },
+    {
+      "label": "Culinary background · Unnakai · Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Unnakai"
+    }
+  ],
+  "pazham-nirachathu": [
+    {
+      "label": "Sahapedia · Homemade snacks of Malabar",
+      "url": "https://www.sahapedia.org/homemade-snacks-of-malabar"
+    },
+    {
+      "label": "The News Minute · Snacks from north Kerala",
+      "url": "https://www.thenewsminute.com/kerala/mutta-surka-chukka-appam-long-list-lip-smacking-snacks-north-kerala-131393"
+    }
+  ],
+  "kayappola": [
+    {
+      "label": "Kerala Tourism · Kaipola",
+      "url": "https://www.keralatourism.org/islam-in-kerala/photo-gallery/kaipola/3167"
+    },
+    {
+      "label": "Onmanorama · Kaya pola",
+      "url": "https://www.onmanorama.com/food/features/2018/06/25/kaya-pola-banana-malabar-recipe.html"
+    }
+  ],
+  "kallappam": [
+    {
+      "label": "Culinary background · Appam · Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Appam"
+    }
+  ],
+  "vattayappam": [
+    {
+      "label": "Kerala Tourism · Vattayappam",
+      "url": "https://www.keralatourism.org/kerala-food/vattayappam/153/"
+    },
+    {
+      "label": "Malayalam background · വട്ടയപ്പം · Wikipedia",
+      "url": "https://ml.wikipedia.org/wiki/%E0%B4%B5%E0%B4%9F%E0%B5%8D%E0%B4%9F%E0%B4%AF%E0%B4%AA%E0%B5%8D%E0%B4%AA%E0%B4%82"
+    }
+  ],
+  "pesaha-appam": [
+    {
+      "label": "Culinary background · Pesaha appam · Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Pesaha_appam"
+    },
+    {
+      "label": "Malayalam background · പെസഹ അപ്പം · Wikipedia",
+      "url": "https://ml.wikipedia.org/wiki/%E0%B4%AA%E0%B5%86%E0%B4%B8%E0%B4%B9_%E0%B4%85%E0%B4%AA%E0%B5%8D%E0%B4%AA%E0%B4%82"
+    }
+  ],
+  "pesaha-paal": [
+    {
+      "label": "Culinary background · Pesaha appam and its accompanying drink · Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Pesaha_appam"
+    }
+  ],
+  "ottada": [
+    {
+      "label": "Malayalam background · അട · Wikipedia",
+      "url": "https://ml.wikipedia.org/wiki/%E0%B4%85%E0%B4%9F#%E0%B4%93%E0%B4%9F%E0%B5%8D%E0%B4%9F%E0%B4%9F"
+    }
+  ],
+  "gothambu-puttu": [
+    {
+      "label": "Culinary background · Puttu · Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Puttu"
+    },
+    {
+      "label": "Malayalam background · പുട്ട് · Wikipedia",
+      "url": "https://ml.wikipedia.org/wiki/%E0%B4%AA%E0%B5%81%E0%B4%9F%E0%B5%8D%E0%B4%9F%E0%B5%8D"
+    }
+  ],
+  "ragi-puttu": [
+    {
+      "label": "Culinary background · Puttu · Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Puttu"
+    },
+    {
+      "label": "Malayalam background · പുട്ട് · Wikipedia",
+      "url": "https://ml.wikipedia.org/wiki/%E0%B4%AA%E0%B5%81%E0%B4%9F%E0%B5%8D%E0%B4%9F%E0%B5%8D"
+    }
+  ],
+  "chemba-puttu": [
+    {
+      "label": "Culinary background · Puttu · Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Puttu"
+    },
+    {
+      "label": "Kerala Tourism · Puttu and kadala, the rice-flour version",
+      "url": "https://www.keralatourism.org/kerala-food/puttu-kadala/43/"
+    }
+  ],
+  "thattu-dosa": [
+    {
+      "label": "Slurrp · Thattu dosa",
+      "url": "https://www.slurrp.com/article/thattu-dosa--have-you-tried-this-yummy-street-food-from-kerala---1625567627447"
+    },
+    {
+      "label": "Onmanorama · Thattukadas",
+      "url": "https://www.onmanorama.com/food/features/2024/09/18/why-you-should-eat-at-thattukadas-on-your-kerala-visit.html"
+    }
+  ],
+  "kanji-payar": [
+    {
+      "label": "Malayalam background · കഞ്ഞി · Wikipedia",
+      "url": "https://ml.wikipedia.org/wiki/%E0%B4%95%E0%B4%9E%E0%B5%8D%E0%B4%9E%E0%B4%BF"
+    },
+    {
+      "label": "Kerala Tourism · Cherupayar thoran, the usual accompaniment",
+      "url": "https://www.keralatourism.org/kerala-food/cherupayar-thoran/178/"
+    }
+  ],
+  "karkidaka-kanji": [
+    {
+      "label": "Malayalam background · കർക്കടകക്കഞ്ഞി · Wikipedia",
+      "url": "https://ml.wikipedia.org/wiki/%E0%B4%95%E0%B5%BC%E0%B4%95%E0%B5%8D%E0%B4%95%E0%B4%9F%E0%B4%95%E0%B4%95%E0%B5%8D%E0%B4%95%E0%B4%9E%E0%B5%8D%E0%B4%9E%E0%B4%BF"
+    }
+  ],
+  "pazhankanji": [
+    {
+      "label": "Malayalam background · കുളുത്ത് · Wikipedia",
+      "url": "https://ml.wikipedia.org/wiki/%E0%B4%95%E0%B5%81%E0%B4%B3%E0%B5%81%E0%B4%A4%E0%B5%8D%E0%B4%A4%E0%B5%8D"
+    }
+  ],
+  "thiruvathira-puzhukku": [
+    {
+      "label": "Onmanorama · Thiruvathira puzhukku and ettangadi",
+      "url": "https://www.onmanorama.com/food/recipe/2025/01/10/thiruvathira-vrat-fasting-recipes-puzhukku-ettangadi-rituals.html"
+    },
+    {
+      "label": "Malayalam background · പുഴുക്ക് · Wikipedia",
+      "url": "https://ml.wikipedia.org/wiki/%E0%B4%AA%E0%B5%81%E0%B4%B4%E0%B5%81%E0%B4%95%E0%B5%8D%E0%B4%95%E0%B5%8D"
+    }
+  ],
+  "ettangadi": [
+    {
+      "label": "Onmanorama · Ettangadi for Thiruvathira",
+      "url": "https://www.onmanorama.com/food/features/2026/01/02/thiruvathira-festival-kerala-ettangadi-recipe-traditional.html"
+    }
+  ],
+  "chakka-vevichathu": [
+    {
+      "label": "Malayalam background · ചക്കപ്പുഴുക്ക് · Wikipedia",
+      "url": "https://ml.wikipedia.org/wiki/%E0%B4%9A%E0%B4%95%E0%B5%8D%E0%B4%95%E0%B4%AA%E0%B5%8D%E0%B4%AA%E0%B5%81%E0%B4%B4%E0%B5%81%E0%B4%95%E0%B5%8D%E0%B4%95%E0%B5%8D"
+    },
+    {
+      "label": "Culinary background · Jackfruit · Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Jackfruit"
+    }
+  ],
+  "chakka-varatti": [
+    {
+      "label": "Culinary background · Chakkavaratti · Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Chakkavaratti"
+    },
+    {
+      "label": "Malayalam background · ചക്കവരട്ടി · Wikipedia",
+      "url": "https://ml.wikipedia.org/wiki/%E0%B4%9A%E0%B4%95%E0%B5%8D%E0%B4%95%E0%B4%B5%E0%B4%B0%E0%B4%9F%E0%B5%8D%E0%B4%9F%E0%B4%BF"
+    }
+  ],
+  "beans-mezhukkupuratti": [
+    {
+      "label": "Culinary background · Mezhukkupuratti · Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Mezhukkupuratti"
+    },
+    {
+      "label": "Kerala Tourism · Kai mezhukkupuratti, the raw-banana version",
+      "url": "https://www.keralatourism.org/kerala-food/kai-mezhukkupuratti/121/"
+    }
+  ],
+  "koorka-mezhukkupuratti": [
+    {
+      "label": "Onmanorama · Koorka stir-fry",
+      "url": "https://www.onmanorama.com/food/recipe/2019/01/31/koorka-chinese-potato-stir-fry-kerala-recipe.html"
+    },
+    {
+      "label": "Culinary background · Coleus rotundifolius, or koorka · Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Coleus_rotundifolius"
+    }
+  ],
+  "pavakka-varuthathu": [
+    {
+      "label": "Kerala Tourism · Pavakka varuthathu",
+      "url": "https://www.keralatourism.org/kerala-food/bitter-gourd-fry-pavakka/111/"
+    }
+  ],
+  "kichadi": [
+    {
+      "label": "Kerala Tourism · Vellarikka kichadi, the cucumber version",
+      "url": "https://www.keralatourism.org/kerala-food/vellarikka-kichadi/114/"
+    },
+    {
+      "label": "Kerala Tourism · Beetroot kichadi",
+      "url": "https://www.keralatourism.org/kerala-food/beetroot-kichadi/184/"
+    }
+  ],
+  "uppumanga": [
+    {
+      "label": "Onmanorama · Uppumanga curry",
+      "url": "https://www.onmanorama.com/food/recipe/2023/08/05/uppumanga-curry-salted-mangoes-coconut-gravy-onam-recipe.html"
+    },
+    {
+      "label": "Mildly Indian · Brined tender mangoes",
+      "url": "https://mildlyindian.com/maanga-uppilithahu-brined-tender-mangoes/"
+    }
+  ],
+  "pappadam": [
+    {
+      "label": "Malayalam background · പപ്പടം · Wikipedia",
+      "url": "https://ml.wikipedia.org/wiki/%E0%B4%AA%E0%B4%AA%E0%B5%8D%E0%B4%AA%E0%B4%9F%E0%B4%82"
+    },
+    {
+      "label": "Culinary background · Papadam · Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Papadam"
+    }
+  ],
+  "parippu-payasam": [
+    {
+      "label": "Malayalam background · പ്രഥമൻ · Wikipedia",
+      "url": "https://ml.wikipedia.org/wiki/%E0%B4%AA%E0%B5%8D%E0%B4%B0%E0%B4%A5%E0%B4%AE%E0%B5%BB"
+    }
+  ],
+  "kadum-payasam": [
+    {
+      "label": "Oventales · Nei payasam, the related temple payasam",
+      "url": "https://oventales.com/nei-payasam-recipe/"
+    },
+    {
+      "label": "Malayalam background · പായസം · Wikipedia",
+      "url": "https://ml.wikipedia.org/wiki/%E0%B4%AA%E0%B4%BE%E0%B4%AF%E0%B4%B8%E0%B4%82"
+    }
+  ],
+  "semiya-payasam": [
+    {
+      "label": "Kerala Tourism · Semiya payasam",
+      "url": "https://www.keralatourism.org/kerala-food/semiya-payasam/173/"
+    }
+  ],
+  "boli": [
+    {
+      "label": "Culinary background · Boli · Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Boli"
+    },
+    {
+      "label": "Culinary background · Puran poli, a related filled flatbread · Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Puran_poli"
+    }
+  ],
+  "avil-milk": [
+    {
+      "label": "Culinary background · Avil Milk · Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Avil_Milk"
+    },
+    {
+      "label": "The Better India · South India's iconic drinks",
+      "url": "https://thebetterindia.com/297294/history-origin-of-south-india-iconic-drinks-filter-coffee-jigarthanda-tamil-nadu-kerala"
+    }
+  ],
+  "kulukki-sarbath": [
+    {
+      "label": "Malayalam background · കുലുക്കി സർബത്ത് · Wikipedia",
+      "url": "https://ml.wikipedia.org/wiki/%E0%B4%95%E0%B5%81%E0%B4%B2%E0%B5%81%E0%B4%95%E0%B5%8D%E0%B4%95%E0%B4%BF_%E0%B4%B8%E0%B5%BC%E0%B4%AC%E0%B4%A4%E0%B5%8D%E0%B4%A4%E0%B5%8D"
+    }
+  ],
+  "chaya": [
+    {
+      "label": "The News Minute · Kerala's chayakkada",
+      "url": "https://www.thenewsminute.com/kerala/keralas-chayakkada-how-tea-shop-has-shaped-politics-cinema-and-culture-142912"
+    }
+  ],
+  "sharjah-shake": [
+    {
+      "label": "Slurrp · Sharjah shake",
+      "url": "https://www.slurrp.com/article/sharjah-shake-this-banana-milkshake-is-actually-one-of-keralas-best-kept-secrets-1654108519974"
+    },
+    {
+      "label": "Dassana Amit · Sharjah shake",
+      "url": "https://www.vegrecipesofindia.com/sharjah-shake/"
+    }
+  ],
+  "thalassery-falooda": [
+    {
+      "label": "Culinary background · Thalassery cuisine · Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Thalassery_cuisine"
+    },
+    {
+      "label": "Culinary background · Falooda · Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Falooda"
+    }
+  ],
+  "chakkakuru-shake": [
+    {
+      "label": "Culinary background · Jackfruit · Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Jackfruit"
+    }
+  ],
+  "undampori": [
+    {
+      "label": "Malayalam background · ഉണ്ട (പലഹാരം) · Wikipedia",
+      "url": "https://ml.wikipedia.org/wiki/%E0%B4%89%E0%B4%A3%E0%B5%8D%E0%B4%9F_(%E0%B4%AA%E0%B4%B2%E0%B4%B9%E0%B4%BE%E0%B4%B0%E0%B4%82)"
+    },
+    {
+      "label": "Slurrp · Undampori",
+      "url": "https://slurrp.com/article/tried-this-kerala-teatime-snack-undampori-yet-1665238725627"
+    }
+  ],
+  "kerala-oonu": [
+    {
+      "label": "Culinary background · Sadya, and the wider rice-meal tradition · Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Sadya"
+    },
+    {
+      "label": "Kerala Tourism · What is a Kerala sadya",
+      "url": "https://www.keralatourism.org/faq/what-is-kerala-sadya-and-what-is-special-about-it"
+    }
+  ],
+  "nool-porotta": [
+    {
+      "label": "Culinary background · South Indian parotta, including named variations · Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/South_Indian_parotta"
+    }
+  ],
+  "chakkakuru-varuthathu": [
+    {
+      "label": "Culinary background · Jackfruit · Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Jackfruit"
+    }
+  ],
+  "kappa-bajji": [
+    {
+      "label": "Culinary background · Bhaji, the wider batter-fried family · Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Bhaji"
+    },
+    {
+      "label": "Malayalam background · മരച്ചീനി · Wikipedia",
+      "url": "https://ml.wikipedia.org/wiki/%E0%B4%AE%E0%B4%B0%E0%B4%9A%E0%B5%8D%E0%B4%9A%E0%B5%80%E0%B4%A8%E0%B4%BF"
+    }
+  ],
+  "uzhunnu-vada": [
+    {
+      "label": "Kerala Tourism · Uzhunnu vada",
+      "url": "https://www.keralatourism.org/kerala-food/uzhunnu-vada/179/"
+    },
+    {
+      "label": "Malayalam background · ഉഴുന്നുവട · Wikipedia",
+      "url": "https://ml.wikipedia.org/wiki/%E0%B4%89%E0%B4%B4%E0%B5%81%E0%B4%A8%E0%B5%8D%E0%B4%A8%E0%B5%81%E0%B4%B5%E0%B4%9F"
+    }
+  ],
+  "cheera-thoran": [
+    {
+      "label": "Malayalam background · തോരൻ · Wikipedia",
+      "url": "https://ml.wikipedia.org/wiki/%E0%B4%A4%E0%B5%8B%E0%B4%B0%E0%B5%BB"
+    },
+    {
+      "label": "Kerala Tourism · Cabbage thoran, the same method",
+      "url": "https://www.keralatourism.org/kerala-food/cabbage-thoran/185/"
+    }
+  ],
+  "sambharam": [
+    {
+      "label": "Malayalam background · സംഭാരം · Wikipedia",
+      "url": "https://ml.wikipedia.org/wiki/%E0%B4%B8%E0%B4%82%E0%B4%AD%E0%B4%BE%E0%B4%B0%E0%B4%82"
+    },
+    {
+      "label": "Culinary background · Chaas, the wider buttermilk family · Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Chaas"
+    }
+  ],
+  "uppumavu": [
+    {
+      "label": "Kerala Tourism · Rava upma",
+      "url": "https://www.keralatourism.org/kerala-food/rava-upma/170/"
+    },
+    {
+      "label": "Malayalam background · ഉപ്പുമാവ് · Wikipedia",
+      "url": "https://ml.wikipedia.org/wiki/%E0%B4%89%E0%B4%AA%E0%B5%8D%E0%B4%AA%E0%B5%81%E0%B4%AE%E0%B4%BE%E0%B4%B5%E0%B5%8D"
+    }
+  ],
+  "poori-masala": [
+    {
+      "label": "Culinary background · Puri (food) · Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Puri_(food)"
+    }
+  ],
+  "masala-dosa": [
+    {
+      "label": "Culinary background · Masala dosa · Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Masala_dosa"
+    }
+  ],
+  "chatti-pathiri": [
+    {
+      "label": "Kerala Tourism · Chatti pathiri",
+      "url": "https://www.keralatourism.org/kerala-food/chattipathiri/161/"
+    },
+    {
+      "label": "Culinary background · Chatti pathiri · Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Chatti_pathiri"
+    }
+  ],
+  "muttamala": [
+    {
+      "label": "Kerala Tourism · Muttamala and pinjanathappam",
+      "url": "https://www.keralatourism.org/kerala-food/muttamala-pinjanathappam-recipe/163/"
+    },
+    {
+      "label": "Malayalam background · മുട്ടമാല · Wikipedia",
+      "url": "https://ml.wikipedia.org/wiki/%E0%B4%AE%E0%B5%81%E0%B4%9F%E0%B5%8D%E0%B4%9F%E0%B4%AE%E0%B4%BE%E0%B4%B2"
+    }
+  ],
+  "kilikkoodu": [
+    {
+      "label": "Kerala Tourism · Kilikoodu, a Malabar snack",
+      "url": "https://www.keralatourism.org/kerala-article/2023/kilikoodu-malabar-snack/1346"
+    },
+    {
+      "label": "Onmanorama · Kilikoodu",
+      "url": "https://www.onmanorama.com/food/recipe/2018/09/13/kilikoodu-birds-nest-recipe.html"
+    }
+  ],
+  "irachi-pathiri": [
+    {
+      "label": "Onmanorama · Types of pathiri in Malabar",
+      "url": "https://www.onmanorama.com/food/features/2018/05/16/types-of-pathiri-malabar.html"
+    },
+    {
+      "label": "Pachakam · Irachi pathiri",
+      "url": "https://www.pachakam.com/recipes/irachi-pathiri"
+    }
+  ],
+  "pidi-kozhi": [
+    {
+      "label": "Malayalam background · പിടി · Wikipedia",
+      "url": "https://ml.wikipedia.org/wiki/%E0%B4%AA%E0%B4%BF%E0%B4%9F%E0%B4%BF"
+    },
+    {
+      "label": "Kerala Tourism · Kozhippidi, the Malabar version",
+      "url": "https://www.keralatourism.org/kerala-food/kozhippidi-malabar-kerala-food/139/"
+    }
+  ],
+  "kizhi-porotta": [
+    {
+      "label": "Slurrp · Kizhi parotta",
+      "url": "https://www.slurrp.com/article/kizhi-parotta-this-south-indian-egg-chicken-parotta-is-cooked-inside-a-banana-leaf-1643634329283"
+    },
+    {
+      "label": "Onmanorama · Beef porotta in banana leaf",
+      "url": "https://www.onmanorama.com/food/recipe/2019/11/10/beef-porotta-pothi-pollichathu-in-banana-leaf.html"
+    }
+  ],
+  "kappa-biryani": [
+    {
+      "label": "Malayalam background · കപ്പ ബിരിയാണി · Wikipedia",
+      "url": "https://ml.wikipedia.org/wiki/%E0%B4%95%E0%B4%AA%E0%B5%8D%E0%B4%AA_%E0%B4%AC%E0%B4%BF%E0%B4%B0%E0%B4%BF%E0%B4%AF%E0%B4%BE%E0%B4%A3%E0%B4%BF"
+    }
+  ],
+  "kappa-meen-curry": [
+    {
+      "label": "Kerala Tourism · Kappa and fish curry",
+      "url": "https://www.keralatourism.org/kerala-food/kappa-fish-curry/90/"
+    }
+  ],
+  "porotta-beef": [
+    {
+      "label": "Kerala Tourism · Beef fry",
+      "url": "https://www.keralatourism.org/kerala-food/beef-fry/92/"
+    },
+    {
+      "label": "Culinary background · South Indian parotta · Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/South_Indian_parotta"
+    }
+  ],
+  "kakka-fry": [
+    {
+      "label": "Onmanorama · Spicy clam meat fry",
+      "url": "https://www.onmanorama.com/food/recipe/2021/01/23/spicy-clam-meat-fry.html"
+    },
+    {
+      "label": "Pachakam · Nadan clam meat roast",
+      "url": "https://www.pachakam.com/recipes/nadan-clam-meat-kakkaerachi-roast"
+    }
+  ],
+  "palappam-duck": [
+    {
+      "label": "Onmanorama · Syrian duck mappas with appam",
+      "url": "https://www.onmanorama.com/food/recipe/2023/12/22/syrian-duck-mappas-christmas-dish-appam.html"
+    },
+    {
+      "label": "Maria's Menu · Kerala duck curry",
+      "url": "https://mariasmenu.com/duck/kerala-duck-curry"
+    }
+  ],
+  "mutta-curry": [
+    {
+      "label": "Swasthi's Recipes · Kerala egg curry with coconut milk",
+      "url": "https://www.indianhealthyrecipes.com/kerala-egg-curry/"
+    },
+    {
+      "label": "Malayalam background · മുട്ടക്കറി · Wikipedia",
+      "url": "https://ml.wikipedia.org/wiki/%E0%B4%AE%E0%B5%81%E0%B4%9F%E0%B5%8D%E0%B4%9F%E0%B4%95%E0%B5%8D%E0%B4%95%E0%B4%B1%E0%B4%BF"
+    }
+  ],
+  "egg-puffs": [
+    {
+      "label": "Onmanorama · The egg puff's history in Kerala",
+      "url": "https://www.onmanorama.com/food/features/2026/08/03/egg-puff-origin-story-cochin-bakery-kerala-history.html"
+    },
+    {
+      "label": "Onmanorama · Homemade egg puffs",
+      "url": "https://www.onmanorama.com/food/recipe/2019/03/16/homemade-egg-puffs.html"
+    }
+  ],
+  "mutta-bajji": [
+    {
+      "label": "Culinary background · Bhaji, the wider batter-fried family · Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Bhaji"
+    }
+  ],
+  "kada-mutta-fry": [
+    {
+      "label": "Pachakam · Kaada mutta fry",
+      "url": "https://www.pachakam.com/recipes/kaada-mutta-fry-quail-egg-fry"
+    }
+  ],
+  "aleesa": [
+    {
+      "label": "Malayalam background · അലീസ · Wikipedia",
+      "url": "https://ml.wikipedia.org/wiki/%E0%B4%85%E0%B4%B2%E0%B5%80%E0%B4%B8"
+    },
+    {
+      "label": "Culinary background · Harees, the wider wheat-and-meat family · Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Harees"
+    }
+  ],
+  "kallummakkaya-fry": [
+    {
+      "label": "Onmanorama · Malabar mussels",
+      "url": "https://www.onmanorama.com/food/features/2026/03/04/malabar-mussels-kallummakkaya.html"
+    },
+    {
+      "label": "Pachakam · Malabar-style mussel fry",
+      "url": "https://pachakam.com/recipes/mussel-fry-in-malabar-style"
+    }
+  ],
+  "karimeen-fry": [
+    {
+      "label": "Pachakam · Karimeen fry",
+      "url": "https://www.pachakam.com/recipes/pearl-spot-karimeen-fry"
+    },
+    {
+      "label": "Kerala Tourism · Green masala fried fish, a related method",
+      "url": "https://www.keralatourism.org/kerala-food/green-masala-fried-fish/86/"
+    }
+  ],
+  "muttayappam": [
+    {
+      "label": "Culinary background · Appam, including egg appam · Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Appam"
+    }
+  ],
+  "thengamuri": [
+    {
+      "label": "Onmanorama · Thalassery thengamuri and kottathenga",
+      "url": "https://www.onmanorama.com/food/recipe/2018/11/04/thalassery-thengamuri-kottathenga.html"
+    },
+    {
+      "label": "Onmanorama · Thenga muri",
+      "url": "https://www.onmanorama.com/food/recipe/2023/11/29/thenga-muri-thalassery-snack-evening-tea.html"
+    }
+  ],
+  "pork-curry": [
+    {
+      "label": "Kerala Tourism · Pork peralan, a drier version",
+      "url": "https://www.keralatourism.org/kerala-food/pork-peralan/100/"
+    }
+  ],
+  "gothambu-payasam": [
+    {
+      "label": "Onmanorama · Broken wheat payasam",
+      "url": "https://www.onmanorama.com/food/recipe/2022/09/01/broken-wheat-payasam-onam-recipe-tasty-dessert-delicious-kerala-recipe.html"
+    },
+    {
+      "label": "Oventales · Gothambu payasam",
+      "url": "https://oventales.com/gothambu-payasam-broken-wheat-kheer/"
+    }
+  ],
+  "manga-thera": [
+    {
+      "label": "Onmanorama · Maangathera, or mango pappad",
+      "url": "https://www.onmanorama.com/food/recipe/2023/07/04/mango-pappad-maangathera-maanga-pappadam-recipe.html"
+    },
+    {
+      "label": "Culinary background · Aam papad, the wider mango-leather family · Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Aam_papad"
+    }
+  ],
+  "madhura-seva": [
+    {
+      "label": "Slurrp · Madhura seva",
+      "url": "https://slurrp.com/recipes/madhura-seva-1612539433"
+    },
+    {
+      "label": "My Words & Thoughts · Madhura seva",
+      "url": "https://mywordsnthoughts.com/madhura-seva/"
+    }
+  ],
+  "pavakka-theeyal": [
+    {
+      "label": "Kerala Tourism · Theeyal",
+      "url": "https://www.keralatourism.org/kerala-food/theeyal-recipe/127/"
+    },
+    {
+      "label": "Culinary background · Theeyal · Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Theeyal"
+    }
+  ],
+  "moru-curry": [
+    {
+      "label": "Kerala Tourism · Pulissery, the thicker relative",
+      "url": "https://www.keralatourism.org/kerala-food/pulisshery/182/"
+    },
+    {
+      "label": "Culinary background · Pulissery · Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Pulissery"
+    }
+  ],
+  "kothu-porotta": [
+    {
+      "label": "Onmanorama · Masala kothu porotta",
+      "url": "https://www.onmanorama.com/food/recipe/2019/12/05/masala-kothu-porotta-recipe.html"
+    }
+  ],
+  "cheeppappam": [
+    {
+      "label": "Onmanorama · The cheeppappam of Malabar",
+      "url": "https://www.onmanorama.com/food/recipe/2018/12/02/the-unique-cheeppappam-of-malabar.html"
+    }
+  ],
+  "kalmas": [
+    {
+      "label": "Pachakam · Kalmas, a Kannur iftar snack",
+      "url": "https://www.pachakam.com/recipes/kalmas-ifthar-snack"
+    }
+  ],
+  "karthika-puzhukku": [
+    {
+      "label": "Malayalam background · പുഴുക്ക് · Wikipedia",
+      "url": "https://ml.wikipedia.org/wiki/%E0%B4%AA%E0%B5%81%E0%B4%B4%E0%B5%81%E0%B4%95%E0%B5%8D%E0%B4%95%E0%B5%8D"
+    },
+    {
+      "label": "Malayalam background · തൃക്കാർത്തിക · Wikipedia",
+      "url": "https://ml.wikipedia.org/wiki/%E0%B4%A4%E0%B5%83%E0%B4%95%E0%B5%8D%E0%B4%95%E0%B4%BE%E0%B5%BC%E0%B4%A4%E0%B5%8D%E0%B4%A4%E0%B4%BF%E0%B4%95"
+    }
+  ],
+  "elanchi": [
+    {
+      "label": "Onmanorama · Madakku san, or elanchi",
+      "url": "https://www.onmanorama.com/food/recipe/2018/06/30/coconut-filled-maida-dosa-sweet-rolls.html"
+    }
   ]
 }

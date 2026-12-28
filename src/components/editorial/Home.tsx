@@ -18,6 +18,11 @@ import type { District } from "@/types";
 import KeralaMap from "./KeralaMap";
 import OfficialFilms from "./OfficialFilms";
 
+type CalendarData = {
+  month: number;
+  monthName: string;
+  festivals: { id: string; slug: string; name: string; district: string; dateLabel: string; image: string }[];
+};
 type GeographyData = {
   districts: District[];
   placesByDistrict: Record<string, { name: string; slug: string }[]>;
@@ -250,8 +255,41 @@ function Geography({ districts, placesByDistrict }: GeographyData) {
   );
 }
 
-function Seasons() {
-  const [active, setActive] = useState(0);
+function ThisMonth({ month, monthName, festivals }: CalendarData) {
+  if (!festivals.length) return null;
+  return (
+    <section className="month-section wrap" aria-label={`Kerala in ${monthName}`}>
+      <SectionHeading
+        label="THIS MONTH IN KERALA"
+        title={`Usually held in ${monthName}.`}
+      >
+        <TextLink href={`/events?month=${month}`}>All {monthName} festivals</TextLink>
+      </SectionHeading>
+      <div className="month-grid">
+        {festivals.map((event) => (
+          <Link key={event.slug} href={`/events/${event.slug}`} className="story-card">
+            <Photo
+              src={event.image}
+              subjectKey={`events/${event.id}`}
+              alt={event.name}
+              className="month-photo"
+              sizes="(max-width: 767px) 100vw, 33vw"
+            />
+            <p className="eyebrow">{event.district} / {event.dateLabel}</p>
+            <h3>{event.name}</h3>
+          </Link>
+        ))}
+      </div>
+      <p className="planner-note">
+        Dates move from year to year. Confirm this year’s programme before you travel.
+      </p>
+    </section>
+  );
+}
+
+function Seasons({ month }: { month: number }) {
+  // Monsoon is June to September, winter October to February, summer March to May.
+  const [active, setActive] = useState(month >= 6 && month <= 9 ? 0 : month >= 3 && month <= 5 ? 2 : 1);
   const season = seasons[active];
   return (
     <section className="season-section">
@@ -311,7 +349,7 @@ function Seasons() {
   );
 }
 
-export default function HomePage({ geography }: { geography: GeographyData }) {
+export default function HomePage({ geography, calendar }: { geography: GeographyData; calendar: CalendarData }) {
   return (
     <>
       <Hero />
@@ -355,7 +393,8 @@ export default function HomePage({ geography }: { geography: GeographyData }) {
       </section>
       <Landscapes />
       <Geography {...geography} />
-      <Seasons />
+      <Seasons month={calendar.month} />
+      <ThisMonth {...calendar} />
       <section className="journeys-section wrap">
         <SectionHeading
           label="04 / TAKE THE LONG WAY"

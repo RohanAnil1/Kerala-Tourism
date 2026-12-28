@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-10-29",
+  "checkedAt": "2026-12-28",
   "method": "Explicitly reviewed subject photographs from Commons, photographer-published Creative Commons files, and government reproduction policies. Captions, location references, rights reviews, creator and source are retained.",
   "images": [
     {
@@ -7171,6 +7171,1926 @@
           "name": "Silent Valley National Park",
           "match": "The corrected photograph explicitly identifies Silent Valley in Kerala; the previous Kurangini Hills image from Tamil Nadu is rejected.",
           "alt": "Dense evergreen canopy in Silent Valley National Park, Kerala"
+        }
+      ]
+    },
+    {
+      "src": "/media/24aa1c3aad9a4f.jpg",
+      "alt": "A plate of dark brown neyyappam with thin crisp edges",
+      "credit": "Samphotography",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Kerala_Neyyappam.jpg",
+      "reference": "https://commons.wikimedia.org/wiki/File:Kerala_Neyyappam.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Kerala_Neyyappam.jpg",
+      "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Kerala_Neyyappam.jpg/1280px-Kerala_Neyyappam.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "verifiedAt": "2026-12-28",
+      "subjects": [
+        {
+          "key": "dishes/neyyappam",
+          "name": "Neyyappam",
+          "match": "The title and description identify neyyappam and its rice, jaggery and ghee batter; the photograph shows the round fried cakes with frilled edges.",
+          "alt": "A plate of dark brown neyyappam with thin crisp edges"
+        }
+      ]
+    },
+    {
+      "src": "/media/64333f6fa408a5.jpg",
+      "alt": "Fried rice-flour tubes of kuzhalappam on white paper",
+      "credit": "Devika Varier",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Kozhalappam_-_Kerala_cuisine.jpg",
+      "reference": "https://commons.wikimedia.org/wiki/File:Kozhalappam_-_Kerala_cuisine.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Kozhalappam_-_Kerala_cuisine.jpg",
+      "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Kozhalappam_-_Kerala_cuisine.jpg/1280px-Kozhalappam_-_Kerala_cuisine.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "verifiedAt": "2026-12-28",
+      "subjects": [
+        {
+          "key": "dishes/kuzhalappam",
+          "name": "Kuzhalappam",
+          "match": "The title names kozhalappam, a common spelling, and the description mentions the tube-like curl; the photograph shows the rolled fried tubes.",
+          "alt": "Fried rice-flour tubes of kuzhalappam on white paper"
+        }
+      ]
+    },
+    {
+      "src": "/media/4fa62bf148c071.jpg",
+      "alt": "Flower-shaped achappam spilling from a paper bag beside a glass of black tea",
+      "credit": "Devika Varier",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Achappam_-_Kerala_cuisine.JPG",
+      "reference": "https://commons.wikimedia.org/wiki/File:Achappam_-_Kerala_cuisine.JPG",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Achappam_-_Kerala_cuisine.JPG",
+      "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Achappam_-_Kerala_cuisine.JPG/1280px-Achappam_-_Kerala_cuisine.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "verifiedAt": "2026-12-28",
+      "subjects": [
+        {
+          "key": "dishes/achappam",
+          "name": "Achappam",
+          "match": "The title names achappam and the description mentions rice flour and deep-frying; the photograph shows the moulded rose shape.",
+          "alt": "Flower-shaped achappam spilling from a paper bag beside a glass of black tea"
+        }
+      ]
+    },
+    {
+      "src": "/media/023d29da6e8f9a.jpg",
+      "alt": "A close view of brown ariyunda, sweet balls of roasted rice and jaggery",
+      "credit": "Pradeep717",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Ariyunda_01.jpg",
+      "reference": "https://commons.wikimedia.org/wiki/File:Ariyunda_01.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Ariyunda_01.jpg",
+      "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Ariyunda_01.jpg/1280px-Ariyunda_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "verifiedAt": "2026-12-28",
+      "subjects": [
+        {
+          "key": "dishes/ariyunda",
+          "name": "Ariyunda",
+          "match": "The title names ariyunda and the description calls it a snack made from rice; the photograph shows the coarse roasted-rice balls.",
+          "alt": "A close view of brown ariyunda, sweet balls of roasted rice and jaggery"
+        }
+      ]
+    },
+    {
+      "src": "/media/885a3ac6ad26b9.jpg",
+      "alt": "Four sesame and jaggery ellunda stacked in a small pyramid",
+      "credit": "Navaneeth Krishnan S",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Ellunda_or_Sesame_Seeds_Sweet_Ball_03.jpg",
+      "reference": "https://commons.wikimedia.org/wiki/File:Ellunda_or_Sesame_Seeds_Sweet_Ball_03.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/2/26/Ellunda_or_Sesame_Seeds_Sweet_Ball_03.jpg",
+      "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Ellunda_or_Sesame_Seeds_Sweet_Ball_03.jpg/1280px-Ellunda_or_Sesame_Seeds_Sweet_Ball_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "verifiedAt": "2026-12-28",
+      "subjects": [
+        {
+          "key": "dishes/ellunda",
+          "name": "Ellunda",
+          "match": "The title identifies ellunda as sesame-seed sweet balls; the photograph shows the seeds bound in dark jaggery.",
+          "alt": "Four sesame and jaggery ellunda stacked in a small pyramid"
+        }
+      ]
+    },
+    {
+      "src": "/media/ffff7c942e6a84.jpg",
+      "alt": "Four pale avalose unda dusted with roasted rice powder",
+      "credit": "Devika Varier",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Avilosunda_-_Kerala_cuisine.jpg",
+      "reference": "https://commons.wikimedia.org/wiki/File:Avilosunda_-_Kerala_cuisine.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/9/93/Avilosunda_-_Kerala_cuisine.jpg",
+      "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Avilosunda_-_Kerala_cuisine.jpg/1280px-Avilosunda_-_Kerala_cuisine.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "verifiedAt": "2026-12-28",
+      "subjects": [
+        {
+          "key": "dishes/avalose-unda",
+          "name": "Avalose Unda",
+          "match": "The title uses the spelling avilosunda and the description mentions jaggery syrup rolled into balls; the photograph shows the dusted finish.",
+          "alt": "Four pale avalose unda dusted with roasted rice powder"
+        }
+      ]
+    },
+    {
+      "src": "/media/64676b0a5e8e0e.jpg",
+      "alt": "Folded leaf parcels of kumbilappam arranged on a banana leaf",
+      "credit": "Varghese K James",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Wrapped_Kumbilappam_-_Kerala_-_IMG_20210331_171153.jpg",
+      "reference": "https://commons.wikimedia.org/wiki/File:Wrapped_Kumbilappam_-_Kerala_-_IMG_20210331_171153.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/7/79/Wrapped_Kumbilappam_-_Kerala_-_IMG_20210331_171153.jpg",
+      "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Wrapped_Kumbilappam_-_Kerala_-_IMG_20210331_171153.jpg/1280px-Wrapped_Kumbilappam_-_Kerala_-_IMG_20210331_171153.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "verifiedAt": "2026-12-28",
+      "subjects": [
+        {
+          "key": "dishes/kumbilappam",
+          "name": "Kumbilappam",
+          "match": "The title and description identify kumbilappam as a steamed jackfruit snack wrapped in leaf cones, which the photograph shows.",
+          "alt": "Folded leaf parcels of kumbilappam arranged on a banana leaf"
+        }
+      ]
+    },
+    {
+      "src": "/media/3f36e9a07576ef.jpg",
+      "alt": "Leaf-wrapped ela ada on a steel tray in a Kerala snack shop",
+      "credit": "Vis M",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Ada_02.jpg",
+      "reference": "https://commons.wikimedia.org/wiki/File:Ada_02.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/3/39/Ada_02.jpg",
+      "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Ada_02.jpg/1280px-Ada_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "verifiedAt": "2026-12-28",
+      "subjects": [
+        {
+          "key": "dishes/ela-ada",
+          "name": "Ela Ada",
+          "match": "The title and description identify ada as a snack food of Kerala; the photograph shows the banana-leaf parcels as they are sold.",
+          "alt": "Leaf-wrapped ela ada on a steel tray in a Kerala snack shop"
+        }
+      ]
+    },
+    {
+      "src": "/media/a32cd72b72e7fa.jpg",
+      "alt": "Orange ribbons of pakkavada heaped in a steel tray",
+      "credit": "Vis M",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Pakkavada.jpg",
+      "reference": "https://commons.wikimedia.org/wiki/File:Pakkavada.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Pakkavada.jpg",
+      "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Pakkavada.jpg/1280px-Pakkavada.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "verifiedAt": "2026-12-28",
+      "subjects": [
+        {
+          "key": "dishes/pakkavada",
+          "name": "Pakkavada",
+          "match": "The title and description name pakkavada and the file is catalogued among Kerala snack foods; the photograph shows the ribbon form.",
+          "alt": "Orange ribbons of pakkavada heaped in a steel tray"
+        }
+      ]
+    },
+    {
+      "src": "/media/2344afb48ca07b.jpg",
+      "alt": "Jaggery-coated banana pieces of sharkara varatti heaped on a plate",
+      "credit": "കാക്കര",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Sarkkara_Urutti_-_%E0%B4%B6%E0%B5%BC%E0%B4%95%E0%B5%8D%E0%B4%95%E0%B4%B0_%E0%B4%89%E0%B4%B0%E0%B5%81%E0%B4%9F%E0%B5%8D%E0%B4%9F%E0%B4%BF.JPG",
+      "reference": "https://commons.wikimedia.org/wiki/File:Sarkkara_Urutti_-_%E0%B4%B6%E0%B5%BC%E0%B4%95%E0%B5%8D%E0%B4%95%E0%B4%B0_%E0%B4%89%E0%B4%B0%E0%B5%81%E0%B4%9F%E0%B5%8D%E0%B4%9F%E0%B4%BF.JPG",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Sarkkara_Urutti_-_%E0%B4%B6%E0%B5%BC%E0%B4%95%E0%B5%8D%E0%B4%95%E0%B4%B0_%E0%B4%89%E0%B4%B0%E0%B5%81%E0%B4%9F%E0%B5%8D%E0%B4%9F%E0%B4%BF.JPG",
+      "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Sarkkara_Urutti_-_%E0%B4%B6%E0%B5%BC%E0%B4%95%E0%B5%8D%E0%B4%95%E0%B4%B0_%E0%B4%89%E0%B4%B0%E0%B5%81%E0%B4%9F%E0%B5%8D%E0%B4%9F%E0%B4%BF.JPG/1280px-Sarkkara_Urutti_-_%E0%B4%B6%E0%B5%BC%E0%B4%95%E0%B5%8D%E0%B4%95%E0%B4%B0_%E0%B4%89%E0%B4%B0%E0%B5%81%E0%B4%9F%E0%B5%8D%E0%B4%9F%E0%B4%BF.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "verifiedAt": "2026-12-28",
+      "subjects": [
+        {
+          "key": "dishes/sharkara-varatti",
+          "name": "Sharkara Varatti",
+          "match": "The description lists the Malayalam names, including sharkara varatti and sharkara upperi; the photograph shows the coated thick pieces.",
+          "alt": "Jaggery-coated banana pieces of sharkara varatti heaped on a plate"
+        }
+      ]
+    },
+    {
+      "src": "/media/4d95888a3f287d.jpg",
+      "alt": "A bowl of golden jackfruit chips with a few spilling onto a dark surface",
+      "credit": "Shobha Elizabeth John",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Kerala_jackfruit_chips.JPG",
+      "reference": "https://commons.wikimedia.org/wiki/File:Kerala_jackfruit_chips.JPG",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/d/db/Kerala_jackfruit_chips.JPG",
+      "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Kerala_jackfruit_chips.JPG/1280px-Kerala_jackfruit_chips.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "verifiedAt": "2026-12-28",
+      "subjects": [
+        {
+          "key": "dishes/chakka-chips",
+          "name": "Jackfruit Chips",
+          "match": "The title and description identify Kerala jackfruit chips; the photograph shows the narrow fried strips.",
+          "alt": "A bowl of golden jackfruit chips with a few spilling onto a dark surface"
+        }
+      ]
+    },
+    {
+      "src": "/media/38d16e3d921305.jpg",
+      "alt": "Thin white tapioca chips piled in a glass shop display",
+      "credit": "Vis M",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Tapioca_chips_02.jpg",
+      "reference": "https://commons.wikimedia.org/wiki/File:Tapioca_chips_02.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/7/77/Tapioca_chips_02.jpg",
+      "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Tapioca_chips_02.jpg/1280px-Tapioca_chips_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "verifiedAt": "2026-12-28",
+      "subjects": [
+        {
+          "key": "dishes/kappa-chips",
+          "name": "Tapioca Chips",
+          "match": "The title and description identify tapioca chips and the file is catalogued under cassava in Kerala; the photograph shows the pale thin slices.",
+          "alt": "Thin white tapioca chips piled in a glass shop display"
+        }
+      ]
+    },
+    {
+      "src": "/media/3eaf920fd15626.jpg",
+      "alt": "Freshly fried parippu vada with tongs in a tea-shop tray",
+      "credit": "RanjithSiji",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Parippuvada.JPG",
+      "reference": "https://commons.wikimedia.org/wiki/File:Parippuvada.JPG",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Parippuvada.JPG",
+      "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Parippuvada.JPG/1280px-Parippuvada.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "verifiedAt": "2026-12-28",
+      "subjects": [
+        {
+          "key": "dishes/parippu-vada",
+          "name": "Parippu Vada",
+          "match": "The title and Commons category identify parippuvada; the photograph shows the coarse lentil discs.",
+          "alt": "Freshly fried parippu vada with tongs in a tea-shop tray"
+        }
+      ]
+    },
+    {
+      "src": "/media/4cf7acdf526b54.jpg",
+      "alt": "Onion strands visible in fried ulli vada arranged in a steel bowl",
+      "credit": "Ks.mini",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E0%B4%89%E0%B4%B3%E0%B5%8D%E0%B4%B3%E0%B4%BF%E0%B4%B5%E0%B4%9F.jpg",
+      "reference": "https://commons.wikimedia.org/wiki/File:%E0%B4%89%E0%B4%B3%E0%B5%8D%E0%B4%B3%E0%B4%BF%E0%B4%B5%E0%B4%9F.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/7/7c/%E0%B4%89%E0%B4%B3%E0%B5%8D%E0%B4%B3%E0%B4%BF%E0%B4%B5%E0%B4%9F.jpg",
+      "download": "https://upload.wikimedia.org/wikipedia/commons/7/7c/%E0%B4%89%E0%B4%B3%E0%B5%8D%E0%B4%B3%E0%B4%BF%E0%B4%B5%E0%B4%9F.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "verifiedAt": "2026-12-28",
+      "subjects": [
+        {
+          "key": "dishes/ulli-vada",
+          "name": "Ulli Vada",
+          "match": "The Malayalam title names ullivada and the description calls it the onion vada commonly seen in Kerala; onion strands are visible.",
+          "alt": "Onion strands visible in fried ulli vada arranged in a steel bowl"
+        }
+      ]
+    },
+    {
+      "src": "/media/cda13e003cdc3a.jpg",
+      "alt": "Long batter-fried chillies on a large steel plate at a roadside stall",
+      "credit": "Vis M",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Mulaku_bhajji.jpg",
+      "reference": "https://commons.wikimedia.org/wiki/File:Mulaku_bhajji.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/6/65/Mulaku_bhajji.jpg",
+      "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Mulaku_bhajji.jpg/1280px-Mulaku_bhajji.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "verifiedAt": "2026-12-28",
+      "subjects": [
+        {
+          "key": "dishes/mulaku-bajji",
+          "name": "Mulaku Bajji",
+          "match": "The title and description name mulaku bhajji; the photograph shows long batter-coated chillies at a stall with Malayalam signs.",
+          "alt": "Long batter-fried chillies on a large steel plate at a roadside stall"
+        }
+      ]
+    },
+    {
+      "src": "/media/0a43b4414c5b4a.jpg",
+      "alt": "Batter-fried strips of raw plantain on a round steel plate",
+      "credit": "Vis M",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Kaya_bhajji.jpg",
+      "reference": "https://commons.wikimedia.org/wiki/File:Kaya_bhajji.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Kaya_bhajji.jpg",
+      "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Kaya_bhajji.jpg/1280px-Kaya_bhajji.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "verifiedAt": "2026-12-28",
+      "subjects": [
+        {
+          "key": "dishes/kaya-bajji",
+          "name": "Kaya Bajji",
+          "match": "The title and description name kaya bhajji; the photograph shows the long fried plantain pieces at a stall.",
+          "alt": "Batter-fried strips of raw plantain on a round steel plate"
+        }
+      ]
+    },
+    {
+      "src": "/media/6941f22703c298.jpg",
+      "alt": "Coloured slabs of Kozhikodan halwa stacked in a shop",
+      "credit": "Abilngeorge",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Kozhikode_Halwa.jpg",
+      "reference": "https://commons.wikimedia.org/wiki/File:Kozhikode_Halwa.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/8/82/Kozhikode_Halwa.jpg",
+      "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Kozhikode_Halwa.jpg/1280px-Kozhikode_Halwa.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "verifiedAt": "2026-12-28",
+      "subjects": [
+        {
+          "key": "dishes/kozhikodan-halwa",
+          "name": "Kozhikodan Halwa",
+          "match": "The title and description identify Kozhikode halwa in a shop; the photograph shows the coloured blocks sold by weight.",
+          "alt": "Coloured slabs of Kozhikodan halwa stacked in a shop"
+        }
+      ]
+    },
+    {
+      "src": "/media/74d6f558930d09.jpg",
+      "alt": "A round kalathappam with a browned, bubbled surface",
+      "credit": "Ranjithsiji",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Kalthappam_Front.JPG",
+      "reference": "https://commons.wikimedia.org/wiki/File:Kalthappam_Front.JPG",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Kalthappam_Front.JPG",
+      "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Kalthappam_Front.JPG/1280px-Kalthappam_Front.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "verifiedAt": "2026-12-28",
+      "subjects": [
+        {
+          "key": "dishes/kalathappam",
+          "name": "Kalathappam",
+          "match": "The title and Commons category identify kalthappam; the photograph shows the whole pan-cooked cake with its browned surface.",
+          "alt": "A round kalathappam with a browned, bubbled surface"
+        }
+      ]
+    },
+    {
+      "src": "/media/861973671c8ae7.jpg",
+      "alt": "Sugar-glazed layers of madakku seva on a plate",
+      "credit": "NIDHIN",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:MADAKKU_SEVA.jpg",
+      "reference": "https://commons.wikimedia.org/wiki/File:MADAKKU_SEVA.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/6/60/MADAKKU_SEVA.jpg",
+      "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/MADAKKU_SEVA.jpg/1280px-MADAKKU_SEVA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "verifiedAt": "2026-12-28",
+      "subjects": [
+        {
+          "key": "dishes/madakku-seva",
+          "name": "Madakku Seva",
+          "match": "The title and description name madakku seva; the photograph shows the folded, fried and sugar-glazed layers.",
+          "alt": "Sugar-glazed layers of madakku seva on a plate"
+        }
+      ]
+    },
+    {
+      "src": "/media/1090d5ab2b7014.jpg",
+      "alt": "Golden unnakkaya, one broken open to show the filling",
+      "credit": "Renupradhul",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Unnakkaya.JPG",
+      "reference": "https://commons.wikimedia.org/wiki/File:Unnakkaya.JPG",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Unnakkaya.JPG",
+      "download": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Unnakkaya.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "verifiedAt": "2026-12-28",
+      "subjects": [
+        {
+          "key": "dishes/unnakkaya",
+          "name": "Unnakkaya",
+          "match": "The title names unnakkaya and the description explains the stuffed and fried plantain; the photograph shows one opened to its filling.",
+          "alt": "Golden unnakkaya, one broken open to show the filling"
+        }
+      ]
+    },
+    {
+      "src": "/media/052624eaa56256.jpg",
+      "alt": "Whole stuffed and fried bananas of pazham nirachathu on a shop tray",
+      "credit": "Vis M",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Pazham_nirachathu_05.jpg",
+      "reference": "https://commons.wikimedia.org/wiki/File:Pazham_nirachathu_05.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/6/64/Pazham_nirachathu_05.jpg",
+      "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Pazham_nirachathu_05.jpg/1280px-Pazham_nirachathu_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "verifiedAt": "2026-12-28",
+      "subjects": [
+        {
+          "key": "dishes/pazham-nirachathu",
+          "name": "Pazham Nirachathu",
+          "match": "The title and description name pazham nirachathu; the photograph shows whole fried bananas on a Kerala snack counter.",
+          "alt": "Whole stuffed and fried bananas of pazham nirachathu on a shop tray"
+        }
+      ]
+    },
+    {
+      "src": "/media/6771575308af38.jpg",
+      "alt": "A wedge of kayappola showing pieces of banana set in egg",
+      "credit": "Ranjithsiji",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Kayappola_-_malabar_evening_snack_from_kerala.jpeg",
+      "reference": "https://commons.wikimedia.org/wiki/File:Kayappola_-_malabar_evening_snack_from_kerala.jpeg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Kayappola_-_malabar_evening_snack_from_kerala.jpeg",
+      "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Kayappola_-_malabar_evening_snack_from_kerala.jpeg/1280px-Kayappola_-_malabar_evening_snack_from_kerala.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "verifiedAt": "2026-12-28",
+      "subjects": [
+        {
+          "key": "dishes/kayappola",
+          "name": "Kayappola",
+          "match": "The title and description identify kayappola made with egg, banana and sugar; the photograph shows the banana pieces in the cut wedge.",
+          "alt": "A wedge of kayappola showing pieces of banana set in egg"
+        }
+      ]
+    },
+    {
+      "src": "/media/96fb5ec724eea1.jpg",
+      "alt": "Three small kallappam served in chickpea curry with curry leaves",
+      "credit": "Aiwin Soji",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Kallappam_with_Gram_curry.jpg",
+      "reference": "https://commons.wikimedia.org/wiki/File:Kallappam_with_Gram_curry.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Kallappam_with_Gram_curry.jpg",
+      "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Kallappam_with_Gram_curry.jpg/1280px-Kallappam_with_Gram_curry.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "verifiedAt": "2026-12-28",
+      "subjects": [
+        {
+          "key": "dishes/kallappam",
+          "name": "Kallappam",
+          "match": "The title and description identify kallappam with gram curry; the photograph shows the thick pancakes with visible air holes.",
+          "alt": "Three small kallappam served in chickpea curry with curry leaves"
+        }
+      ]
+    },
+    {
+      "src": "/media/8e173cd07b0866.jpg",
+      "alt": "Round vattayappam topped with banana in a Kerala snack shop",
+      "credit": "Vis M",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Vattayappam_round.jpg",
+      "reference": "https://commons.wikimedia.org/wiki/File:Vattayappam_round.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Vattayappam_round.jpg",
+      "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Vattayappam_round.jpg/1280px-Vattayappam_round.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "verifiedAt": "2026-12-28",
+      "subjects": [
+        {
+          "key": "dishes/vattayappam",
+          "name": "Vattayappam",
+          "match": "The title, description and Commons category identify vattayappam; the photograph shows whole round steamed cakes.",
+          "alt": "Round vattayappam topped with banana in a Kerala snack shop"
+        }
+      ]
+    },
+    {
+      "src": "/media/24f4474b89fb59.jpg",
+      "alt": "Steamed pesaha appam on banana leaf with a palm-leaf cross on top",
+      "credit": "Varghese K James",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Pesaha_Appam_-_Kerala_-_IMG_20210401_184649.jpg",
+      "reference": "https://commons.wikimedia.org/wiki/File:Pesaha_Appam_-_Kerala_-_IMG_20210401_184649.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Pesaha_Appam_-_Kerala_-_IMG_20210401_184649.jpg",
+      "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Pesaha_Appam_-_Kerala_-_IMG_20210401_184649.jpg/1280px-Pesaha_Appam_-_Kerala_-_IMG_20210401_184649.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "verifiedAt": "2026-12-28",
+      "subjects": [
+        {
+          "key": "dishes/pesaha-appam",
+          "name": "Pesaha Appam",
+          "match": "The title and description identify pesaha appam made by Saint Thomas Christians before Good Friday; the photograph shows the palm-leaf cross.",
+          "alt": "Steamed pesaha appam on banana leaf with a palm-leaf cross on top"
+        }
+      ]
+    },
+    {
+      "src": "/media/2df38e6ec51b38.jpg",
+      "alt": "Pesaha paal in a clay pot with a wooden ladle",
+      "credit": "Varghese K James",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Pesaha_Paal_-_Kerala_-_IMG_20210401_184903.jpg",
+      "reference": "https://commons.wikimedia.org/wiki/File:Pesaha_Paal_-_Kerala_-_IMG_20210401_184903.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/3/33/Pesaha_Paal_-_Kerala_-_IMG_20210401_184903.jpg",
+      "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Pesaha_Paal_-_Kerala_-_IMG_20210401_184903.jpg/1280px-Pesaha_Paal_-_Kerala_-_IMG_20210401_184903.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "verifiedAt": "2026-12-28",
+      "subjects": [
+        {
+          "key": "dishes/pesaha-paal",
+          "name": "Pesaha Paal",
+          "match": "The title and description identify pesaha paal, made to accompany pesaha appam; the photograph shows the thick drink in a clay pot.",
+          "alt": "Pesaha paal in a clay pot with a wooden ladle"
+        }
+      ]
+    },
+    {
+      "src": "/media/4e9bf5b59cea76.jpg",
+      "alt": "Two ottada on a steel plate, their surfaces dotted with small holes",
+      "credit": "Basheernewbazar",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E0%B4%93%E0%B4%9F%E0%B5%8D%E0%B4%9F%E0%B4%9F.jpg",
+      "reference": "https://commons.wikimedia.org/wiki/File:%E0%B4%93%E0%B4%9F%E0%B5%8D%E0%B4%9F%E0%B4%9F.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/8/87/%E0%B4%93%E0%B4%9F%E0%B5%8D%E0%B4%9F%E0%B4%9F.jpg",
+      "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/%E0%B4%93%E0%B4%9F%E0%B5%8D%E0%B4%9F%E0%B4%9F.jpg/1280px-%E0%B4%93%E0%B4%9F%E0%B5%8D%E0%B4%9F%E0%B4%9F.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "verifiedAt": "2026-12-28",
+      "subjects": [
+        {
+          "key": "dishes/ottada",
+          "name": "Ottada",
+          "match": "The Malayalam title names ottada and the description links the name to the small holes, which are clearly visible.",
+          "alt": "Two ottada on a steel plate, their surfaces dotted with small holes"
+        }
+      ]
+    },
+    {
+      "src": "/media/c277d500791920.jpg",
+      "alt": "A cylinder of light brown wheat puttu on a white plate",
+      "credit": "Varghese K James",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Wheat_Puttu_-_Kerala_-_IMG_20210331_085016.jpg",
+      "reference": "https://commons.wikimedia.org/wiki/File:Wheat_Puttu_-_Kerala_-_IMG_20210331_085016.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Wheat_Puttu_-_Kerala_-_IMG_20210331_085016.jpg",
+      "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Wheat_Puttu_-_Kerala_-_IMG_20210331_085016.jpg/1280px-Wheat_Puttu_-_Kerala_-_IMG_20210331_085016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "verifiedAt": "2026-12-28",
+      "subjects": [
+        {
+          "key": "dishes/gothambu-puttu",
+          "name": "Wheat Puttu",
+          "match": "The title and description name wheat puttu; the photograph shows the light brown steamed cylinder layered with coconut.",
+          "alt": "A cylinder of light brown wheat puttu on a white plate"
+        }
+      ]
+    },
+    {
+      "src": "/media/0b23d2723c3182.jpg",
+      "alt": "Dark ragi puttu layered with coconut beside a bowl of chickpea curry",
+      "credit": "Vaidehi Pujary",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Ragi_Puttu.jpg",
+      "reference": "https://commons.wikimedia.org/wiki/File:Ragi_Puttu.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/2/27/Ragi_Puttu.jpg",
+      "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Ragi_Puttu.jpg/1280px-Ragi_Puttu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "verifiedAt": "2026-12-28",
+      "subjects": [
+        {
+          "key": "dishes/ragi-puttu",
+          "name": "Ragi Puttu",
+          "match": "The title names ragi puttu and the description explains the steamed puttu method; the dark millet layers are clear in the photograph.",
+          "alt": "Dark ragi puttu layered with coconut beside a bowl of chickpea curry"
+        }
+      ]
+    },
+    {
+      "src": "/media/80dcb4a52a7029.jpg",
+      "alt": "Red-brown chemba puttu topped with coconut, beside a pan of green gram curry",
+      "credit": "Shamla.cheralayikkal",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Puttu_made_with_Chembavari_rice_and_green_gram_gravy.jpg",
+      "reference": "https://commons.wikimedia.org/wiki/File:Puttu_made_with_Chembavari_rice_and_green_gram_gravy.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/6/66/Puttu_made_with_Chembavari_rice_and_green_gram_gravy.jpg",
+      "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Puttu_made_with_Chembavari_rice_and_green_gram_gravy.jpg/1280px-Puttu_made_with_Chembavari_rice_and_green_gram_gravy.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "verifiedAt": "2026-12-28",
+      "subjects": [
+        {
+          "key": "dishes/chemba-puttu",
+          "name": "Chemba Puttu",
+          "match": "The title identifies puttu made with chembavari, a red rice, and the photograph shows the red-brown rounds.",
+          "alt": "Red-brown chemba puttu topped with coconut, beside a pan of green gram curry"
+        }
+      ]
+    },
+    {
+      "src": "/media/71b5b5d2a581e4.jpg",
+      "alt": "Small, thick thattu dosas stacked on a banana leaf at a stall",
+      "credit": "Vis M",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Thattu_dosa_03.jpg",
+      "reference": "https://commons.wikimedia.org/wiki/File:Thattu_dosa_03.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Thattu_dosa_03.jpg",
+      "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Thattu_dosa_03.jpg/1280px-Thattu_dosa_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "verifiedAt": "2026-12-28",
+      "subjects": [
+        {
+          "key": "dishes/thattu-dosa",
+          "name": "Thattu Dosa",
+          "match": "The title and description identify freshly made thattu dosa at a thattu kada.",
+          "alt": "Small, thick thattu dosas stacked on a banana leaf at a stall"
+        }
+      ]
+    },
+    {
+      "src": "/media/54254c8f423036.jpg",
+      "alt": "A steel bowl of kanji beside a plate of green gram and red pickle",
+      "credit": "Manojk",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E0%B4%95%E0%B4%9E%E0%B5%8D%E0%B4%9E%E0%B4%BF%E0%B4%AF%E0%B5%81%E0%B4%82_%E0%B4%AA%E0%B4%AF%E0%B4%B1%E0%B5%81%E0%B4%82_%E0%B4%85%E0%B4%9A%E0%B5%8D%E0%B4%9A%E0%B4%BE%E0%B4%B1%E0%B5%81%E0%B4%82.jpg",
+      "reference": "https://commons.wikimedia.org/wiki/File:%E0%B4%95%E0%B4%9E%E0%B5%8D%E0%B4%9E%E0%B4%BF%E0%B4%AF%E0%B5%81%E0%B4%82_%E0%B4%AA%E0%B4%AF%E0%B4%B1%E0%B5%81%E0%B4%82_%E0%B4%85%E0%B4%9A%E0%B5%8D%E0%B4%9A%E0%B4%BE%E0%B4%B1%E0%B5%81%E0%B4%82.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/2/20/%E0%B4%95%E0%B4%9E%E0%B5%8D%E0%B4%9E%E0%B4%BF%E0%B4%AF%E0%B5%81%E0%B4%82_%E0%B4%AA%E0%B4%AF%E0%B4%B1%E0%B5%81%E0%B4%82_%E0%B4%85%E0%B4%9A%E0%B5%8D%E0%B4%9A%E0%B4%BE%E0%B4%B1%E0%B5%81%E0%B4%82.jpg",
+      "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/%E0%B4%95%E0%B4%9E%E0%B5%8D%E0%B4%9E%E0%B4%BF%E0%B4%AF%E0%B5%81%E0%B4%82_%E0%B4%AA%E0%B4%AF%E0%B4%B1%E0%B5%81%E0%B4%82_%E0%B4%85%E0%B4%9A%E0%B5%8D%E0%B4%9A%E0%B4%BE%E0%B4%B1%E0%B5%81%E0%B4%82.jpg/1280px-%E0%B4%95%E0%B4%9E%E0%B5%8D%E0%B4%9E%E0%B4%BF%E0%B4%AF%E0%B5%81%E0%B4%82_%E0%B4%AA%E0%B4%AF%E0%B4%B1%E0%B5%81%E0%B4%82_%E0%B4%85%E0%B4%9A%E0%B5%8D%E0%B4%9A%E0%B4%BE%E0%B4%B1%E0%B5%81%E0%B4%82.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "verifiedAt": "2026-12-28",
+      "subjects": [
+        {
+          "key": "dishes/kanji-payar",
+          "name": "Kanji and Payar",
+          "match": "The Malayalam title and description read kanji, payar and pickle, the combination shown.",
+          "alt": "A steel bowl of kanji beside a plate of green gram and red pickle"
+        }
+      ]
+    },
+    {
+      "src": "/media/3324077eb4ae9a.jpg",
+      "alt": "Karkidaka kanji, a brown herbal gruel, in a white bowl with a spoon",
+      "credit": "കാക്കര",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E0%B4%95%E0%B5%BC%E0%B4%95%E0%B5%8D%E0%B4%95%E0%B4%BF%E0%B4%9F%E0%B4%95_%E0%B4%95%E0%B4%9E%E0%B5%8D%E0%B4%9E%E0%B4%BF_-_%E0%B4%94%E0%B4%B7%E0%B4%A7_%E0%B4%95%E0%B4%9E%E0%B5%8D%E0%B4%9E%E0%B4%BF_01.JPG",
+      "reference": "https://commons.wikimedia.org/wiki/File:%E0%B4%95%E0%B5%BC%E0%B4%95%E0%B5%8D%E0%B4%95%E0%B4%BF%E0%B4%9F%E0%B4%95_%E0%B4%95%E0%B4%9E%E0%B5%8D%E0%B4%9E%E0%B4%BF_-_%E0%B4%94%E0%B4%B7%E0%B4%A7_%E0%B4%95%E0%B4%9E%E0%B5%8D%E0%B4%9E%E0%B4%BF_01.JPG",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/a/a4/%E0%B4%95%E0%B5%BC%E0%B4%95%E0%B5%8D%E0%B4%95%E0%B4%BF%E0%B4%9F%E0%B4%95_%E0%B4%95%E0%B4%9E%E0%B5%8D%E0%B4%9E%E0%B4%BF_-_%E0%B4%94%E0%B4%B7%E0%B4%A7_%E0%B4%95%E0%B4%9E%E0%B5%8D%E0%B4%9E%E0%B4%BF_01.JPG",
+      "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/%E0%B4%95%E0%B5%BC%E0%B4%95%E0%B5%8D%E0%B4%95%E0%B4%BF%E0%B4%9F%E0%B4%95_%E0%B4%95%E0%B4%9E%E0%B5%8D%E0%B4%9E%E0%B4%BF_-_%E0%B4%94%E0%B4%B7%E0%B4%A7_%E0%B4%95%E0%B4%9E%E0%B5%8D%E0%B4%9E%E0%B4%BF_01.JPG/1280px-%E0%B4%95%E0%B5%BC%E0%B4%95%E0%B5%8D%E0%B4%95%E0%B4%BF%E0%B4%9F%E0%B4%95_%E0%B4%95%E0%B4%9E%E0%B5%8D%E0%B4%9E%E0%B4%BF_-_%E0%B4%94%E0%B4%B7%E0%B4%A7_%E0%B4%95%E0%B4%9E%E0%B5%8D%E0%B4%9E%E0%B4%BF_01.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "verifiedAt": "2026-12-28",
+      "subjects": [
+        {
+          "key": "dishes/karkidaka-kanji",
+          "name": "Karkidaka Kanji",
+          "match": "The Malayalam title and description name Karkidaka kanji, also called herbal kanji.",
+          "alt": "Karkidaka kanji, a brown herbal gruel, in a white bowl with a spoon"
+        }
+      ]
+    },
+    {
+      "src": "/media/68ecdf4ff4949b.jpg",
+      "alt": "Pazhankanji in a clay bowl with small side dishes behind it",
+      "credit": "Kalpita.chakrabortty",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Fermented_rice.jpg",
+      "reference": "https://commons.wikimedia.org/wiki/File:Fermented_rice.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Fermented_rice.jpg",
+      "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Fermented_rice.jpg/1280px-Fermented_rice.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "verifiedAt": "2026-12-28",
+      "subjects": [
+        {
+          "key": "dishes/pazhankanji",
+          "name": "Pazhankanji",
+          "match": "The description identifies pazhankanji of Kerala, a breakfast of overnight rice.",
+          "alt": "Pazhankanji in a clay bowl with small side dishes behind it"
+        }
+      ]
+    },
+    {
+      "src": "/media/fd38f007c7fff0.jpg",
+      "alt": "Thick yellow Thiruvathira puzhukku with whole pulses, served on foil",
+      "credit": "SijiR",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Thiruvathira_puzhukku_2.jpg",
+      "reference": "https://commons.wikimedia.org/wiki/File:Thiruvathira_puzhukku_2.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/7/71/Thiruvathira_puzhukku_2.jpg",
+      "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Thiruvathira_puzhukku_2.jpg/1280px-Thiruvathira_puzhukku_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "verifiedAt": "2026-12-28",
+      "subjects": [
+        {
+          "key": "dishes/thiruvathira-puzhukku",
+          "name": "Thiruvathira Puzhukku",
+          "match": "The title names Thiruvathira puzhukku and the description places it on the day of Thiruvathira.",
+          "alt": "Thick yellow Thiruvathira puzhukku with whole pulses, served on foil"
+        }
+      ]
+    },
+    {
+      "src": "/media/f460a66bb3ca51.jpg",
+      "alt": "Ettangadi, diced roots in a dark jaggery coating, in a white dish",
+      "credit": "Ranjithsiji",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Ettangadi_Thirvuathira.jpg",
+      "reference": "https://commons.wikimedia.org/wiki/File:Ettangadi_Thirvuathira.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/3/30/Ettangadi_Thirvuathira.jpg",
+      "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Ettangadi_Thirvuathira.jpg/1280px-Ettangadi_Thirvuathira.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "verifiedAt": "2026-12-28",
+      "subjects": [
+        {
+          "key": "dishes/ettangadi",
+          "name": "Ettangadi",
+          "match": "The title and description identify ettangadi, eaten on Makayiram day of the Thiruvathira celebration.",
+          "alt": "Ettangadi, diced roots in a dark jaggery coating, in a white dish"
+        }
+      ]
+    },
+    {
+      "src": "/media/dae915e4d69197.jpg",
+      "alt": "Mashed yellow jackfruit in a pot and on a plate, with chilli chutney beside it",
+      "credit": "Ronykattzz",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Chakka_Vevichath.jpg",
+      "reference": "https://commons.wikimedia.org/wiki/File:Chakka_Vevichath.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/4/46/Chakka_Vevichath.jpg",
+      "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Chakka_Vevichath.jpg/1280px-Chakka_Vevichath.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "verifiedAt": "2026-12-28",
+      "subjects": [
+        {
+          "key": "dishes/chakka-vevichathu",
+          "name": "Chakka Vevichathu",
+          "match": "The title names chakka vevichath and the description explains the mashed jackfruit cooked with shredded coconut.",
+          "alt": "Mashed yellow jackfruit in a pot and on a plate, with chilli chutney beside it"
+        }
+      ]
+    },
+    {
+      "src": "/media/4aeec8f1c383aa.jpg",
+      "alt": "Green beans mezhukkupuratti with shallots on a white plate",
+      "credit": "Samphotography",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Beans_Mezhukkupuratti.jpg",
+      "reference": "https://commons.wikimedia.org/wiki/File:Beans_Mezhukkupuratti.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Beans_Mezhukkupuratti.jpg",
+      "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Beans_Mezhukkupuratti.jpg/1280px-Beans_Mezhukkupuratti.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "verifiedAt": "2026-12-28",
+      "subjects": [
+        {
+          "key": "dishes/beans-mezhukkupuratti",
+          "name": "Beans Mezhukkupuratti",
+          "match": "The title names beans mezhukkupuratti and the description explains the style of stir-frying.",
+          "alt": "Green beans mezhukkupuratti with shallots on a white plate"
+        }
+      ]
+    },
+    {
+      "src": "/media/76e4284a7be9d4.jpg",
+      "alt": "A close view of browned koorka cooked as mezhukkupuratti",
+      "credit": "Manojk",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Koorka_upperi_IMG_5431.jpg",
+      "reference": "https://commons.wikimedia.org/wiki/File:Koorka_upperi_IMG_5431.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Koorka_upperi_IMG_5431.jpg",
+      "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Koorka_upperi_IMG_5431.jpg/1280px-Koorka_upperi_IMG_5431.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "verifiedAt": "2026-12-28",
+      "subjects": [
+        {
+          "key": "dishes/koorka-mezhukkupuratti",
+          "name": "Koorka Mezhukkupuratti",
+          "match": "The Malayalam description names koorka upperi, another name for this preparation of Chinese potato.",
+          "alt": "A close view of browned koorka cooked as mezhukkupuratti"
+        }
+      ]
+    },
+    {
+      "src": "/media/131a8df741856d.jpg",
+      "alt": "Thin yellow slices of fried bitter gourd in a steel bowl",
+      "credit": "irvin calicut",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Bitter_gourd_fried_in_Coconut_oil_from_Kerala.jpg",
+      "reference": "https://commons.wikimedia.org/wiki/File:Bitter_gourd_fried_in_Coconut_oil_from_Kerala.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/3/35/Bitter_gourd_fried_in_Coconut_oil_from_Kerala.jpg",
+      "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Bitter_gourd_fried_in_Coconut_oil_from_Kerala.jpg/1280px-Bitter_gourd_fried_in_Coconut_oil_from_Kerala.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "verifiedAt": "2026-12-28",
+      "subjects": [
+        {
+          "key": "dishes/pavakka-varuthathu",
+          "name": "Pavakka Varuthathu",
+          "match": "The title identifies bitter gourd fried in coconut oil from Kerala and the description uses the Malabar name, kaypa upperi.",
+          "alt": "Thin yellow slices of fried bitter gourd in a steel bowl"
+        }
+      ]
+    },
+    {
+      "src": "/media/2a964c9c74ce80.jpg",
+      "alt": "Kichadi with mustard seeds, dried chilli and curry leaves in a steel pot",
+      "credit": "Sugeesh",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Kichadi_Sadhya.jpg",
+      "reference": "https://commons.wikimedia.org/wiki/File:Kichadi_Sadhya.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/0/00/Kichadi_Sadhya.jpg",
+      "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Kichadi_Sadhya.jpg/1280px-Kichadi_Sadhya.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "verifiedAt": "2026-12-28",
+      "subjects": [
+        {
+          "key": "dishes/kichadi",
+          "name": "Kichadi",
+          "match": "The title and Malayalam description identify kichadi as served in a sadya, and it is filed under the Kichadi category.",
+          "alt": "Kichadi with mustard seeds, dried chilli and curry leaves in a steel pot"
+        }
+      ]
+    },
+    {
+      "src": "/media/ae3473301711f7.jpg",
+      "alt": "Three brined tender mangoes in a small glass bowl",
+      "credit": "Manoje.john",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Brined_mango_Kerala_cuisine_0001.jpg",
+      "reference": "https://commons.wikimedia.org/wiki/File:Brined_mango_Kerala_cuisine_0001.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Brined_mango_Kerala_cuisine_0001.jpg",
+      "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Brined_mango_Kerala_cuisine_0001.jpg/1280px-Brined_mango_Kerala_cuisine_0001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "verifiedAt": "2026-12-28",
+      "subjects": [
+        {
+          "key": "dishes/uppumanga",
+          "name": "Uppumanga",
+          "match": "The title and description identify brined tender mango, a preserve from Kerala made in salted water.",
+          "alt": "Three brined tender mangoes in a small glass bowl"
+        }
+      ]
+    },
+    {
+      "src": "/media/2804c95f298b22.jpg",
+      "alt": "A pile of puffed, golden Kerala pappadams",
+      "credit": "Ravi Dwivedi",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Pappadam_eaten_in_Kerala.jpg",
+      "reference": "https://commons.wikimedia.org/wiki/File:Pappadam_eaten_in_Kerala.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/5/50/Pappadam_eaten_in_Kerala.jpg",
+      "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Pappadam_eaten_in_Kerala.jpg/1280px-Pappadam_eaten_in_Kerala.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "verifiedAt": "2026-12-28",
+      "subjects": [
+        {
+          "key": "dishes/pappadam",
+          "name": "Kerala Pappadam",
+          "match": "The title identifies pappadam eaten in Kerala.",
+          "alt": "A pile of puffed, golden Kerala pappadams"
+        }
+      ]
+    },
+    {
+      "src": "/media/750857b07197bc.jpg",
+      "alt": "Brown parippu payasam with fried nuts and raisins on the surface",
+      "credit": "Itirp 2001",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Parippu_payasam.jpg",
+      "reference": "https://commons.wikimedia.org/wiki/File:Parippu_payasam.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/3/31/Parippu_payasam.jpg",
+      "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Parippu_payasam.jpg/1280px-Parippu_payasam.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "verifiedAt": "2026-12-28",
+      "subjects": [
+        {
+          "key": "dishes/parippu-payasam",
+          "name": "Parippu Payasam",
+          "match": "The title names parippu payasam and the description lists mung beans, coconut milk and jaggery.",
+          "alt": "Brown parippu payasam with fried nuts and raisins on the surface"
+        }
+      ]
+    },
+    {
+      "src": "/media/0bb393da6a59b4.jpg",
+      "alt": "Dark, glossy kadum payasam in a glass jar",
+      "credit": "Vis M",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Kadumpayasam.jpg",
+      "reference": "https://commons.wikimedia.org/wiki/File:Kadumpayasam.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Kadumpayasam.jpg",
+      "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Kadumpayasam.jpg/1280px-Kadumpayasam.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "verifiedAt": "2026-12-28",
+      "subjects": [
+        {
+          "key": "dishes/kadum-payasam",
+          "name": "Kadum Payasam",
+          "match": "The title names kadumpayasam and the description identifies it as a temple offering.",
+          "alt": "Dark, glossy kadum payasam in a glass jar"
+        }
+      ]
+    },
+    {
+      "src": "/media/678834ac584d85.jpg",
+      "alt": "Short strands of vermicelli in a steel bowl of semiya payasam",
+      "credit": "Vis M",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Semiya_payasam,_Alappuzha.jpg",
+      "reference": "https://commons.wikimedia.org/wiki/File:Semiya_payasam,_Alappuzha.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/3/39/Semiya_payasam%2C_Alappuzha.jpg",
+      "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Semiya_payasam%2C_Alappuzha.jpg/1280px-Semiya_payasam%2C_Alappuzha.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "verifiedAt": "2026-12-28",
+      "subjects": [
+        {
+          "key": "dishes/semiya-payasam",
+          "name": "Semiya Payasam",
+          "match": "The title identifies semiya payasam photographed in Alappuzha.",
+          "alt": "Short strands of vermicelli in a steel bowl of semiya payasam"
+        }
+      ]
+    },
+    {
+      "src": "/media/56889e964b76c2.jpg",
+      "alt": "Yellow boli covered with payasam on a banana leaf",
+      "credit": "athulvis",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Boli_with_payasam.jpg",
+      "reference": "https://commons.wikimedia.org/wiki/File:Boli_with_payasam.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Boli_with_payasam.jpg",
+      "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Boli_with_payasam.jpg/1280px-Boli_with_payasam.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "verifiedAt": "2026-12-28",
+      "subjects": [
+        {
+          "key": "dishes/boli",
+          "name": "Boli with Payasam",
+          "match": "The title and description identify boli with payasam as part of a Kerala sadya.",
+          "alt": "Yellow boli covered with payasam on a banana leaf"
+        }
+      ]
+    },
+    {
+      "src": "/media/5483072a5dfb27.jpg",
+      "alt": "Avil milk seen from above, with a spoon and a cherry in the glass",
+      "credit": "SijiR",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Aval_milk_from_aluva.jpg",
+      "reference": "https://commons.wikimedia.org/wiki/File:Aval_milk_from_aluva.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Aval_milk_from_aluva.jpg",
+      "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Aval_milk_from_aluva.jpg/1280px-Aval_milk_from_aluva.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "verifiedAt": "2026-12-28",
+      "subjects": [
+        {
+          "key": "dishes/avil-milk",
+          "name": "Avil Milk",
+          "match": "The title and description name aval milk, photographed at Aluva in Kerala.",
+          "alt": "Avil milk seen from above, with a spoon and a cherry in the glass"
+        }
+      ]
+    },
+    {
+      "src": "/media/e517fbc5e728bb.jpg",
+      "alt": "A tall glass of yellow kulukki sarbath with a straw",
+      "credit": "Hassainarmankada",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E0%B4%95%E0%B5%81%E0%B5%81%E0%B4%B2%E0%B5%81%E0%B4%95%E0%B5%8D%E0%B4%95%E0%B4%BF%E0%B4%B8%E0%B4%B0%E0%B5%8D%E2%80%8D%E0%B4%AC%E0%B4%A4%E0%B5%8D%E0%B4%A4%E0%B5%8D.jpg",
+      "reference": "https://commons.wikimedia.org/wiki/File:%E0%B4%95%E0%B5%81%E0%B5%81%E0%B4%B2%E0%B5%81%E0%B4%95%E0%B5%8D%E0%B4%95%E0%B4%BF%E0%B4%B8%E0%B4%B0%E0%B5%8D%E2%80%8D%E0%B4%AC%E0%B4%A4%E0%B5%8D%E0%B4%A4%E0%B5%8D.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/8/80/%E0%B4%95%E0%B5%81%E0%B5%81%E0%B4%B2%E0%B5%81%E0%B4%95%E0%B5%8D%E0%B4%95%E0%B4%BF%E0%B4%B8%E0%B4%B0%E0%B5%8D%E2%80%8D%E0%B4%AC%E0%B4%A4%E0%B5%8D%E0%B4%A4%E0%B5%8D.jpg",
+      "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/%E0%B4%95%E0%B5%81%E0%B5%81%E0%B4%B2%E0%B5%81%E0%B4%95%E0%B5%8D%E0%B4%95%E0%B4%BF%E0%B4%B8%E0%B4%B0%E0%B5%8D%E2%80%8D%E0%B4%AC%E0%B4%A4%E0%B5%8D%E0%B4%A4%E0%B5%8D.jpg/1280px-%E0%B4%95%E0%B5%81%E0%B5%81%E0%B4%B2%E0%B5%81%E0%B4%95%E0%B5%8D%E0%B4%95%E0%B4%BF%E0%B4%B8%E0%B4%B0%E0%B5%8D%E2%80%8D%E0%B4%AC%E0%B4%A4%E0%B5%8D%E0%B4%A4%E0%B5%8D.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "verifiedAt": "2026-12-28",
+      "subjects": [
+        {
+          "key": "dishes/kulukki-sarbath",
+          "name": "Kulukki Sarbath",
+          "match": "The Malayalam title and description name kulukki sarbath.",
+          "alt": "A tall glass of yellow kulukki sarbath with a straw"
+        }
+      ]
+    },
+    {
+      "src": "/media/cef2a256a4cfd2.jpg",
+      "alt": "A frothy glass of milk tea on a Kerala tea-shop table",
+      "credit": "RanjithSiji",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Tea_in_a_teashop.JPG",
+      "reference": "https://commons.wikimedia.org/wiki/File:Tea_in_a_teashop.JPG",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Tea_in_a_teashop.JPG",
+      "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Tea_in_a_teashop.JPG/1280px-Tea_in_a_teashop.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "verifiedAt": "2026-12-28",
+      "subjects": [
+        {
+          "key": "dishes/chaya",
+          "name": "Kerala Chaya",
+          "match": "The title identifies tea in a tea shop, uploaded for a Malayalam Wikimedia event.",
+          "alt": "A frothy glass of milk tea on a Kerala tea-shop table"
+        }
+      ]
+    },
+    {
+      "src": "/media/370559503b8da2.jpg",
+      "alt": "A glass mug of Sharjah shake finished with chocolate sauce",
+      "credit": "Vis M",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Sharjah_Shake_02.jpg",
+      "reference": "https://commons.wikimedia.org/wiki/File:Sharjah_Shake_02.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/1/16/Sharjah_Shake_02.jpg",
+      "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Sharjah_Shake_02.jpg/1280px-Sharjah_Shake_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "verifiedAt": "2026-12-28",
+      "subjects": [
+        {
+          "key": "dishes/sharjah-shake",
+          "name": "Sharjah Shake",
+          "match": "The title and description name Sharjah shake.",
+          "alt": "A glass mug of Sharjah shake finished with chocolate sauce"
+        }
+      ]
+    },
+    {
+      "src": "/media/363c9d2b7cc60a.jpg",
+      "alt": "A tall layered glass of Thalassery falooda with ice cream and a cherry, beside a bowl of fruit",
+      "credit": "Dinner Series, Ashwin Kumar",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Thalassery_Falooda.jpg",
+      "reference": "https://commons.wikimedia.org/wiki/File:Thalassery_Falooda.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Thalassery_Falooda.jpg",
+      "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Thalassery_Falooda.jpg/1280px-Thalassery_Falooda.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "verifiedAt": "2026-12-28",
+      "subjects": [
+        {
+          "key": "dishes/thalassery-falooda",
+          "name": "Thalassery Falooda",
+          "match": "The title names Thalassery falooda and the description lists fruit, nuts, basil seeds, rose syrup, milk and ice cream.",
+          "alt": "A tall layered glass of Thalassery falooda with ice cream and a cherry, beside a bowl of fruit"
+        }
+      ]
+    },
+    {
+      "src": "/media/66b0c3807296cc.jpg",
+      "alt": "Two glasses of pale jackfruit seed shake on a flowered tablecloth",
+      "credit": "Dr. Chinchu. C",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Jackfruit_Seed_Shake_Kerala_20190414_220040.jpg",
+      "reference": "https://commons.wikimedia.org/wiki/File:Jackfruit_Seed_Shake_Kerala_20190414_220040.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/9/97/Jackfruit_Seed_Shake_Kerala_20190414_220040.jpg",
+      "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Jackfruit_Seed_Shake_Kerala_20190414_220040.jpg/1280px-Jackfruit_Seed_Shake_Kerala_20190414_220040.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "verifiedAt": "2026-12-28",
+      "subjects": [
+        {
+          "key": "dishes/chakkakuru-shake",
+          "name": "Jackfruit Seed Shake",
+          "match": "The title and description identify a milkshake made from the seeds of ripe jackfruit in Kerala.",
+          "alt": "Two glasses of pale jackfruit seed shake on a flowered tablecloth"
+        }
+      ]
+    },
+    {
+      "src": "/media/8755effbee4bb4.jpg",
+      "alt": "A pile of dark brown undampori on a tea-shop tray",
+      "credit": "Vis M",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Undampori_02.jpg",
+      "reference": "https://commons.wikimedia.org/wiki/File:Undampori_02.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/2/20/Undampori_02.jpg",
+      "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Undampori_02.jpg/1280px-Undampori_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "verifiedAt": "2026-12-28",
+      "subjects": [
+        {
+          "key": "dishes/undampori",
+          "name": "Undampori",
+          "match": "The title and description name undampori and the file is catalogued among Kerala snack foods.",
+          "alt": "A pile of dark brown undampori on a tea-shop tray"
+        }
+      ]
+    },
+    {
+      "src": "/media/a66e68a21b6585.jpg",
+      "alt": "Red rice, pappadam and small bowls of curry on a leaf-lined plate",
+      "credit": "Vis M",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Kerala_meals_05.jpg",
+      "reference": "https://commons.wikimedia.org/wiki/File:Kerala_meals_05.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Kerala_meals_05.jpg",
+      "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Kerala_meals_05.jpg/1280px-Kerala_meals_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "verifiedAt": "2026-12-28",
+      "subjects": [
+        {
+          "key": "dishes/kerala-oonu",
+          "name": "Oonu, the Everyday Meal",
+          "match": "The title identifies a Kerala meals plate, and the photograph shows rice surrounded by its curries and pappadam.",
+          "alt": "Red rice, pappadam and small bowls of curry on a leaf-lined plate"
+        }
+      ]
+    },
+    {
+      "src": "/media/e653d09a6edad2.jpg",
+      "alt": "Fine, separated strands of nool porotta in a steel bowl",
+      "credit": "Vis M",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Nool_porotta.jpg",
+      "reference": "https://commons.wikimedia.org/wiki/File:Nool_porotta.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/4/44/Nool_porotta.jpg",
+      "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Nool_porotta.jpg/1280px-Nool_porotta.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "verifiedAt": "2026-12-28",
+      "subjects": [
+        {
+          "key": "dishes/nool-porotta",
+          "name": "Nool Porotta",
+          "match": "The title and description name nool porotta.",
+          "alt": "Fine, separated strands of nool porotta in a steel bowl"
+        }
+      ]
+    },
+    {
+      "src": "/media/d5fb3e856239cd.jpg",
+      "alt": "A white bowl of golden fried jackfruit seeds",
+      "credit": "Vis M",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Jackfruit_seed_fry_02.jpg",
+      "reference": "https://commons.wikimedia.org/wiki/File:Jackfruit_seed_fry_02.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Jackfruit_seed_fry_02.jpg",
+      "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Jackfruit_seed_fry_02.jpg/1280px-Jackfruit_seed_fry_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "verifiedAt": "2026-12-28",
+      "subjects": [
+        {
+          "key": "dishes/chakkakuru-varuthathu",
+          "name": "Fried Jackfruit Seeds",
+          "match": "The description identifies fried jackfruit seeds, catalogued among Kerala snack foods.",
+          "alt": "A white bowl of golden fried jackfruit seeds"
+        }
+      ]
+    },
+    {
+      "src": "/media/25710a21e5b03b.jpg",
+      "alt": "Battered slices of tapioca frying in hot oil",
+      "credit": "Manoj K",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Kappa_Bajji_DSC00018.JPG",
+      "reference": "https://commons.wikimedia.org/wiki/File:Kappa_Bajji_DSC00018.JPG",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Kappa_Bajji_DSC00018.JPG",
+      "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Kappa_Bajji_DSC00018.JPG/1280px-Kappa_Bajji_DSC00018.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "verifiedAt": "2026-12-28",
+      "subjects": [
+        {
+          "key": "dishes/kappa-bajji",
+          "name": "Kappa Bajji",
+          "match": "The Malayalam description names kolli or kappa bajji, tapioca fritters.",
+          "alt": "Battered slices of tapioca frying in hot oil"
+        }
+      ]
+    },
+    {
+      "src": "/media/cdc1475720b013.jpg",
+      "alt": "Golden uzhunnu vada flecked with curry leaves on a white plate",
+      "credit": "Jyothis Thaliath",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Uzhunnu_Vada_(%E0%B4%89%E0%B4%B4%E0%B5%81%E0%B4%A8%E0%B5%8D%E0%B4%A8%E0%B5%8D_%E0%B4%B5%E0%B4%9F).jpg",
+      "reference": "https://commons.wikimedia.org/wiki/File:Uzhunnu_Vada_(%E0%B4%89%E0%B4%B4%E0%B5%81%E0%B4%A8%E0%B5%8D%E0%B4%A8%E0%B5%8D_%E0%B4%B5%E0%B4%9F).jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/4/45/Uzhunnu_Vada_%28%E0%B4%89%E0%B4%B4%E0%B5%81%E0%B4%A8%E0%B5%8D%E0%B4%A8%E0%B5%8D_%E0%B4%B5%E0%B4%9F%29.jpg",
+      "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Uzhunnu_Vada_%28%E0%B4%89%E0%B4%B4%E0%B5%81%E0%B4%A8%E0%B5%8D%E0%B4%A8%E0%B5%8D_%E0%B4%B5%E0%B4%9F%29.jpg/1280px-Uzhunnu_Vada_%28%E0%B4%89%E0%B4%B4%E0%B5%81%E0%B4%A8%E0%B5%8D%E0%B4%A8%E0%B5%8D_%E0%B4%B5%E0%B4%9F%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "verifiedAt": "2026-12-28",
+      "subjects": [
+        {
+          "key": "dishes/uzhunnu-vada",
+          "name": "Uzhunnu Vada",
+          "match": "The English and Malayalam title names uzhunnu vada, and the photograph shows the ring shape.",
+          "alt": "Golden uzhunnu vada flecked with curry leaves on a white plate"
+        }
+      ]
+    },
+    {
+      "src": "/media/0512b45d7073f7.jpg",
+      "alt": "Cheera thoran topped with grated coconut in a yellow bowl",
+      "credit": "Divya Kudua",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Cheera_Thoran_India.jpg",
+      "reference": "https://commons.wikimedia.org/wiki/File:Cheera_Thoran_India.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Cheera_Thoran_India.jpg",
+      "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Cheera_Thoran_India.jpg/1280px-Cheera_Thoran_India.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "verifiedAt": "2026-12-28",
+      "subjects": [
+        {
+          "key": "dishes/cheera-thoran",
+          "name": "Cheera Thoran",
+          "match": "The title and description identify cheera thoran, a spinach-based dish.",
+          "alt": "Cheera thoran topped with grated coconut in a yellow bowl"
+        }
+      ]
+    },
+    {
+      "src": "/media/4e0062f1435037.jpg",
+      "alt": "Two steel cups of sambharam with sliced green chilli and shallot",
+      "credit": "Nithyasrm",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Sambaram_picture.JPG",
+      "reference": "https://commons.wikimedia.org/wiki/File:Sambaram_picture.JPG",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/5/53/Sambaram_picture.JPG",
+      "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Sambaram_picture.JPG/1280px-Sambaram_picture.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "verifiedAt": "2026-12-28",
+      "subjects": [
+        {
+          "key": "dishes/sambharam",
+          "name": "Sambharam",
+          "match": "The title names sambaram, Kerala’s spiced buttermilk.",
+          "alt": "Two steel cups of sambharam with sliced green chilli and shallot"
+        }
+      ]
+    },
+    {
+      "src": "/media/05ef5b52d18d62.jpg",
+      "alt": "Yellow semolina uppumavu with dried chilli, curry leaves and coconut in a pan",
+      "credit": "Ks.mini",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E0%B4%89%E0%B4%AA%E0%B5%8D%E0%B4%AA%E0%B5%81%E0%B4%AE%E0%B4%BE%E0%B4%B5%E0%B5%8D.JPG",
+      "reference": "https://commons.wikimedia.org/wiki/File:%E0%B4%89%E0%B4%AA%E0%B5%8D%E0%B4%AA%E0%B5%81%E0%B4%AE%E0%B4%BE%E0%B4%B5%E0%B5%8D.JPG",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/0/0f/%E0%B4%89%E0%B4%AA%E0%B5%8D%E0%B4%AA%E0%B5%81%E0%B4%AE%E0%B4%BE%E0%B4%B5%E0%B5%8D.JPG",
+      "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/%E0%B4%89%E0%B4%AA%E0%B5%8D%E0%B4%AA%E0%B5%81%E0%B4%AE%E0%B4%BE%E0%B4%B5%E0%B5%8D.JPG/1280px-%E0%B4%89%E0%B4%AA%E0%B5%8D%E0%B4%AA%E0%B5%81%E0%B4%AE%E0%B4%BE%E0%B4%B5%E0%B5%8D.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "verifiedAt": "2026-12-28",
+      "subjects": [
+        {
+          "key": "dishes/uppumavu",
+          "name": "Uppumavu",
+          "match": "The Malayalam title names uppumavu and the description calls it a food item in Kerala.",
+          "alt": "Yellow semolina uppumavu with dried chilli, curry leaves and coconut in a pan"
+        }
+      ]
+    },
+    {
+      "src": "/media/a62b344098e303.jpg",
+      "alt": "Three puffed poori with small bowls of masala and chutney, and a frothy coffee",
+      "credit": "Amjithps",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Poori_and_masala.jpg",
+      "reference": "https://commons.wikimedia.org/wiki/File:Poori_and_masala.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Poori_and_masala.jpg",
+      "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Poori_and_masala.jpg/1280px-Poori_and_masala.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "verifiedAt": "2026-12-28",
+      "subjects": [
+        {
+          "key": "dishes/poori-masala",
+          "name": "Poori and Kizhangu Curry",
+          "match": "The title and description identify poori with potato masala, a common breakfast.",
+          "alt": "Three puffed poori with small bowls of masala and chutney, and a frothy coffee"
+        }
+      ]
+    },
+    {
+      "src": "/media/b91d1e05a49d7f.jpg",
+      "alt": "A round chatti pathiri cut into quarters, with herbs and thin layers visible",
+      "credit": "Ranjithsiji",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Chattippathiri_snack_of_north_malabar_kerala.jpeg",
+      "reference": "https://commons.wikimedia.org/wiki/File:Chattippathiri_snack_of_north_malabar_kerala.jpeg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/2/24/Chattippathiri_snack_of_north_malabar_kerala.jpeg",
+      "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Chattippathiri_snack_of_north_malabar_kerala.jpeg/1280px-Chattippathiri_snack_of_north_malabar_kerala.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "verifiedAt": "2026-12-28",
+      "subjects": [
+        {
+          "key": "dishes/chatti-pathiri",
+          "name": "Chatti Pathiri",
+          "match": "The title and description identify chatti pathiri, a snack of north Malabar.",
+          "alt": "A round chatti pathiri cut into quarters, with herbs and thin layers visible"
+        }
+      ]
+    },
+    {
+      "src": "/media/b08094e9f7dc38.jpg",
+      "alt": "Golden threads of muttamala heaped on a plate",
+      "credit": "Sahad mangadavan",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E0%B4%AE%E0%B5%81%E0%B4%9F%E0%B5%8D%E0%B4%9F%E0%B4%AE%E0%B4%BE%E0%B4%B2_(cropped).jpg",
+      "reference": "https://commons.wikimedia.org/wiki/File:%E0%B4%AE%E0%B5%81%E0%B4%9F%E0%B5%8D%E0%B4%9F%E0%B4%AE%E0%B4%BE%E0%B4%B2_(cropped).jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/4/42/%E0%B4%AE%E0%B5%81%E0%B4%9F%E0%B5%8D%E0%B4%9F%E0%B4%AE%E0%B4%BE%E0%B4%B2_%28cropped%29.jpg",
+      "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/%E0%B4%AE%E0%B5%81%E0%B4%9F%E0%B5%8D%E0%B4%9F%E0%B4%AE%E0%B4%BE%E0%B4%B2_%28cropped%29.jpg/1280px-%E0%B4%AE%E0%B5%81%E0%B4%9F%E0%B5%8D%E0%B4%9F%E0%B4%AE%E0%B4%BE%E0%B4%B2_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "verifiedAt": "2026-12-28",
+      "subjects": [
+        {
+          "key": "dishes/muttamala",
+          "name": "Muttamala",
+          "match": "The Malayalam title and description name muttamala, and the photograph shows the egg-yolk threads.",
+          "alt": "Golden threads of muttamala heaped on a plate"
+        }
+      ]
+    },
+    {
+      "src": "/media/bf7afc6e1df1b9.jpg",
+      "alt": "Vermicelli-coated kilikkoodu topped with boiled quail eggs on a shop tray",
+      "credit": "Vis M",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Kilikkoodu.jpg",
+      "reference": "https://commons.wikimedia.org/wiki/File:Kilikkoodu.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Kilikkoodu.jpg",
+      "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Kilikkoodu.jpg/1280px-Kilikkoodu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "verifiedAt": "2026-12-28",
+      "subjects": [
+        {
+          "key": "dishes/kilikkoodu",
+          "name": "Kilikkoodu",
+          "match": "The title and description name kilikkoodu; the photograph shows the fried nests with quail eggs.",
+          "alt": "Vermicelli-coated kilikkoodu topped with boiled quail eggs on a shop tray"
+        }
+      ]
+    },
+    {
+      "src": "/media/e85690be87aab2.jpg",
+      "alt": "Folded triangles of beef irachi pathiri in a bakery display",
+      "credit": "Vis M",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Beef_Irachi_Pathiri.jpg",
+      "reference": "https://commons.wikimedia.org/wiki/File:Beef_Irachi_Pathiri.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Beef_Irachi_Pathiri.jpg",
+      "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Beef_Irachi_Pathiri.jpg/1280px-Beef_Irachi_Pathiri.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "verifiedAt": "2026-12-28",
+      "subjects": [
+        {
+          "key": "dishes/irachi-pathiri",
+          "name": "Irachi Pathiri",
+          "match": "The title and description identify beef irachi pathiri, catalogued among Kerala snack foods.",
+          "alt": "Folded triangles of beef irachi pathiri in a bakery display"
+        }
+      ]
+    },
+    {
+      "src": "/media/f4c969536705b2.jpg",
+      "alt": "White pidi rice dumplings beside a dark chicken roast",
+      "credit": "Jisstom123",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "source": "https://commons.wikimedia.org/wiki/File:Pidiyum_Kozhiyum.jpg",
+      "reference": "https://commons.wikimedia.org/wiki/File:Pidiyum_Kozhiyum.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/4/46/Pidiyum_Kozhiyum.jpg",
+      "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Pidiyum_Kozhiyum.jpg/1280px-Pidiyum_Kozhiyum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "verifiedAt": "2026-12-28",
+      "subjects": [
+        {
+          "key": "dishes/pidi-kozhi",
+          "name": "Pidi and Kozhi Curry",
+          "match": "The title identifies pidiyum kozhiyum, rice dumplings with chicken.",
+          "alt": "White pidi rice dumplings beside a dark chicken roast"
+        }
+      ]
+    },
+    {
+      "src": "/media/eb0543143d4cc8.jpg",
+      "alt": "Beef kizhi porotta opened on a banana leaf, with meat masala folded into the bread",
+      "credit": "Dr. Chinchu C.",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Beef_Kizhi_Porotta.jpg",
+      "reference": "https://commons.wikimedia.org/wiki/File:Beef_Kizhi_Porotta.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/d/db/Beef_Kizhi_Porotta.jpg",
+      "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Beef_Kizhi_Porotta.jpg/1280px-Beef_Kizhi_Porotta.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "verifiedAt": "2026-12-28",
+      "subjects": [
+        {
+          "key": "dishes/kizhi-porotta",
+          "name": "Kizhi Porotta",
+          "match": "The title names beef kizhi porotta; the photograph shows it opened on the leaf.",
+          "alt": "Beef kizhi porotta opened on a banana leaf, with meat masala folded into the bread"
+        }
+      ]
+    },
+    {
+      "src": "/media/809402bf3e141f.jpg",
+      "alt": "A plate of kappa biryani topped with sliced onion",
+      "credit": "Dr. Chinchu C.",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E0%B4%95%E0%B4%AA%E0%B5%8D%E0%B4%AA_%E0%B4%AC%E0%B4%BF%E0%B4%B0%E0%B4%BF%E0%B4%AF%E0%B4%BE%E0%B4%A3%E0%B4%BF.jpg",
+      "reference": "https://commons.wikimedia.org/wiki/File:%E0%B4%95%E0%B4%AA%E0%B5%8D%E0%B4%AA_%E0%B4%AC%E0%B4%BF%E0%B4%B0%E0%B4%BF%E0%B4%AF%E0%B4%BE%E0%B4%A3%E0%B4%BF.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/5/57/%E0%B4%95%E0%B4%AA%E0%B5%8D%E0%B4%AA_%E0%B4%AC%E0%B4%BF%E0%B4%B0%E0%B4%BF%E0%B4%AF%E0%B4%BE%E0%B4%A3%E0%B4%BF.jpg",
+      "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/%E0%B4%95%E0%B4%AA%E0%B5%8D%E0%B4%AA_%E0%B4%AC%E0%B4%BF%E0%B4%B0%E0%B4%BF%E0%B4%AF%E0%B4%BE%E0%B4%A3%E0%B4%BF.jpg/1280px-%E0%B4%95%E0%B4%AA%E0%B5%8D%E0%B4%AA_%E0%B4%AC%E0%B4%BF%E0%B4%B0%E0%B4%BF%E0%B4%AF%E0%B4%BE%E0%B4%A3%E0%B4%BF.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "verifiedAt": "2026-12-28",
+      "subjects": [
+        {
+          "key": "dishes/kappa-biryani",
+          "name": "Kappa Biryani",
+          "match": "The Malayalam title names kappa biryani.",
+          "alt": "A plate of kappa biryani topped with sliced onion"
+        }
+      ]
+    },
+    {
+      "src": "/media/50034b212c7b6f.jpg",
+      "alt": "Soft boiled kappa beside pieces of fish in red curry, with curry leaves",
+      "credit": "Aiwin Soji",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:CloseUp_Shot_of_Kappa_with_fish_curry.jpg",
+      "reference": "https://commons.wikimedia.org/wiki/File:CloseUp_Shot_of_Kappa_with_fish_curry.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/5/58/CloseUp_Shot_of_Kappa_with_fish_curry.jpg",
+      "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/CloseUp_Shot_of_Kappa_with_fish_curry.jpg/1280px-CloseUp_Shot_of_Kappa_with_fish_curry.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "verifiedAt": "2026-12-28",
+      "subjects": [
+        {
+          "key": "dishes/kappa-meen-curry",
+          "name": "Kappa with Fish Curry",
+          "match": "The title and description identify kappa with fish curry.",
+          "alt": "Soft boiled kappa beside pieces of fish in red curry, with curry leaves"
+        }
+      ]
+    },
+    {
+      "src": "/media/8efceee2ba8ae2.jpg",
+      "alt": "Layered porotta with beef fry, sliced onion, gravy and a glass of tea",
+      "credit": "Vis M",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Porotta_and_beef.jpg",
+      "reference": "https://commons.wikimedia.org/wiki/File:Porotta_and_beef.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Porotta_and_beef.jpg",
+      "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Porotta_and_beef.jpg/1280px-Porotta_and_beef.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "verifiedAt": "2026-12-28",
+      "subjects": [
+        {
+          "key": "dishes/porotta-beef",
+          "name": "Porotta and Beef Roast",
+          "match": "The title and description identify porotta and beef fry, photographed in Adoor, Kerala.",
+          "alt": "Layered porotta with beef fry, sliced onion, gravy and a glass of tea"
+        }
+      ]
+    },
+    {
+      "src": "/media/acee71dd489531.jpg",
+      "alt": "Kakka fry topped with sliced onion on a white plate",
+      "credit": "Vis M",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Kakka_fry.jpg",
+      "reference": "https://commons.wikimedia.org/wiki/File:Kakka_fry.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Kakka_fry.jpg",
+      "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Kakka_fry.jpg/1280px-Kakka_fry.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "verifiedAt": "2026-12-28",
+      "subjects": [
+        {
+          "key": "dishes/kakka-fry",
+          "name": "Kakka Roast",
+          "match": "The title and description name kakka fry, made with small clams.",
+          "alt": "Kakka fry topped with sliced onion on a white plate"
+        }
+      ]
+    },
+    {
+      "src": "/media/bd9ea747257b86.jpg",
+      "alt": "Lacy palappam with duck curry and curry leaves on a white plate",
+      "credit": "Aiwin Soji",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Topdown_shot_of_Palappam_with_duck_curry.jpg",
+      "reference": "https://commons.wikimedia.org/wiki/File:Topdown_shot_of_Palappam_with_duck_curry.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/0/05/Topdown_shot_of_Palappam_with_duck_curry.jpg",
+      "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Topdown_shot_of_Palappam_with_duck_curry.jpg/1280px-Topdown_shot_of_Palappam_with_duck_curry.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "verifiedAt": "2026-12-28",
+      "subjects": [
+        {
+          "key": "dishes/palappam-duck",
+          "name": "Palappam with Duck Curry",
+          "match": "The title and description identify palappam with duck curry.",
+          "alt": "Lacy palappam with duck curry and curry leaves on a white plate"
+        }
+      ]
+    },
+    {
+      "src": "/media/c139ed84f0bf3b.jpg",
+      "alt": "A small bowl of egg curry beside a flaky porotta",
+      "credit": "Kalpita.chakrabortty",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Kerala_parota_egg_curry.jpg",
+      "reference": "https://commons.wikimedia.org/wiki/File:Kerala_parota_egg_curry.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Kerala_parota_egg_curry.jpg",
+      "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Kerala_parota_egg_curry.jpg/1280px-Kerala_parota_egg_curry.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "verifiedAt": "2026-12-28",
+      "subjects": [
+        {
+          "key": "dishes/mutta-curry",
+          "name": "Kerala Egg Curry",
+          "match": "The title and description identify Kerala parotta with egg curry.",
+          "alt": "A small bowl of egg curry beside a flaky porotta"
+        }
+      ]
+    },
+    {
+      "src": "/media/640fd4b23b995d.jpg",
+      "alt": "A golden egg puff held in a paper napkin",
+      "credit": "Ravi Dwivedi",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Egg_Puff.jpg",
+      "reference": "https://commons.wikimedia.org/wiki/File:Egg_Puff.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Egg_Puff.jpg",
+      "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Egg_Puff.jpg/1280px-Egg_Puff.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "verifiedAt": "2026-12-28",
+      "subjects": [
+        {
+          "key": "dishes/egg-puffs",
+          "name": "Egg Puffs",
+          "match": "The title and description identify an egg puff from Kerala, photographed in Palakkad.",
+          "alt": "A golden egg puff held in a paper napkin"
+        }
+      ]
+    },
+    {
+      "src": "/media/0868b5f820420f.jpg",
+      "alt": "Batter-fried mutta bajji piled on a steel plate at a stall",
+      "credit": "Vis M",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Mutta_bhajji.jpg",
+      "reference": "https://commons.wikimedia.org/wiki/File:Mutta_bhajji.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Mutta_bhajji.jpg",
+      "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Mutta_bhajji.jpg/1280px-Mutta_bhajji.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "verifiedAt": "2026-12-28",
+      "subjects": [
+        {
+          "key": "dishes/mutta-bajji",
+          "name": "Mutta Bajji",
+          "match": "The title and description name mutta bhajji, catalogued among Kerala snack foods.",
+          "alt": "Batter-fried mutta bajji piled on a steel plate at a stall"
+        }
+      ]
+    },
+    {
+      "src": "/media/a19e387c924b7c.jpg",
+      "alt": "A heap of masala-coated quail eggs on a street stall",
+      "credit": "Vis M",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Kadamutta_fry.jpg",
+      "reference": "https://commons.wikimedia.org/wiki/File:Kadamutta_fry.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Kadamutta_fry.jpg",
+      "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Kadamutta_fry.jpg/1280px-Kadamutta_fry.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "verifiedAt": "2026-12-28",
+      "subjects": [
+        {
+          "key": "dishes/kada-mutta-fry",
+          "name": "Kada Mutta Fry",
+          "match": "The title and description name kadamutta fry, spiced quail eggs.",
+          "alt": "A heap of masala-coated quail eggs on a street stall"
+        }
+      ]
+    },
+    {
+      "src": "/media/630ca97597bcbf.jpg",
+      "alt": "Aleesa in a flowered dish, topped with cashew nuts, raisins and fried onion",
+      "credit": "Miansari66",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "source": "https://commons.wikimedia.org/wiki/File:Aleesa.jpg",
+      "reference": "https://commons.wikimedia.org/wiki/File:Aleesa.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Aleesa.jpg",
+      "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Aleesa.jpg/1280px-Aleesa.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "verifiedAt": "2026-12-28",
+      "subjects": [
+        {
+          "key": "dishes/aleesa",
+          "name": "Aleesa",
+          "match": "The title and description name aleesa, also spelled alisa, and it is catalogued among the dishes of Kerala.",
+          "alt": "Aleesa in a flowered dish, topped with cashew nuts, raisins and fried onion"
+        }
+      ]
+    },
+    {
+      "src": "/media/fa848750bb684d.jpg",
+      "alt": "Fried kallummakkaya under sliced onion on a paper plate",
+      "credit": "Ganesh Mohan T",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Kallumakkaya_fry_from_Kerala_01.jpg",
+      "reference": "https://commons.wikimedia.org/wiki/File:Kallumakkaya_fry_from_Kerala_01.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Kallumakkaya_fry_from_Kerala_01.jpg",
+      "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Kallumakkaya_fry_from_Kerala_01.jpg/1280px-Kallumakkaya_fry_from_Kerala_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "verifiedAt": "2026-12-28",
+      "subjects": [
+        {
+          "key": "dishes/kallummakkaya-fry",
+          "name": "Kallummakkaya Fry",
+          "match": "The title and description identify kallummakkaya fry, Kerala mussels fry.",
+          "alt": "Fried kallummakkaya under sliced onion on a paper plate"
+        }
+      ]
+    },
+    {
+      "src": "/media/be6876b63960e8.jpg",
+      "alt": "Whole fried karimeen on a banana leaf with onion, tomato and green chilli",
+      "credit": "Shobha Elizabeth John",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Traditional_karimeen_fry.JPG",
+      "reference": "https://commons.wikimedia.org/wiki/File:Traditional_karimeen_fry.JPG",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Traditional_karimeen_fry.JPG",
+      "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Traditional_karimeen_fry.JPG/1280px-Traditional_karimeen_fry.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "verifiedAt": "2026-12-28",
+      "subjects": [
+        {
+          "key": "dishes/karimeen-fry",
+          "name": "Karimeen Fry",
+          "match": "The title and description identify a traditional karimeen fry, a signature dish.",
+          "alt": "Whole fried karimeen on a banana leaf with onion, tomato and green chilli"
+        }
+      ]
+    },
+    {
+      "src": "/media/0d5ff581af256f.jpg",
+      "alt": "Egg appam with a whole yolk in the centre, on a banana leaf",
+      "credit": "Dethans",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Egg_Appam.jpg",
+      "reference": "https://commons.wikimedia.org/wiki/File:Egg_Appam.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Egg_Appam.jpg",
+      "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Egg_Appam.jpg/1280px-Egg_Appam.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "verifiedAt": "2026-12-28",
+      "subjects": [
+        {
+          "key": "dishes/muttayappam",
+          "name": "Egg Appam",
+          "match": "The title and description identify an egg appam served on a leaf.",
+          "alt": "Egg appam with a whole yolk in the centre, on a banana leaf"
+        }
+      ]
+    },
+    {
+      "src": "/media/e8bb65fe02b228.jpg",
+      "alt": "Thengamuri cut in half to show the boiled egg inside its spiced filling",
+      "credit": "Vis M",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Thengamuri_dish.jpg",
+      "reference": "https://commons.wikimedia.org/wiki/File:Thengamuri_dish.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Thengamuri_dish.jpg",
+      "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Thengamuri_dish.jpg/1280px-Thengamuri_dish.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "verifiedAt": "2026-12-28",
+      "subjects": [
+        {
+          "key": "dishes/thengamuri",
+          "name": "Thengamuri",
+          "match": "The title and description name thengamuri; the photograph shows the halved, crumb-coated egg snack that resembles a cut coconut.",
+          "alt": "Thengamuri cut in half to show the boiled egg inside its spiced filling"
+        }
+      ]
+    },
+    {
+      "src": "/media/0107ba4ca02ec4.jpg",
+      "alt": "Pork curry with potato pieces and curry leaves simmering in a pan",
+      "credit": "Varghese K James",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Pork_Curry_-_Kerala_-_IMG_20210405_123049.jpg",
+      "reference": "https://commons.wikimedia.org/wiki/File:Pork_Curry_-_Kerala_-_IMG_20210405_123049.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Pork_Curry_-_Kerala_-_IMG_20210405_123049.jpg",
+      "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Pork_Curry_-_Kerala_-_IMG_20210405_123049.jpg/1280px-Pork_Curry_-_Kerala_-_IMG_20210405_123049.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "verifiedAt": "2026-12-28",
+      "subjects": [
+        {
+          "key": "dishes/pork-curry",
+          "name": "Nadan Pork Curry",
+          "match": "The title and description identify a pork curry from Kerala, and the photograph shows the meat, potato and curry leaves in gravy.",
+          "alt": "Pork curry with potato pieces and curry leaves simmering in a pan"
+        }
+      ]
+    },
+    {
+      "src": "/media/44dbff903df03b.jpg",
+      "alt": "A large pan of brown wheat payasam with ladles resting in it",
+      "credit": "SijiR",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Payasam_made_from_wheat.jpg",
+      "reference": "https://commons.wikimedia.org/wiki/File:Payasam_made_from_wheat.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/1/14/Payasam_made_from_wheat.jpg",
+      "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Payasam_made_from_wheat.jpg/1280px-Payasam_made_from_wheat.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "verifiedAt": "2026-12-28",
+      "subjects": [
+        {
+          "key": "dishes/gothambu-payasam",
+          "name": "Gothambu Payasam",
+          "match": "The title and description identify a payasam made from wheat.",
+          "alt": "A large pan of brown wheat payasam with ladles resting in it"
+        }
+      ]
+    },
+    {
+      "src": "/media/c54bee3d4f0582.jpg",
+      "alt": "A glass bowl of sugar-coated madhura seva sticks",
+      "credit": "കാക്കര",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Maduraseva_-_%E0%B4%AE%E0%B4%A7%E0%B5%81%E0%B4%B0%E0%B4%B8%E0%B5%87%E0%B4%B5.JPG",
+      "reference": "https://commons.wikimedia.org/wiki/File:Maduraseva_-_%E0%B4%AE%E0%B4%A7%E0%B5%81%E0%B4%B0%E0%B4%B8%E0%B5%87%E0%B4%B5.JPG",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Maduraseva_-_%E0%B4%AE%E0%B4%A7%E0%B5%81%E0%B4%B0%E0%B4%B8%E0%B5%87%E0%B4%B5.JPG",
+      "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Maduraseva_-_%E0%B4%AE%E0%B4%A7%E0%B5%81%E0%B4%B0%E0%B4%B8%E0%B5%87%E0%B4%B5.JPG/1280px-Maduraseva_-_%E0%B4%AE%E0%B4%A7%E0%B5%81%E0%B4%B0%E0%B4%B8%E0%B5%87%E0%B4%B5.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "verifiedAt": "2026-12-28",
+      "subjects": [
+        {
+          "key": "dishes/madhura-seva",
+          "name": "Madhura Seva",
+          "match": "The English and Malayalam title both name madhura seva, and the photograph shows the sugar-frosted sticks.",
+          "alt": "A glass bowl of sugar-coated madhura seva sticks"
+        }
+      ]
+    },
+    {
+      "src": "/media/0527f1a144c1c0.jpg",
+      "alt": "Bitter gourd theeyal in a dark roasted-coconut gravy",
+      "credit": "Vis M",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Bitter_melon_curry_of_Kerala_02.jpg",
+      "reference": "https://commons.wikimedia.org/wiki/File:Bitter_melon_curry_of_Kerala_02.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/3/31/Bitter_melon_curry_of_Kerala_02.jpg",
+      "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Bitter_melon_curry_of_Kerala_02.jpg/1280px-Bitter_melon_curry_of_Kerala_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "verifiedAt": "2026-12-28",
+      "subjects": [
+        {
+          "key": "dishes/pavakka-theeyal",
+          "name": "Pavakka Theeyal",
+          "match": "The description identifies pavakka theeyal, the bitter-gourd curry of Kerala.",
+          "alt": "Bitter gourd theeyal in a dark roasted-coconut gravy"
+        }
+      ]
+    },
+    {
+      "src": "/media/1885cb43a40c0b.jpg",
+      "alt": "Golden moru curry with curry leaves in a small steel bowl",
+      "credit": "Ranjithsiji",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Butter_milk_kuzhambu_aka_Moru_curry.jpg",
+      "reference": "https://commons.wikimedia.org/wiki/File:Butter_milk_kuzhambu_aka_Moru_curry.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Butter_milk_kuzhambu_aka_Moru_curry.jpg",
+      "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Butter_milk_kuzhambu_aka_Moru_curry.jpg/1280px-Butter_milk_kuzhambu_aka_Moru_curry.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "verifiedAt": "2026-12-28",
+      "subjects": [
+        {
+          "key": "dishes/moru-curry",
+          "name": "Moru Curry",
+          "match": "The title and description name moru curry, a spiced buttermilk curry.",
+          "alt": "Golden moru curry with curry leaves in a small steel bowl"
+        }
+      ]
+    },
+    {
+      "src": "/media/f8bb5c91ed5fc3.jpg",
+      "alt": "A cook chopping kothu porotta on a wide steel griddle",
+      "credit": "Vis M",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Kothu_porotta_making.jpg",
+      "reference": "https://commons.wikimedia.org/wiki/File:Kothu_porotta_making.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/3/33/Kothu_porotta_making.jpg",
+      "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Kothu_porotta_making.jpg/1280px-Kothu_porotta_making.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "verifiedAt": "2026-12-28",
+      "subjects": [
+        {
+          "key": "dishes/kothu-porotta",
+          "name": "Kothu Porotta",
+          "match": "The title and description name kothu porotta, with chicken and beef versions, being made on a griddle.",
+          "alt": "A cook chopping kothu porotta on a wide steel griddle"
+        }
+      ]
+    },
+    {
+      "src": "/media/58fc883a6662b8.jpg",
+      "alt": "Pale, crisp pieces of cheeppappam on a white plate",
+      "credit": "കാക്കര",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Cheeppappam,_%E0%B4%9A%E0%B5%80%E0%B4%AA%E0%B5%8D%E0%B4%AA%E0%B4%AA%E0%B5%8D%E0%B4%AA%E0%B4%82.JPG",
+      "reference": "https://commons.wikimedia.org/wiki/File:Cheeppappam,_%E0%B4%9A%E0%B5%80%E0%B4%AA%E0%B5%8D%E0%B4%AA%E0%B4%AA%E0%B5%8D%E0%B4%AA%E0%B4%82.JPG",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Cheeppappam%2C_%E0%B4%9A%E0%B5%80%E0%B4%AA%E0%B5%8D%E0%B4%AA%E0%B4%AA%E0%B5%8D%E0%B4%AA%E0%B4%82.JPG",
+      "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Cheeppappam%2C_%E0%B4%9A%E0%B5%80%E0%B4%AA%E0%B5%8D%E0%B4%AA%E0%B4%AA%E0%B5%8D%E0%B4%AA%E0%B4%82.JPG/1280px-Cheeppappam%2C_%E0%B4%9A%E0%B5%80%E0%B4%AA%E0%B5%8D%E0%B4%AA%E0%B4%AA%E0%B5%8D%E0%B4%AA%E0%B4%82.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "verifiedAt": "2026-12-28",
+      "subjects": [
+        {
+          "key": "dishes/cheeppappam",
+          "name": "Cheeppappam",
+          "match": "The English and Malayalam title both name cheeppappam.",
+          "alt": "Pale, crisp pieces of cheeppappam on a white plate"
+        }
+      ]
+    },
+    {
+      "src": "/media/5a879bbb08bfac.jpg",
+      "alt": "Beef kalmas cut open to show the spiced filling",
+      "credit": "SijiR",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Beef_Kalmas_IMG20260531222501.jpg",
+      "reference": "https://commons.wikimedia.org/wiki/File:Beef_Kalmas_IMG20260531222501.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/9/95/Beef_Kalmas_IMG20260531222501.jpg",
+      "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Beef_Kalmas_IMG20260531222501.jpg/1280px-Beef_Kalmas_IMG20260531222501.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "verifiedAt": "2026-12-28",
+      "subjects": [
+        {
+          "key": "dishes/kalmas",
+          "name": "Kalmas",
+          "match": "The title and description name beef kalmas.",
+          "alt": "Beef kalmas cut open to show the spiced filling"
+        }
+      ]
+    },
+    {
+      "src": "/media/daaedbf8d601ff.jpg",
+      "alt": "Boiled sweet potato and yam for Karthika on a white plate",
+      "credit": "Kalesh",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E0%B4%95%E0%B4%BE%E0%B5%BC%E0%B4%A4%E0%B5%8D%E0%B4%A4%E0%B4%BF%E0%B4%95_%E0%B4%AA%E0%B5%81%E0%B4%B4%E0%B5%81%E0%B4%95%E0%B5%8D%E0%B4%95%E0%B5%81%E0%B4%82_%E0%B4%AE%E0%B5%81%E0%B4%B3%E0%B4%95%E0%B5%8D_%E0%B4%AA%E0%B5%8A%E0%B4%9F%E0%B5%8D%E0%B4%9F%E0%B4%BF%E0%B4%9A%E0%B5%8D%E0%B4%9A%E0%B4%A4%E0%B5%81%E0%B4%82.jpg",
+      "reference": "https://commons.wikimedia.org/wiki/File:%E0%B4%95%E0%B4%BE%E0%B5%BC%E0%B4%A4%E0%B5%8D%E0%B4%A4%E0%B4%BF%E0%B4%95_%E0%B4%AA%E0%B5%81%E0%B4%B4%E0%B5%81%E0%B4%95%E0%B5%8D%E0%B4%95%E0%B5%81%E0%B4%82_%E0%B4%AE%E0%B5%81%E0%B4%B3%E0%B4%95%E0%B5%8D_%E0%B4%AA%E0%B5%8A%E0%B4%9F%E0%B5%8D%E0%B4%9F%E0%B4%BF%E0%B4%9A%E0%B5%8D%E0%B4%9A%E0%B4%A4%E0%B5%81%E0%B4%82.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/2/2e/%E0%B4%95%E0%B4%BE%E0%B5%BC%E0%B4%A4%E0%B5%8D%E0%B4%A4%E0%B4%BF%E0%B4%95_%E0%B4%AA%E0%B5%81%E0%B4%B4%E0%B5%81%E0%B4%95%E0%B5%8D%E0%B4%95%E0%B5%81%E0%B4%82_%E0%B4%AE%E0%B5%81%E0%B4%B3%E0%B4%95%E0%B5%8D_%E0%B4%AA%E0%B5%8A%E0%B4%9F%E0%B5%8D%E0%B4%9F%E0%B4%BF%E0%B4%9A%E0%B5%8D%E0%B4%9A%E0%B4%A4%E0%B5%81%E0%B4%82.jpg",
+      "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/%E0%B4%95%E0%B4%BE%E0%B5%BC%E0%B4%A4%E0%B5%8D%E0%B4%A4%E0%B4%BF%E0%B4%95_%E0%B4%AA%E0%B5%81%E0%B4%B4%E0%B5%81%E0%B4%95%E0%B5%8D%E0%B4%95%E0%B5%81%E0%B4%82_%E0%B4%AE%E0%B5%81%E0%B4%B3%E0%B4%95%E0%B5%8D_%E0%B4%AA%E0%B5%8A%E0%B4%9F%E0%B5%8D%E0%B4%9F%E0%B4%BF%E0%B4%9A%E0%B5%8D%E0%B4%9A%E0%B4%A4%E0%B5%81%E0%B4%82.jpg/1280px-%E0%B4%95%E0%B4%BE%E0%B5%BC%E0%B4%A4%E0%B5%8D%E0%B4%A4%E0%B4%BF%E0%B4%95_%E0%B4%AA%E0%B5%81%E0%B4%B4%E0%B5%81%E0%B4%95%E0%B5%8D%E0%B4%95%E0%B5%81%E0%B4%82_%E0%B4%AE%E0%B5%81%E0%B4%B3%E0%B4%95%E0%B5%8D_%E0%B4%AA%E0%B5%8A%E0%B4%9F%E0%B5%8D%E0%B4%9F%E0%B4%BF%E0%B4%9A%E0%B5%8D%E0%B4%9A%E0%B4%A4%E0%B5%81%E0%B4%82.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "verifiedAt": "2026-12-28",
+      "subjects": [
+        {
+          "key": "dishes/karthika-puzhukku",
+          "name": "Karthika Puzhukku",
+          "match": "The Malayalam title and description identify boiled tubers served on Thrikkarthika evening with a chilli and shallot relish.",
+          "alt": "Boiled sweet potato and yam for Karthika on a white plate"
+        }
+      ]
+    },
+    {
+      "src": "/media/22db72b8e4eea9.jpg",
+      "alt": "Rolled pancakes filled with grated coconut, one cut open to show the filling",
+      "credit": "Vsigamany",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Surul_Dosai.JPG",
+      "reference": "https://commons.wikimedia.org/wiki/File:Surul_Dosai.JPG",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Surul_Dosai.JPG",
+      "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Surul_Dosai.JPG/1280px-Surul_Dosai.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "verifiedAt": "2026-12-28",
+      "subjects": [
+        {
+          "key": "dishes/elanchi",
+          "name": "Elanchi",
+          "match": "The description identifies these coconut pancakes as surul appam, which originated in Kerala, and lists the flour, egg and sweet coconut filling.",
+          "alt": "Rolled pancakes filled with grated coconut, one cut open to show the filling"
+        }
+      ]
+    },
+    {
+      "src": "/media/f376c06e16f9be.jpg",
+      "alt": "Thick, glossy red-brown chakka varatti in a steel vessel",
+      "credit": "Radtr",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Chakkavaratty_wow.png",
+      "reference": "https://commons.wikimedia.org/wiki/File:Chakkavaratty_wow.png",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/1/1d/Chakkavaratty_wow.png",
+      "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Chakkavaratty_wow.png/1280px-Chakkavaratty_wow.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "verifiedAt": "2026-12-28",
+      "subjects": [
+        {
+          "key": "dishes/chakka-varatti",
+          "name": "Chakka Varatti",
+          "match": "The title names chakkavaratty; the photograph shows the reduced jackfruit and jaggery preserve.",
+          "alt": "Thick, glossy red-brown chakka varatti in a steel vessel"
+        }
+      ]
+    },
+    {
+      "src": "/media/40e4194684bdc3.jpg",
+      "alt": "Three dark, chewy squares of sun-dried mango",
+      "credit": "Anoopan",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Mambazhakkachu.png",
+      "reference": "https://commons.wikimedia.org/wiki/File:Mambazhakkachu.png",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/5/59/Mambazhakkachu.png",
+      "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Mambazhakkachu.png/1280px-Mambazhakkachu.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "verifiedAt": "2026-12-28",
+      "subjects": [
+        {
+          "key": "dishes/manga-thera",
+          "name": "Manga Thera",
+          "match": "The title names mambazhakkachu and the Malayalam description explains ripe mango juice spread on a new screw-pine mat and dried.",
+          "alt": "Three dark, chewy squares of sun-dried mango"
+        }
+      ]
+    },
+    {
+      "src": "/media/bdd2e6f3223567.jpg",
+      "alt": "A folded masala dosa with sambar, coconut chutney and black tea",
+      "credit": "Afsarnayakkan",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Masala_dosa_(10915).jpg",
+      "reference": "https://commons.wikimedia.org/wiki/File:Masala_dosa_(10915).jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Masala_dosa_%2810915%29.jpg",
+      "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Masala_dosa_%2810915%29.jpg/1280px-Masala_dosa_%2810915%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "verifiedAt": "2026-12-28",
+      "subjects": [
+        {
+          "key": "dishes/masala-dosa",
+          "name": "Kerala Masala Dosa",
+          "match": "The title and description identify masala dosa with its spiced potato filling, photographed at Valapattanam in Kannur.",
+          "alt": "A folded masala dosa with sambar, coconut chutney and black tea"
         }
       ]
     }

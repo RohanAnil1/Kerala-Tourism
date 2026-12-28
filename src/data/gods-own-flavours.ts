@@ -1,4 +1,5 @@
 import { verifiedCover, verifiedPhotos } from './media';
+import { moreDishes } from './more-dishes';
 // Gods Own Flavours - Kerala Specialty Dishes Data
 
 export interface Dish {
@@ -681,7 +682,7 @@ const vegArchive: Dish[] = [
     description: 'Flaky layered flatbread with mixed vegetable kurma — Kerala\'s king of street food.',
     longDescription: 'Kerala Porotta is a flaky, layered flatbread made from maida (refined flour) that has been kneaded, oiled, coiled, and flattened before being cooked on a griddle. The process of layering creates a bread that is simultaneously crispy on the outside and soft inside. Veg Kurma is a mildly spiced mixed vegetable curry with a coconut-cashew gravy base. Together, they form Kerala\'s most popular street food combination, available at every roadside eatery from dusk till dawn.',
     origin: 'Adapted from Malabar Muslim cuisine, now pan-Kerala',
-    ingredients: ['Maida flour', 'Eggs (optional)', 'Oil', 'Mixed vegetables', 'Coconut', 'Cashews', 'Poppy seeds', 'Garam masala'],
+    ingredients: ['Maida flour', 'Oil', 'Mixed vegetables', 'Coconut', 'Cashews', 'Poppy seeds', 'Garam masala'],
     cookingMethod: 'Dough stretched, oiled, coiled into spiral, flattened and cooked on hot griddle with oil; kurma simmered with coconut-cashew paste',
     servingStyle: 'Hot porotta torn by hand, served with kurma in a bowl',
     taste: ['Flaky', 'Buttery', 'Savory', 'Rich'],
@@ -1666,8 +1667,8 @@ const nonVegArchive: Dish[] = [
 ];
 
 const withPhotographs=(item:Dish):Dish=>({...item,image:verifiedCover(`dishes/${item.slug}`),gallery:verifiedPhotos(`dishes/${item.slug}`),nutritionHighlights:[],...(item.slug==='chattichoru'?{description:"A Kerala meal served together in a clay pot, with rice, curries, vegetables, and accompaniments.",longDescription:"Chattichoru brings rice and several accompaniments together in a clay pot. The combination varies by kitchen and may include fish or meat, vegetable preparations, pickles, and a papadum. Ask which dishes are included and whether they suit your dietary needs.",cookingMethod:"The components are prepared separately and served together in a clay pot.",origin:"Kerala",prepTime:"Varies by kitchen",cookTime:"Varies by the dishes served",serves:"Usually an individual meal"}:{})});
-export const vegDishes: Dish[] = vegArchive.map(withPhotographs);
-export const nonVegDishes: Dish[] = nonVegArchive.map(withPhotographs);
+export const vegDishes: Dish[] = [...vegArchive, ...moreDishes.filter(dish => dish.category === 'veg')].map(withPhotographs);
+export const nonVegDishes: Dish[] = [...nonVegArchive, ...moreDishes.filter(dish => dish.category === 'non-veg')].map(withPhotographs);
 // Combined data
 export const allDishes: Dish[] = [...vegDishes, ...nonVegDishes];
 

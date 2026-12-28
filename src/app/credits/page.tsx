@@ -1,6 +1,13 @@
+import { pageMetadata } from '@/lib/seo';
 import { PageIntro } from "@/components/editorial/Primitives";
 import media from "../../../public/media/manifest.json";
 import { keralaFilms } from "@/data/films";
+export const metadata = pageMetadata({
+  title: 'Photography and map credits',
+  description: 'Creators, sources and reuse terms for every photograph, film and map used in this independent Kerala guide.',
+  path: '/credits',
+});
+
 export default function CreditsPage() {
   return (
     <>

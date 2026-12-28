@@ -6,40 +6,20 @@ import { LanguageProvider } from "@/contexts/LanguageContext";
 import { ThemeProvider } from "@/components/ThemeProvider";
 import Navbar from "@/components/layout/Navbar";
 import Footer from "@/components/layout/Footer";
+import { previewImage, SITE_NAME, SITE_URL } from "@/lib/seo";
 
+const title = "Kerala — At Its Own Pace | Independent Travel Guide";
+const description =
+  "Kerala, at its own pace. Discover landscapes, everyday culture, food, and curated journeys in an independent editorial travel guide.";
+
+// Defaults for pages without their own metadata, such as the 404 page. Canonical URLs are set per page.
 export const metadata: Metadata = {
-  title: "Kerala — At Its Own Pace | Independent Travel Guide",
-  description:
-    "Kerala, at its own pace. Discover landscapes, everyday culture, food, and curated journeys in an independent editorial travel guide.",
-  keywords:
-    "Kerala tourism, Kerala travel, backwaters, Munnar, Alleppey, houseboat, Ayurveda, God's Own Country, India travel",
-  authors: [{ name: "Kerala Tourism" }],
-  openGraph: {
-    title: "Kerala — At Its Own Pace",
-    description:
-      "An independent editorial portrait of Kerala: landscapes, culture, food, and curated journeys.",
-    url: "https://kerala-tourism-five.vercel.app",
-    siteName: "Kerala Tourism",
-    locale: "en_US",
-    type: "website",
-    images: [
-      {
-        url: "https://kerala-tourism-five.vercel.app/media/8493719d0a611e.jpg",
-        width: 1200,
-        height: 630,
-        alt: "Kerala Backwaters",
-      },
-    ],
-  },
-  twitter: {
-    card: "summary_large_image",
-    title: "Kerala — At Its Own Pace",
-    description: "Discover landscapes, culture, food, and curated journeys.",
-  },
-  robots: {
-    index: true,
-    follow: true,
-  },
+  metadataBase: new URL(SITE_URL),
+  title,
+  description,
+  openGraph: { title, description, siteName: SITE_NAME, locale: "en_US", type: "website", images: [{ url: previewImage(), alt: "Kerala backwaters" }] },
+  twitter: { card: "summary_large_image", title, description },
+  icons: { icon: [{ url: "/icon.svg", type: "image/svg+xml" }], apple: "/apple-touch-icon.png" },
 };
 
 export default function RootLayout({
@@ -50,7 +30,6 @@ export default function RootLayout({
   return (
     <html lang="en" suppressHydrationWarning>
       <head>
-        <link rel="icon" href="/icon.svg" type="image/svg+xml" />
         <meta name="theme-color" content="#173C32" />
         <link rel="manifest" href="/manifest.json" />
       </head>

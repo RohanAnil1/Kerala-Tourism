@@ -436,5 +436,680 @@
     "match": "Visually reviewed the current photograph alongside the original Commons title, description and dish identity. ",
     "reviewed": true,
     "name": "Chattichoru (Clay Pot Rice)"
+  },
+  "neyyappam": {
+    "name": "Neyyappam",
+    "file": "Kerala Neyyappam.jpg",
+    "alt": "A plate of dark brown neyyappam with thin crisp edges",
+    "match": "The title and description identify neyyappam and its rice, jaggery and ghee batter; the photograph shows the round fried cakes with frilled edges.",
+    "reviewed": true
+  },
+  "kuzhalappam": {
+    "name": "Kuzhalappam",
+    "file": "Kozhalappam - Kerala cuisine.jpg",
+    "alt": "Fried rice-flour tubes of kuzhalappam on white paper",
+    "match": "The title names kozhalappam, a common spelling, and the description mentions the tube-like curl; the photograph shows the rolled fried tubes.",
+    "reviewed": true
+  },
+  "achappam": {
+    "name": "Achappam",
+    "file": "Achappam - Kerala cuisine.JPG",
+    "alt": "Flower-shaped achappam spilling from a paper bag beside a glass of black tea",
+    "match": "The title names achappam and the description mentions rice flour and deep-frying; the photograph shows the moulded rose shape.",
+    "reviewed": true
+  },
+  "ariyunda": {
+    "name": "Ariyunda",
+    "file": "Ariyunda 01.jpg",
+    "alt": "A close view of brown ariyunda, sweet balls of roasted rice and jaggery",
+    "match": "The title names ariyunda and the description calls it a snack made from rice; the photograph shows the coarse roasted-rice balls.",
+    "reviewed": true
+  },
+  "ellunda": {
+    "name": "Ellunda",
+    "file": "Ellunda or Sesame Seeds Sweet Ball 03.jpg",
+    "alt": "Four sesame and jaggery ellunda stacked in a small pyramid",
+    "match": "The title identifies ellunda as sesame-seed sweet balls; the photograph shows the seeds bound in dark jaggery.",
+    "reviewed": true
+  },
+  "avalose-unda": {
+    "name": "Avalose Unda",
+    "file": "Avilosunda - Kerala cuisine.jpg",
+    "alt": "Four pale avalose unda dusted with roasted rice powder",
+    "match": "The title uses the spelling avilosunda and the description mentions jaggery syrup rolled into balls; the photograph shows the dusted finish.",
+    "reviewed": true
+  },
+  "kumbilappam": {
+    "name": "Kumbilappam",
+    "file": "Wrapped Kumbilappam - Kerala - IMG 20210331 171153.jpg",
+    "alt": "Folded leaf parcels of kumbilappam arranged on a banana leaf",
+    "match": "The title and description identify kumbilappam as a steamed jackfruit snack wrapped in leaf cones, which the photograph shows.",
+    "reviewed": true
+  },
+  "ela-ada": {
+    "name": "Ela Ada",
+    "file": "Ada 02.jpg",
+    "alt": "Leaf-wrapped ela ada on a steel tray in a Kerala snack shop",
+    "match": "The title and description identify ada as a snack food of Kerala; the photograph shows the banana-leaf parcels as they are sold.",
+    "reviewed": true
+  },
+  "pakkavada": {
+    "name": "Pakkavada",
+    "file": "Pakkavada.jpg",
+    "alt": "Orange ribbons of pakkavada heaped in a steel tray",
+    "match": "The title and description name pakkavada and the file is catalogued among Kerala snack foods; the photograph shows the ribbon form.",
+    "reviewed": true
+  },
+  "sharkara-varatti": {
+    "name": "Sharkara Varatti",
+    "file": "Sarkkara Urutti - ശർക്കര ഉരുട്ടി.JPG",
+    "alt": "Jaggery-coated banana pieces of sharkara varatti heaped on a plate",
+    "match": "The description lists the Malayalam names, including sharkara varatti and sharkara upperi; the photograph shows the coated thick pieces.",
+    "reviewed": true
+  },
+  "chakka-chips": {
+    "name": "Jackfruit Chips",
+    "file": "Kerala jackfruit chips.JPG",
+    "alt": "A bowl of golden jackfruit chips with a few spilling onto a dark surface",
+    "match": "The title and description identify Kerala jackfruit chips; the photograph shows the narrow fried strips.",
+    "reviewed": true
+  },
+  "kappa-chips": {
+    "name": "Tapioca Chips",
+    "file": "Tapioca chips 02.jpg",
+    "alt": "Thin white tapioca chips piled in a glass shop display",
+    "match": "The title and description identify tapioca chips and the file is catalogued under cassava in Kerala; the photograph shows the pale thin slices.",
+    "reviewed": true
+  },
+  "parippu-vada": {
+    "name": "Parippu Vada",
+    "file": "Parippuvada.JPG",
+    "alt": "Freshly fried parippu vada with tongs in a tea-shop tray",
+    "match": "The title and Commons category identify parippuvada; the photograph shows the coarse lentil discs.",
+    "reviewed": true
+  },
+  "ulli-vada": {
+    "name": "Ulli Vada",
+    "file": "ഉള്ളിവട.jpg",
+    "alt": "Onion strands visible in fried ulli vada arranged in a steel bowl",
+    "match": "The Malayalam title names ullivada and the description calls it the onion vada commonly seen in Kerala; onion strands are visible.",
+    "reviewed": true
+  },
+  "mulaku-bajji": {
+    "name": "Mulaku Bajji",
+    "file": "Mulaku bhajji.jpg",
+    "alt": "Long batter-fried chillies on a large steel plate at a roadside stall",
+    "match": "The title and description name mulaku bhajji; the photograph shows long batter-coated chillies at a stall with Malayalam signs.",
+    "reviewed": true
+  },
+  "kaya-bajji": {
+    "name": "Kaya Bajji",
+    "file": "Kaya bhajji.jpg",
+    "alt": "Batter-fried strips of raw plantain on a round steel plate",
+    "match": "The title and description name kaya bhajji; the photograph shows the long fried plantain pieces at a stall.",
+    "reviewed": true
+  },
+  "kozhikodan-halwa": {
+    "name": "Kozhikodan Halwa",
+    "file": "Kozhikode Halwa.jpg",
+    "alt": "Coloured slabs of Kozhikodan halwa stacked in a shop",
+    "match": "The title and description identify Kozhikode halwa in a shop; the photograph shows the coloured blocks sold by weight.",
+    "reviewed": true
+  },
+  "kalathappam": {
+    "name": "Kalathappam",
+    "file": "Kalthappam Front.JPG",
+    "alt": "A round kalathappam with a browned, bubbled surface",
+    "match": "The title and Commons category identify kalthappam; the photograph shows the whole pan-cooked cake with its browned surface.",
+    "reviewed": true
+  },
+  "madakku-seva": {
+    "name": "Madakku Seva",
+    "file": "MADAKKU SEVA.jpg",
+    "alt": "Sugar-glazed layers of madakku seva on a plate",
+    "match": "The title and description name madakku seva; the photograph shows the folded, fried and sugar-glazed layers.",
+    "reviewed": true
+  },
+  "unnakkaya": {
+    "name": "Unnakkaya",
+    "file": "Unnakkaya.JPG",
+    "alt": "Golden unnakkaya, one broken open to show the filling",
+    "match": "The title names unnakkaya and the description explains the stuffed and fried plantain; the photograph shows one opened to its filling.",
+    "reviewed": true
+  },
+  "pazham-nirachathu": {
+    "name": "Pazham Nirachathu",
+    "file": "Pazham nirachathu 05.jpg",
+    "alt": "Whole stuffed and fried bananas of pazham nirachathu on a shop tray",
+    "match": "The title and description name pazham nirachathu; the photograph shows whole fried bananas on a Kerala snack counter.",
+    "reviewed": true
+  },
+  "kayappola": {
+    "name": "Kayappola",
+    "file": "Kayappola - malabar evening snack from kerala.jpeg",
+    "alt": "A wedge of kayappola showing pieces of banana set in egg",
+    "match": "The title and description identify kayappola made with egg, banana and sugar; the photograph shows the banana pieces in the cut wedge.",
+    "reviewed": true
+  },
+  "kallappam": {
+    "name": "Kallappam",
+    "file": "Kallappam with Gram curry.jpg",
+    "alt": "Three small kallappam served in chickpea curry with curry leaves",
+    "match": "The title and description identify kallappam with gram curry; the photograph shows the thick pancakes with visible air holes.",
+    "reviewed": true
+  },
+  "vattayappam": {
+    "name": "Vattayappam",
+    "file": "Vattayappam round.jpg",
+    "alt": "Round vattayappam topped with banana in a Kerala snack shop",
+    "match": "The title, description and Commons category identify vattayappam; the photograph shows whole round steamed cakes.",
+    "reviewed": true
+  },
+  "pesaha-appam": {
+    "name": "Pesaha Appam",
+    "file": "Pesaha Appam - Kerala - IMG 20210401 184649.jpg",
+    "alt": "Steamed pesaha appam on banana leaf with a palm-leaf cross on top",
+    "match": "The title and description identify pesaha appam made by Saint Thomas Christians before Good Friday; the photograph shows the palm-leaf cross.",
+    "reviewed": true
+  },
+  "pesaha-paal": {
+    "name": "Pesaha Paal",
+    "file": "Pesaha Paal - Kerala - IMG 20210401 184903.jpg",
+    "alt": "Pesaha paal in a clay pot with a wooden ladle",
+    "match": "The title and description identify pesaha paal, made to accompany pesaha appam; the photograph shows the thick drink in a clay pot.",
+    "reviewed": true
+  },
+  "ottada": {
+    "name": "Ottada",
+    "file": "ഓട്ടട.jpg",
+    "alt": "Two ottada on a steel plate, their surfaces dotted with small holes",
+    "match": "The Malayalam title names ottada and the description links the name to the small holes, which are clearly visible.",
+    "reviewed": true
+  },
+  "gothambu-puttu": {
+    "name": "Wheat Puttu",
+    "file": "Wheat Puttu - Kerala - IMG 20210331 085016.jpg",
+    "alt": "A cylinder of light brown wheat puttu on a white plate",
+    "match": "The title and description name wheat puttu; the photograph shows the light brown steamed cylinder layered with coconut.",
+    "reviewed": true
+  },
+  "ragi-puttu": {
+    "name": "Ragi Puttu",
+    "file": "Ragi Puttu.jpg",
+    "alt": "Dark ragi puttu layered with coconut beside a bowl of chickpea curry",
+    "match": "The title names ragi puttu and the description explains the steamed puttu method; the dark millet layers are clear in the photograph.",
+    "reviewed": true
+  },
+  "chemba-puttu": {
+    "name": "Chemba Puttu",
+    "file": "Puttu made with Chembavari rice and green gram gravy.jpg",
+    "alt": "Red-brown chemba puttu topped with coconut, beside a pan of green gram curry",
+    "match": "The title identifies puttu made with chembavari, a red rice, and the photograph shows the red-brown rounds.",
+    "reviewed": true
+  },
+  "thattu-dosa": {
+    "name": "Thattu Dosa",
+    "file": "Thattu dosa 03.jpg",
+    "alt": "Small, thick thattu dosas stacked on a banana leaf at a stall",
+    "match": "The title and description identify freshly made thattu dosa at a thattu kada.",
+    "reviewed": true
+  },
+  "kanji-payar": {
+    "name": "Kanji and Payar",
+    "file": "കഞ്ഞിയും പയറും അച്ചാറും.jpg",
+    "alt": "A steel bowl of kanji beside a plate of green gram and red pickle",
+    "match": "The Malayalam title and description read kanji, payar and pickle, the combination shown.",
+    "reviewed": true
+  },
+  "karkidaka-kanji": {
+    "name": "Karkidaka Kanji",
+    "file": "കർക്കിടക കഞ്ഞി - ഔഷധ കഞ്ഞി 01.JPG",
+    "alt": "Karkidaka kanji, a brown herbal gruel, in a white bowl with a spoon",
+    "match": "The Malayalam title and description name Karkidaka kanji, also called herbal kanji.",
+    "reviewed": true
+  },
+  "pazhankanji": {
+    "name": "Pazhankanji",
+    "file": "Fermented rice.jpg",
+    "alt": "Pazhankanji in a clay bowl with small side dishes behind it",
+    "match": "The description identifies pazhankanji of Kerala, a breakfast of overnight rice.",
+    "reviewed": true
+  },
+  "thiruvathira-puzhukku": {
+    "name": "Thiruvathira Puzhukku",
+    "file": "Thiruvathira puzhukku 2.jpg",
+    "alt": "Thick yellow Thiruvathira puzhukku with whole pulses, served on foil",
+    "match": "The title names Thiruvathira puzhukku and the description places it on the day of Thiruvathira.",
+    "reviewed": true
+  },
+  "ettangadi": {
+    "name": "Ettangadi",
+    "file": "Ettangadi Thirvuathira.jpg",
+    "alt": "Ettangadi, diced roots in a dark jaggery coating, in a white dish",
+    "match": "The title and description identify ettangadi, eaten on Makayiram day of the Thiruvathira celebration.",
+    "reviewed": true
+  },
+  "chakka-vevichathu": {
+    "name": "Chakka Vevichathu",
+    "file": "Chakka Vevichath.jpg",
+    "alt": "Mashed yellow jackfruit in a pot and on a plate, with chilli chutney beside it",
+    "match": "The title names chakka vevichath and the description explains the mashed jackfruit cooked with shredded coconut.",
+    "reviewed": true
+  },
+  "chakka-varatti": {
+    "name": "Chakka Varatti",
+    "file": "Chakkavaratty wow.png",
+    "alt": "Thick, glossy red-brown chakka varatti in a steel vessel",
+    "match": "The title names chakkavaratty; the photograph shows the reduced jackfruit and jaggery preserve.",
+    "reviewed": true
+  },
+  "beans-mezhukkupuratti": {
+    "name": "Beans Mezhukkupuratti",
+    "file": "Beans Mezhukkupuratti.jpg",
+    "alt": "Green beans mezhukkupuratti with shallots on a white plate",
+    "match": "The title names beans mezhukkupuratti and the description explains the style of stir-frying.",
+    "reviewed": true
+  },
+  "koorka-mezhukkupuratti": {
+    "name": "Koorka Mezhukkupuratti",
+    "file": "Koorka upperi IMG 5431.jpg",
+    "alt": "A close view of browned koorka cooked as mezhukkupuratti",
+    "match": "The Malayalam description names koorka upperi, another name for this preparation of Chinese potato.",
+    "reviewed": true
+  },
+  "pavakka-varuthathu": {
+    "name": "Pavakka Varuthathu",
+    "file": "Bitter gourd fried in Coconut oil from Kerala.jpg",
+    "alt": "Thin yellow slices of fried bitter gourd in a steel bowl",
+    "match": "The title identifies bitter gourd fried in coconut oil from Kerala and the description uses the Malabar name, kaypa upperi.",
+    "reviewed": true
+  },
+  "kichadi": {
+    "name": "Kichadi",
+    "file": "Kichadi Sadhya.jpg",
+    "alt": "Kichadi with mustard seeds, dried chilli and curry leaves in a steel pot",
+    "match": "The title and Malayalam description identify kichadi as served in a sadya, and it is filed under the Kichadi category.",
+    "reviewed": true
+  },
+  "uppumanga": {
+    "name": "Uppumanga",
+    "file": "Brined mango Kerala cuisine 0001.jpg",
+    "alt": "Three brined tender mangoes in a small glass bowl",
+    "match": "The title and description identify brined tender mango, a preserve from Kerala made in salted water.",
+    "reviewed": true
+  },
+  "pappadam": {
+    "name": "Kerala Pappadam",
+    "file": "Pappadam eaten in Kerala.jpg",
+    "alt": "A pile of puffed, golden Kerala pappadams",
+    "match": "The title identifies pappadam eaten in Kerala.",
+    "reviewed": true
+  },
+  "parippu-payasam": {
+    "name": "Parippu Payasam",
+    "file": "Parippu payasam.jpg",
+    "alt": "Brown parippu payasam with fried nuts and raisins on the surface",
+    "match": "The title names parippu payasam and the description lists mung beans, coconut milk and jaggery.",
+    "reviewed": true
+  },
+  "kadum-payasam": {
+    "name": "Kadum Payasam",
+    "file": "Kadumpayasam.jpg",
+    "alt": "Dark, glossy kadum payasam in a glass jar",
+    "match": "The title names kadumpayasam and the description identifies it as a temple offering.",
+    "reviewed": true
+  },
+  "semiya-payasam": {
+    "name": "Semiya Payasam",
+    "file": "Semiya payasam, Alappuzha.jpg",
+    "alt": "Short strands of vermicelli in a steel bowl of semiya payasam",
+    "match": "The title identifies semiya payasam photographed in Alappuzha.",
+    "reviewed": true
+  },
+  "boli": {
+    "name": "Boli with Payasam",
+    "file": "Boli with payasam.jpg",
+    "alt": "Yellow boli covered with payasam on a banana leaf",
+    "match": "The title and description identify boli with payasam as part of a Kerala sadya.",
+    "reviewed": true
+  },
+  "avil-milk": {
+    "name": "Avil Milk",
+    "file": "Aval milk from aluva.jpg",
+    "alt": "Avil milk seen from above, with a spoon and a cherry in the glass",
+    "match": "The title and description name aval milk, photographed at Aluva in Kerala.",
+    "reviewed": true
+  },
+  "kulukki-sarbath": {
+    "name": "Kulukki Sarbath",
+    "file": "കുുലുക്കിസര്‍ബത്ത്.jpg",
+    "alt": "A tall glass of yellow kulukki sarbath with a straw",
+    "match": "The Malayalam title and description name kulukki sarbath.",
+    "reviewed": true
+  },
+  "chaya": {
+    "name": "Kerala Chaya",
+    "file": "Tea in a teashop.JPG",
+    "alt": "A frothy glass of milk tea on a Kerala tea-shop table",
+    "match": "The title identifies tea in a tea shop, uploaded for a Malayalam Wikimedia event.",
+    "reviewed": true
+  },
+  "sharjah-shake": {
+    "name": "Sharjah Shake",
+    "file": "Sharjah Shake 02.jpg",
+    "alt": "A glass mug of Sharjah shake finished with chocolate sauce",
+    "match": "The title and description name Sharjah shake.",
+    "reviewed": true
+  },
+  "thalassery-falooda": {
+    "name": "Thalassery Falooda",
+    "file": "Thalassery Falooda.jpg",
+    "alt": "A tall layered glass of Thalassery falooda with ice cream and a cherry, beside a bowl of fruit",
+    "match": "The title names Thalassery falooda and the description lists fruit, nuts, basil seeds, rose syrup, milk and ice cream.",
+    "reviewed": true
+  },
+  "chakkakuru-shake": {
+    "name": "Jackfruit Seed Shake",
+    "file": "Jackfruit Seed Shake Kerala 20190414 220040.jpg",
+    "alt": "Two glasses of pale jackfruit seed shake on a flowered tablecloth",
+    "match": "The title and description identify a milkshake made from the seeds of ripe jackfruit in Kerala.",
+    "reviewed": true
+  },
+  "undampori": {
+    "name": "Undampori",
+    "file": "Undampori 02.jpg",
+    "alt": "A pile of dark brown undampori on a tea-shop tray",
+    "match": "The title and description name undampori and the file is catalogued among Kerala snack foods.",
+    "reviewed": true
+  },
+  "kerala-oonu": {
+    "name": "Oonu, the Everyday Meal",
+    "file": "Kerala meals 05.jpg",
+    "alt": "Red rice, pappadam and small bowls of curry on a leaf-lined plate",
+    "match": "The title identifies a Kerala meals plate, and the photograph shows rice surrounded by its curries and pappadam.",
+    "reviewed": true
+  },
+  "nool-porotta": {
+    "name": "Nool Porotta",
+    "file": "Nool porotta.jpg",
+    "alt": "Fine, separated strands of nool porotta in a steel bowl",
+    "match": "The title and description name nool porotta.",
+    "reviewed": true
+  },
+  "chakkakuru-varuthathu": {
+    "name": "Fried Jackfruit Seeds",
+    "file": "Jackfruit seed fry 02.jpg",
+    "alt": "A white bowl of golden fried jackfruit seeds",
+    "match": "The description identifies fried jackfruit seeds, catalogued among Kerala snack foods.",
+    "reviewed": true
+  },
+  "kappa-bajji": {
+    "name": "Kappa Bajji",
+    "file": "Kappa Bajji DSC00018.JPG",
+    "alt": "Battered slices of tapioca frying in hot oil",
+    "match": "The Malayalam description names kolli or kappa bajji, tapioca fritters.",
+    "reviewed": true
+  },
+  "uzhunnu-vada": {
+    "name": "Uzhunnu Vada",
+    "file": "Uzhunnu Vada (ഉഴുന്ന് വട).jpg",
+    "alt": "Golden uzhunnu vada flecked with curry leaves on a white plate",
+    "match": "The English and Malayalam title names uzhunnu vada, and the photograph shows the ring shape.",
+    "reviewed": true
+  },
+  "cheera-thoran": {
+    "name": "Cheera Thoran",
+    "file": "Cheera Thoran India.jpg",
+    "alt": "Cheera thoran topped with grated coconut in a yellow bowl",
+    "match": "The title and description identify cheera thoran, a spinach-based dish.",
+    "reviewed": true
+  },
+  "sambharam": {
+    "name": "Sambharam",
+    "file": "Sambaram picture.JPG",
+    "alt": "Two steel cups of sambharam with sliced green chilli and shallot",
+    "match": "The title names sambaram, Kerala’s spiced buttermilk.",
+    "reviewed": true
+  },
+  "uppumavu": {
+    "name": "Uppumavu",
+    "file": "ഉപ്പുമാവ്.JPG",
+    "alt": "Yellow semolina uppumavu with dried chilli, curry leaves and coconut in a pan",
+    "match": "The Malayalam title names uppumavu and the description calls it a food item in Kerala.",
+    "reviewed": true
+  },
+  "poori-masala": {
+    "name": "Poori and Kizhangu Curry",
+    "file": "Poori and masala.jpg",
+    "alt": "Three puffed poori with small bowls of masala and chutney, and a frothy coffee",
+    "match": "The title and description identify poori with potato masala, a common breakfast.",
+    "reviewed": true
+  },
+  "masala-dosa": {
+    "name": "Kerala Masala Dosa",
+    "file": "Masala dosa (10915).jpg",
+    "alt": "A folded masala dosa with sambar, coconut chutney and black tea",
+    "match": "The title and description identify masala dosa with its spiced potato filling, photographed at Valapattanam in Kannur.",
+    "reviewed": true,
+    "focalPosition": "50% 58%"
+  },
+  "chatti-pathiri": {
+    "name": "Chatti Pathiri",
+    "file": "Chattippathiri snack of north malabar kerala.jpeg",
+    "alt": "A round chatti pathiri cut into quarters, with herbs and thin layers visible",
+    "match": "The title and description identify chatti pathiri, a snack of north Malabar.",
+    "reviewed": true
+  },
+  "muttamala": {
+    "name": "Muttamala",
+    "file": "മുട്ടമാല (cropped).jpg",
+    "alt": "Golden threads of muttamala heaped on a plate",
+    "match": "The Malayalam title and description name muttamala, and the photograph shows the egg-yolk threads.",
+    "reviewed": true
+  },
+  "kilikkoodu": {
+    "name": "Kilikkoodu",
+    "file": "Kilikkoodu.jpg",
+    "alt": "Vermicelli-coated kilikkoodu topped with boiled quail eggs on a shop tray",
+    "match": "The title and description name kilikkoodu; the photograph shows the fried nests with quail eggs.",
+    "reviewed": true
+  },
+  "irachi-pathiri": {
+    "name": "Irachi Pathiri",
+    "file": "Beef Irachi Pathiri.jpg",
+    "alt": "Folded triangles of beef irachi pathiri in a bakery display",
+    "match": "The title and description identify beef irachi pathiri, catalogued among Kerala snack foods.",
+    "reviewed": true
+  },
+  "pidi-kozhi": {
+    "name": "Pidi and Kozhi Curry",
+    "file": "Pidiyum Kozhiyum.jpg",
+    "alt": "White pidi rice dumplings beside a dark chicken roast",
+    "match": "The title identifies pidiyum kozhiyum, rice dumplings with chicken.",
+    "reviewed": true
+  },
+  "kizhi-porotta": {
+    "name": "Kizhi Porotta",
+    "file": "Beef Kizhi Porotta.jpg",
+    "alt": "Beef kizhi porotta opened on a banana leaf, with meat masala folded into the bread",
+    "match": "The title names beef kizhi porotta; the photograph shows it opened on the leaf.",
+    "reviewed": true,
+    "note": "Photographed at a restaurant in Puducherry."
+  },
+  "kappa-biryani": {
+    "name": "Kappa Biryani",
+    "file": "കപ്പ ബിരിയാണി.jpg",
+    "alt": "A plate of kappa biryani topped with sliced onion",
+    "match": "The Malayalam title names kappa biryani.",
+    "reviewed": true
+  },
+  "kappa-meen-curry": {
+    "name": "Kappa with Fish Curry",
+    "file": "CloseUp Shot of Kappa with fish curry.jpg",
+    "alt": "Soft boiled kappa beside pieces of fish in red curry, with curry leaves",
+    "match": "The title and description identify kappa with fish curry.",
+    "reviewed": true
+  },
+  "porotta-beef": {
+    "name": "Porotta and Beef Roast",
+    "file": "Porotta and beef.jpg",
+    "alt": "Layered porotta with beef fry, sliced onion, gravy and a glass of tea",
+    "match": "The title and description identify porotta and beef fry, photographed in Adoor, Kerala.",
+    "reviewed": true
+  },
+  "kakka-fry": {
+    "name": "Kakka Roast",
+    "file": "Kakka fry.jpg",
+    "alt": "Kakka fry topped with sliced onion on a white plate",
+    "match": "The title and description name kakka fry, made with small clams.",
+    "reviewed": true
+  },
+  "palappam-duck": {
+    "name": "Palappam with Duck Curry",
+    "file": "Topdown shot of Palappam with duck curry.jpg",
+    "alt": "Lacy palappam with duck curry and curry leaves on a white plate",
+    "match": "The title and description identify palappam with duck curry.",
+    "reviewed": true
+  },
+  "mutta-curry": {
+    "name": "Kerala Egg Curry",
+    "file": "Kerala parota egg curry.jpg",
+    "alt": "A small bowl of egg curry beside a flaky porotta",
+    "match": "The title and description identify Kerala parotta with egg curry.",
+    "reviewed": true
+  },
+  "egg-puffs": {
+    "name": "Egg Puffs",
+    "file": "Egg Puff.jpg",
+    "alt": "A golden egg puff held in a paper napkin",
+    "match": "The title and description identify an egg puff from Kerala, photographed in Palakkad.",
+    "reviewed": true
+  },
+  "mutta-bajji": {
+    "name": "Mutta Bajji",
+    "file": "Mutta bhajji.jpg",
+    "alt": "Batter-fried mutta bajji piled on a steel plate at a stall",
+    "match": "The title and description name mutta bhajji, catalogued among Kerala snack foods.",
+    "reviewed": true
+  },
+  "kada-mutta-fry": {
+    "name": "Kada Mutta Fry",
+    "file": "Kadamutta fry.jpg",
+    "alt": "A heap of masala-coated quail eggs on a street stall",
+    "match": "The title and description name kadamutta fry, spiced quail eggs.",
+    "reviewed": true
+  },
+  "aleesa": {
+    "name": "Aleesa",
+    "file": "Aleesa.jpg",
+    "alt": "Aleesa in a flowered dish, topped with cashew nuts, raisins and fried onion",
+    "match": "The title and description name aleesa, also spelled alisa, and it is catalogued among the dishes of Kerala.",
+    "reviewed": true
+  },
+  "kallummakkaya-fry": {
+    "name": "Kallummakkaya Fry",
+    "file": "Kallumakkaya fry from Kerala 01.jpg",
+    "alt": "Fried kallummakkaya under sliced onion on a paper plate",
+    "match": "The title and description identify kallummakkaya fry, Kerala mussels fry.",
+    "reviewed": true
+  },
+  "karimeen-fry": {
+    "name": "Karimeen Fry",
+    "file": "Traditional karimeen fry.JPG",
+    "alt": "Whole fried karimeen on a banana leaf with onion, tomato and green chilli",
+    "match": "The title and description identify a traditional karimeen fry, a signature dish.",
+    "reviewed": true
+  },
+  "muttayappam": {
+    "name": "Egg Appam",
+    "file": "Egg Appam.jpg",
+    "alt": "Egg appam with a whole yolk in the centre, on a banana leaf",
+    "match": "The title and description identify an egg appam served on a leaf.",
+    "reviewed": true
+  },
+  "thengamuri": {
+    "name": "Thengamuri",
+    "file": "Thengamuri dish.jpg",
+    "alt": "Thengamuri cut in half to show the boiled egg inside its spiced filling",
+    "match": "The title and description name thengamuri; the photograph shows the halved, crumb-coated egg snack that resembles a cut coconut.",
+    "reviewed": true
+  },
+  "pork-curry": {
+    "name": "Nadan Pork Curry",
+    "file": "Pork Curry - Kerala - IMG 20210405 123049.jpg",
+    "alt": "Pork curry with potato pieces and curry leaves simmering in a pan",
+    "match": "The title and description identify a pork curry from Kerala, and the photograph shows the meat, potato and curry leaves in gravy.",
+    "reviewed": true
+  },
+  "gothambu-payasam": {
+    "name": "Gothambu Payasam",
+    "file": "Payasam made from wheat.jpg",
+    "alt": "A large pan of brown wheat payasam with ladles resting in it",
+    "match": "The title and description identify a payasam made from wheat.",
+    "reviewed": true
+  },
+  "manga-thera": {
+    "name": "Manga Thera",
+    "file": "Mambazhakkachu.png",
+    "alt": "Three dark, chewy squares of sun-dried mango",
+    "match": "The title names mambazhakkachu and the Malayalam description explains ripe mango juice spread on a new screw-pine mat and dried.",
+    "reviewed": true
+  },
+  "madhura-seva": {
+    "name": "Madhura Seva",
+    "file": "Maduraseva - മധുരസേവ.JPG",
+    "alt": "A glass bowl of sugar-coated madhura seva sticks",
+    "match": "The English and Malayalam title both name madhura seva, and the photograph shows the sugar-frosted sticks.",
+    "reviewed": true
+  },
+  "pavakka-theeyal": {
+    "name": "Pavakka Theeyal",
+    "file": "Bitter melon curry of Kerala 02.jpg",
+    "alt": "Bitter gourd theeyal in a dark roasted-coconut gravy",
+    "match": "The description identifies pavakka theeyal, the bitter-gourd curry of Kerala.",
+    "reviewed": true
+  },
+  "moru-curry": {
+    "name": "Moru Curry",
+    "file": "Butter milk kuzhambu aka Moru curry.jpg",
+    "alt": "Golden moru curry with curry leaves in a small steel bowl",
+    "match": "The title and description name moru curry, a spiced buttermilk curry.",
+    "reviewed": true
+  },
+  "kothu-porotta": {
+    "name": "Kothu Porotta",
+    "file": "Kothu porotta making.jpg",
+    "alt": "A cook chopping kothu porotta on a wide steel griddle",
+    "match": "The title and description name kothu porotta, with chicken and beef versions, being made on a griddle.",
+    "reviewed": true
+  },
+  "cheeppappam": {
+    "name": "Cheeppappam",
+    "file": "Cheeppappam, ചീപ്പപ്പം.JPG",
+    "alt": "Pale, crisp pieces of cheeppappam on a white plate",
+    "match": "The English and Malayalam title both name cheeppappam.",
+    "reviewed": true
+  },
+  "kalmas": {
+    "name": "Kalmas",
+    "file": "Beef Kalmas IMG20260531222501.jpg",
+    "alt": "Beef kalmas cut open to show the spiced filling",
+    "match": "The title and description name beef kalmas.",
+    "reviewed": true
+  },
+  "karthika-puzhukku": {
+    "name": "Karthika Puzhukku",
+    "file": "കാർത്തിക പുഴുക്കും മുളക് പൊട്ടിച്ചതും.jpg",
+    "alt": "Boiled sweet potato and yam for Karthika on a white plate",
+    "match": "The Malayalam title and description identify boiled tubers served on Thrikkarthika evening with a chilli and shallot relish.",
+    "reviewed": true
+  },
+  "elanchi": {
+    "name": "Elanchi",
+    "file": "Surul Dosai.JPG",
+    "alt": "Rolled pancakes filled with grated coconut, one cut open to show the filling",
+    "match": "The description identifies these coconut pancakes as surul appam, which originated in Kerala, and lists the flour, egg and sweet coconut filling.",
+    "reviewed": true,
+    "note": "A culinary student’s version of the Kerala pancake, made with egg."
   }
 }

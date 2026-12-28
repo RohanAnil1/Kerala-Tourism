@@ -161,6 +161,38 @@ assert.ok(
   ),
   "Food galleries may not mix different dishes",
 );
+// Adding a place must never disturb what a traveller has already written.
+{
+  const { addPlaceToTrip, buildTrip: build, parseTrip: parse } = load("src/lib/trip-planner.ts");
+  const place = (name, base) => ({ name, base });
+  const started = addPlaceToTrip(null, place("Eravikulam", "munnar"));
+  assert.ok(started.ok && started.plan.days === 1 && started.day === 1);
+  assert.deepEqual(started.plan.dayPlans[0].activities, ["Visit Eravikulam"]);
+  const trip = build({ name: "Test", days: 3, startDate: "2026-12-30", travellers: 2, pace: "slow", transport: "car", stops: ["kochi", "munnar"] });
+  trip.dayPlans[0].notes = "Keep this note"; trip.costs.room = 4200;
+  const before = JSON.stringify(trip);
+  const joined = addPlaceToTrip(trip, place("Eravikulam", "munnar"));
+  assert.ok(joined.ok && joined.plan.days === 3 && joined.plan.dayPlans[joined.day - 1].base === "munnar");
+  assert.equal(JSON.stringify(trip), before, "The original trip is not mutated");
+  assert.deepEqual([joined.plan.dayPlans[0], joined.plan.costs, joined.plan.startDate], [trip.dayPlans[0], trip.costs, trip.startDate]);
+  const again = addPlaceToTrip(joined.plan, place("Eravikulam", "munnar"));
+  assert.ok(again.ok && again.day === joined.day && JSON.stringify(again.plan) === JSON.stringify(joined.plan), "Adding twice changes nothing");
+  const extended = addPlaceToTrip(trip, place("Bekal Fort", "bekal"));
+  assert.ok(extended.ok && extended.plan.days === 4 && extended.day === 4 && extended.plan.stops.at(-1) === "bekal");
+  assert.deepEqual(extended.plan.dayPlans.slice(0, 3), trip.dayPlans);
+  const full = parse({ ...trip, dayPlans: trip.dayPlans.map(day => day.base === "kochi" ? { ...day, activities: Array.from({ length: 10 }, (_, i) => `Kept ${i}`) } : day) });
+  const inserted = addPlaceToTrip(full, place("Willingdon Island", "kochi"));
+  const kochiDays = full.dayPlans.filter(day => day.base === "kochi").length;
+  assert.ok(inserted.ok && inserted.plan.days === 4 && inserted.day === kochiDays + 1 && inserted.plan.dayPlans[kochiDays].base === "kochi", "A full base gets another day beside it");
+  const longest = build({ name: "Long", days: 21, startDate: "", travellers: 1, pace: "slow", transport: "car", stops: ["kochi"] });
+  const refused = addPlaceToTrip(longest, place("Bekal Fort", "bekal"));
+  assert.ok(!refused.ok && /21 days/.test(refused.error));
+  assert.equal(addPlaceToTrip(trip, place("Nowhere", "atlantis")).ok, false);
+  assert.ok(parse(JSON.parse(JSON.stringify(inserted.plan))), "The result reopens in the planner");
+  const { destinations: places } = load("src/data/destinations.ts");
+  const { placeToSave } = load("src/lib/place-links.ts");
+  for (const item of places) assert.equal(!!placeToSave(item).base, item.locationReview?.status !== "unverified", `Only verified places can join a trip: ${item.slug}`);
+}
 console.log(
   `Planner checks passed: 1–21 days, validation, date rollover, budgets, sharing, import schema, calendar, all base links, and ${media.size} attributed photographs.`,
 );

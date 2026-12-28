@@ -1,6 +1,16 @@
+import type { Metadata } from 'next';
+import { pageMetadata } from '@/lib/seo';
 import Discovery from '@/components/editorial/Discovery';
 import DistrictIndex from '@/components/editorial/DistrictIndex';
 import { destinations, districts } from '@/data/destinations';
+import { placeToSave } from '@/lib/place-links';
+
+export function generateMetadata({ searchParams = {} }: { searchParams?: { district?: string } }): Metadata {
+  const district = districts.find(item => item.slug === searchParams.district);
+  return district
+    ? pageMetadata({ title: `Places to visit in ${district.name}`, description: district.description, path: `/destinations?district=${district.slug}`, image: district.image })
+    : pageMetadata({ title: 'Kerala destinations by district', description: 'Explore Kerala through its fourteen districts: backwaters, hills, beaches, forests, temples and old trading streets.', path: '/destinations' });
+}
 
 export default function DestinationsPage({ searchParams = {} }: {
   searchParams?: { district?: string; type?: string; q?: string; sort?: string };
@@ -26,6 +36,7 @@ export default function DestinationsPage({ searchParams = {} }: {
       image: place.images[0],
       photoSubject: `destinations/${place.slug}`,
       href: `/destinations/${place.slug}`,
+      save: placeToSave(place),
       label: `${place.district} / ${place.type.join(' · ')}`,
       facts: place.locationReview?.status === 'unverified' ? ['Location review in progress'] : [place.bestTimeToVisit, place.budgetRange],
       search: `${place.name} ${place.district} ${place.description}`,

@@ -1,4 +1,6 @@
 import type { Metadata } from 'next';
+import JsonLd from '@/components/JsonLd';
+import { breadcrumbs, pageMetadata } from '@/lib/seo';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { festivalEvents, getFestivalBySlug } from '@/data/festivals';
@@ -15,7 +17,7 @@ export const dynamicParams = false;
 export function generateMetadata({ params }: { params: { slug: string } }): Metadata {
   const event = getFestivalBySlug(params.slug);
   if (!event) notFound();
-  return { title: `${event.name} | Kerala Field Guide`, description: event.summary };
+  return pageMetadata({ title: event.name, description: event.summary, path: `/events/${event.slug}`, image: event.image });
 }
 
 export default function FestivalDetailPage({ params }: { params: { slug: string } }) {
@@ -25,6 +27,7 @@ export default function FestivalDetailPage({ params }: { params: { slug: string 
   const related = festivalEvents.filter(item => item.id !== event.id && (item.district === event.district || item.category === event.category)).slice(0, 3);
   return (
     <>
+      <JsonLd data={breadcrumbs([{ name: 'Festivals', path: '/events' }, { name: event.name, path: `/events/${event.slug}` }])} />
       <DetailHero title={event.name} label={`${event.district} / FESTIVALS & GATHERINGS`} description={event.summary} image={event.image} photoSubject={`events/${event.id}`} backHref="/events" backLabel="All festivals" />
       <nav className="detail-tabs wrap" aria-label="On this page"><a href="#tradition">The tradition</a><a href="#highlights">What to experience</a><a href="#plan-your-visit">Plan your visit</a><a href="#photographs">Photographs</a><a href="#sources">Sources</a></nav>
       <div className="detail-layout wrap">

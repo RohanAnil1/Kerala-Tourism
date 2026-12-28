@@ -1,4 +1,6 @@
 import type { Metadata } from 'next';
+import JsonLd from '@/components/JsonLd';
+import { breadcrumbs, pageMetadata } from '@/lib/seo';
 import { notFound } from 'next/navigation';
 import { accommodations, getAccommodationBySlug } from '@/data/accommodations';
 import { GUIDE_REVIEWED_AT } from '@/data/guide-types';
@@ -14,7 +16,7 @@ export const dynamicParams = false;
 export function generateMetadata({ params }: { params: { slug: string } }): Metadata {
   const stay = getAccommodationBySlug(params.slug);
   if (!stay) notFound();
-  return { title: `${stay.name} | Kerala Field Guide`, description: stay.description };
+  return pageMetadata({ title: stay.name, description: stay.description, path: `/accommodation/${stay.slug}`, image: stay.images[0] });
 }
 
 export default function StayDetailPage({ params }: { params: { slug: string } }) {
@@ -23,6 +25,7 @@ export default function StayDetailPage({ params }: { params: { slug: string } })
   const guide = stay.guide;
   return (
     <>
+      <JsonLd data={breadcrumbs([{ name: 'Places to stay', path: '/accommodation' }, { name: stay.name, path: `/accommodation/${stay.slug}` }])} />
       <DetailHero title={stay.name} label={`${stay.location} / ${stay.type}`} description={guide.summary} image={stay.images[0]} photoSubject={`stays/${stay.slug}`} backHref="/accommodation" backLabel="All stays" />
       <nav className="detail-tabs wrap" aria-label="On this page"><a href="#the-stay">The stay</a><a href="#rooms">Rooms & dining</a><a href="#arrange-your-stay">Plan your stay</a><a href="#photographs">Photographs</a><a href="#sources">Sources</a></nav>
       <div className="detail-layout wrap">

@@ -1,7 +1,14 @@
+import { pageMetadata } from '@/lib/seo';
 import Discovery from '@/components/editorial/Discovery';
 import { experiences } from '@/data/experiences';
 
 export const dynamic = 'force-dynamic';
+
+export const metadata = pageMetadata({
+  title: 'Kerala experiences: houseboats, tea walks and performances',
+  description: 'A morning on the water, a walk through tea country, a seat at a performance. Fourteen planning guides to experiencing Kerala.',
+  path: '/experiences',
+});
 
 export default function ExperiencesPage() {
   const categories = Array.from(new Set(experiences.map(item => item.category)));

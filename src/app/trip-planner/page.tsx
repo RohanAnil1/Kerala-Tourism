@@ -30,6 +30,7 @@ import {
 import {
   buildTrip,
   budgetTotal,
+  DRAFT_KEY,
   dateForDay,
   parseTrip,
   readSharedTrip,
@@ -164,7 +165,7 @@ function Planner() {
         }),
       );
     else {
-      const draft = parseTrip(getStored("kerala-draft-v1"));
+      const draft = parseTrip(getStored(DRAFT_KEY));
       if (draft) apply(draft);
       else if (params.has("days")) {
         const n = Number(params.get("days"));
@@ -182,7 +183,7 @@ function Planner() {
   useEffect(() => {
     if (loaded && plan)
       try {
-        localStorage.setItem("kerala-draft-v1", JSON.stringify(plan));
+        localStorage.setItem(DRAFT_KEY, JSON.stringify(plan));
         setStorageError(false);
         if (params.has("itinerary") || params.has("plan"))
           router.replace("/trip-planner", { scroll: false });
@@ -190,6 +191,16 @@ function Planner() {
         setStorageError(true);
       }
   }, [plan, loaded, params, router]);
+  useEffect(() => {
+    // A place added from another tab must not be overwritten by this one's autosave.
+    const changed = (event: StorageEvent) => {
+      if (event.key !== DRAFT_KEY || !event.newValue) return;
+      const draft = parseTrip(getStored(DRAFT_KEY));
+      if (draft) apply(draft);
+    };
+    window.addEventListener("storage", changed);
+    return () => window.removeEventListener("storage", changed);
+  }, []);
   const route = plan ? routeStops(plan) : [],
     routeKey = route.join(",");
   const hasPlan = !!plan,

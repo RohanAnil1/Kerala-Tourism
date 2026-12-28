@@ -1,5 +1,49 @@
 # Photography review
 
+## More dishes — 28 December 2026
+
+**96 dishes were added, bringing the food collection to 156** (100 vegetarian, 56 non-vegetarian) and the public listings to 561. Every new dish has its own photograph from Wikimedia Commons under a reusable licence. No AI images, generic stock or stand-in dishes are used, and no photograph is shared between two dishes.
+
+Candidates came from 41 Kerala food categories and 63 dish-name searches on Commons. Every shortlisted photograph was looked at beside its title and description. The title or description has to name the dish, and the picture has to agree with it. Files under 1000 px wide, blurred or watermarked photographs, and sweets shown only inside plastic packets were turned down.
+
+Looking at the pictures changed the text as well as the selection:
+
+- **Thengamuri** was first drafted as a sweet coconut pastry. The photograph shows a boiled egg in a spiced filling, and [Onmanorama's account of the Thalassery snack](https://www.onmanorama.com/food/recipe/2018/11/04/thalassery-thengamuri-kottathenga.html) agrees, so it was rewritten and listed as non-vegetarian.
+- **Kerala Porotta with Veg Kurma**, an existing vegetarian entry, listed optional eggs among its ingredients. They were removed; its kitchen note still suggests asking about eggs in the dough.
+- **Kizhi Porotta** is shown in a photograph taken in Puducherry, and its caption says so.
+
+### Dishes left out
+
+No exact, reusable photograph was found for these:
+
+- pineapple pachadi, muringayila thoran, vazhakoombu thoran, chena mezhukkupuratti, Ramassery idli, bun porotta, chukku kaapi, netholi fry, chemmeen chammanthi, meen peera, Kerala beef cutlet, modakam, pazham pradhaman and Kerala plum cake.
+
+A photograph was found but turned down for these:
+
+| Dish | Reason |
+| --- | --- |
+| Palada payasam | The picture shows a brown payasam, not pale palada |
+| Pork with koorka, eenthum pidi, egg biryani, kaithi biryani, kappa pappadam | File is under 1000 px wide |
+| Pori unda | The picture shows a different sweet, in plastic packets |
+| Then mittayi, churuttu | Shown only inside plastic packets |
+| Poovada, valsan, beef kondattam | Uncooked, behind a shop label, or a sideways tray |
+| Kinnathappam | The picture could not be matched to the dish with confidence |
+| Kuyyappam | Good photograph, but no written reference could be found |
+
+Commons was too busy to complete the searches for chakkakuru manga, muthira thoran and chicken thoran.
+
+Usable-looking photographs also turned up for pulissery, kadumanga pickle, naranga achar, pappada vada, idichakka thoran, beetroot thoran and nannari sarbath. They were not needed for this round and have not been reviewed.
+
+These were shortlisted with a photograph but not taken further. Many are close to a dish already in the guide. A separate reason was not recorded for each, so they can be looked at again:
+
+- **Snacks and sweets:** avalose podi, madakku, madakku pathiri, avil vilayichathu, lotta, ottupola, kaliyadakka, unnimadhuram, cheeda, irachikkaya, bread porichathu, amrutham unda.
+- **Breads and breakfast:** vellayappam, coin porotta, idiyappam with coconut milk, ragi idiyappam.
+- **Home cooking and drinks:** aubergine and plantain mezhukkupuratti, papaya thoran, thuramanga, cashew sprouts, gopi chilli, kattan chaya.
+- **Payasam:** ari, nei, iratti and pongala payasam.
+- **Meat and seafood:** pazham pori with beef, chicken kondattam, chatti biryani, neymeen fry, kilimeen curry, chemmeen roast, Malabar fish curry, fish meals.
+
+Selections, descriptions and the reason for each match are in `scripts/food-photos.json`. `python scripts/complete-destination-photos.py --collection dishes` rebuilds the candidate list from `scripts/food-photo-sources.json`; adding `--import-reviewed` imports the reviewed selections and leaves unchanged photographs alone.
+
 ## Current coverage — 29 October 2026
 
 **Every one of the 465 public listings now displays a real photograph.** There are 440 listings with subject photographs and 25 with explicit area/venue/activity-context labels. The 348 distinct displayed files are locally hosted; the attribution archive contains 355 files, including superseded and supporting records.

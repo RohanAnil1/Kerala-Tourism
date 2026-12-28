@@ -6,6 +6,8 @@ import Link from "next/link";
 import { Search, SlidersHorizontal, X, ArrowUpRight } from "lucide-react";
 import { Eyebrow, PageIntro, Photo } from "./Primitives";
 import Modal from "./Modal";
+import SaveButton from "./SaveButton";
+import type { SavedPlace } from "@/lib/saved-places";
 import { photoContext } from "@/data/photo-context";
 
 export interface DiscoveryItem {
@@ -21,6 +23,7 @@ export interface DiscoveryItem {
   featured?: boolean;
   status?: string;
   photoSubject?: string;
+  save?: SavedPlace;
 }
 export interface DiscoveryFilter {
   key: string;
@@ -244,9 +247,12 @@ function DiscoveryContent({
                 </>
               );
               return item.href ? (
-                <Link href={item.href} className="discovery-card" key={item.id}>
-                  {content}
-                </Link>
+                <div className="discovery-cell" key={item.id}>
+                  <Link href={item.href} className="discovery-card">
+                    {content}
+                  </Link>
+                  {item.save && <SaveButton place={item.save} />}
+                </div>
               ) : (
                 <article className="discovery-card" key={item.id}>
                   {content}
